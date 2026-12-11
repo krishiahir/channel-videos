@@ -1,0 +1,136 @@
+{
+ "file": "run/v01/2026-12-11-test01_youtube.mp4",
+ "size_mb": 6.12,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30.0,
+ "duration": 39.0,
+ "has_audio": true,
+ "final_lufs": -14.0,
+ "voice_lufs_raw": -17.5,
+ "music_lufs_raw": -15.4,
+ "voice_gaps_over_1s": [],
+ "scenes": [
+  3.62,
+  6.51,
+  7.28,
+  5.93,
+  3.69,
+  7.15,
+  4.83
+ ],
+ "voice": "hm_psi",
+ "theme": "mint",
+ "auto_issues": [],
+ "review_material": {
+  "contact_sheet": "run/v01/work_yt/contact_sheet.jpg",
+  "frames_dir": "run/v01/work_yt/frames",
+  "captions": [
+   [
+    0.0,
+    1.49,
+    "Offer poster के लिए"
+   ],
+   [
+    1.49,
+    3.14,
+    "designer का wait बंद!"
+   ],
+   [
+    3.62,
+    5.35,
+    "Canva खोलो, homepage पर"
+   ],
+   [
+    5.35,
+    6.48,
+    "ही Cora मिलेगा।"
+   ],
+   [
+    6.66,
+    8.49,
+    "या editor में ऊपर बाएं"
+   ],
+   [
+    8.49,
+    9.64,
+    "C button दबाओ।"
+   ],
+   [
+    10.12,
+    11.98,
+    "अब अपनी दुकान का offer"
+   ],
+   [
+    11.98,
+    12.99,
+    "सीधा लिख दो।"
+   ],
+   [
+    13.17,
+    14.8,
+    "दुकान का नाम, offer,"
+   ],
+   [
+    14.8,
+    16.93,
+    "last date और रंग, बस इतना।"
+   ],
+   [
+    17.41,
+    19.99,
+    "Cora का design पूरा editable है।"
+   ],
+   [
+    20.17,
+    21.9,
+    "कोई भी text या price"
+   ],
+   [
+    21.9,
+    22.86,
+    "खुद बदल लो।"
+   ],
+   [
+    23.34,
+    24.74,
+    "फिर download करो।"
+   ],
+   [
+    24.92,
+    26.54,
+    "Status पर लगा दो।"
+   ],
+   [
+    27.02,
+    28.54,
+    "Free plan पर Standard"
+   ],
+   [
+    28.54,
+    29.69,
+    "और Premium mode।"
+   ],
+   [
+    29.87,
+    31.31,
+    "Ultra सिर्फ paid में।"
+   ],
+   [
+    31.49,
+    33.7,
+    "धीरे-धीरे सबको मिल रहा है।"
+   ],
+   [
+    34.18,
+    36.78,
+    "AI tricks के लिए subscribe करो।"
+   ],
+   [
+    36.96,
+    38.52,
+    "Link description में है।"
+   ]
+  ]
+ }
+}

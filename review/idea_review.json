@@ -1,0 +1,58 @@
+{
+ "reviewer": "content_lead",
+ "date": "2026-12-11",
+ "round": 1,
+ "ideas": [
+  {
+   "topic": "Gemini Notebook free textbooks (S Chand) as study source",
+   "verdict": "needs_work",
+   "reason": "Core facts check out on Google's own pages (Oct 29, 2026 blog: Add sources > Textbooks, 'hundreds' of textbooks from providers in the U.S. and India incl. OpenStax, Open Textbook Library, S Chand, at no charge, cited answers; help centre lists 'Play Books & textbooks' as a source type and 50 sources for free users; Hindi edu page: free, 200+ countries). But the hook depends on Indian students seeing the textbook catalog, and no Google page says the catalog shows in India or which classes/boards S Chand covers. It also sits very close to the NotebookLM flashcards topic used on 2026-12-10/11.",
+   "feedback": [
+    "Confirm on a real India account (screenshot) that Add sources > Textbooks shows and lists at least one S Chand title, and note which subject/class that title is; without this, don't frame it as 'for Indian students'.",
+    "Keep flashcards/quizzes out of the angle entirely (used this week); lead with cited doubt-solving only.",
+    "Say 'Gemini Notebook' with the app URL notebook.google.com from the help page; avoid 'formerly NotebookLM' unless a Google page states the rename.",
+    "Re-pitch for a slot after 2026-12-17 so it isn't back-to-back with the NotebookLM video."
+   ],
+   "sources_checked": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/new-access-textbooks/",
+    "https://support.google.com/gemininotebook/answer/16215270?hl=en",
+    "https://edu.google.com/intl/hi_in/ai-gemini-notebook",
+    "https://www.digit.in/news/general/students-can-now-access-free-textbooks-directly-in-google-gemini-notebook-here-is-how.html"
+   ]
+  },
+  {
+   "topic": "Canva Cora: dukaan poster from one chat",
+   "verdict": "approved",
+   "reason": "All key facts confirmed on Canva's own pages: Cora is 'currently available on Canva Free, Pro, and Business plans'; Standard and Premium work on free and paid plans, Ultra is paid only; open from the homepage or the C button top left in the editor; everything it makes is a native, fully editable Canva design. 9to5Mac dates the launch Dec 8, 2026 and says rollout is gradual over the following weeks. Fresh (3 days old), useful for Indian shop owners before New Year sales, not in topics_used.",
+   "notes": [
+    "Canva's newsroom contradicts itself on Business (TL;DR says Free, Pro and Business; body says Free and Pro, more plans soon); the script only claims the free plan, which both pages confirm.",
+    "No usage number for free users is published (product page only says Standard has 'the smallest allowance'), so the script never says unlimited.",
+    "Rollout is gradual, so the script and caption say it is reaching everyone gradually."
+   ],
+   "sources_checked": [
+    "https://www.canva.com/canva-cora/",
+    "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+    "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+   ]
+  },
+  {
+   "topic": "ChatGPT Live Dictation: bolo aur text turant dekho",
+   "verdict": "approved",
+   "reason": "OpenAI release notes (Nov 18, 2026) confirm verbatim: 'Live Dictation is rolling out globally to all ChatGPT plans on iOS, Android, web, and the desktop app', 'Tap or click on the waveform to show or hide text as you go', and 'We've also removed the 10-minute recording limit'. Nov 10 entry confirms Advanced/Standard voice retire Dec 11, 2026 (separate feature). Approved as a spare, not planned today: it is 3 weeks old and the entry names no languages, so a Hindi audience can't be told it works in Hindi.",
+   "notes": [
+    "Demo in English or test Hinglish first; make no claim about Hindi support.",
+    "Don't mention the Dec 11 voice retirement in the same script."
+   ],
+   "sources_checked": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes?os=io"
+   ]
+  }
+ ],
+ "planned": [
+  {
+   "topic": "Canva Cora: dukaan poster from one chat",
+   "video_id": "2026-12-11-test01",
+   "plan": "/home/user/run/v01/plan.json"
+  }
+ ]
+}

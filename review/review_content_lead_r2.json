@@ -1,0 +1,14 @@
+{"reviewer": "content_lead", "video_id": "2026-12-11-test01", "verdict": "changes",
+ "versions": ["reel", "short"],
+ "notes": [
+  {"time": "0:00-0:03.6, 0:17.4-0:27.0, and both covers (reel and short)", "issue": "The made-up 'Gupta Mobile Shop / NEW YEAR SALE / 20% OFF सभी mobile covers पर / 31 December तक' poster is marked SAMPLE, but the mark is about 1% of the frame height, thin white text half over the edge of the yellow date band. It can't be read on a phone, and on the covers it is the only thing showing this is an example. Seen alone in the grid or the Shorts feed, the covers look like a real shop's real offer, and 'Gupta Mobile Shop' is a common name that real shops use.", "fix": "Make the sample mark clearly readable in every poster scene (hook, edit, phone Status frame) and on both covers. For example, use a solid pill tag 'SAMPLE / उदाहरण' of at least 36 px text on the 1080-wide frame, placed on the poster's top corner and not over the date band. Change nothing else. All facts, spoken lines, captions, titles and the two endings are verified and approved as they are."}
+ ],
+ "checked_ok": [
+  "Hook poster and 20%->30% edit scene: illustrate Canva's 'Everything Cora makes is a native Canva design, fully layered and editable' (canva.com/canva-cora, re-read 2026-12-11). The edit is shown as the user changing text, which the page supports.",
+  "Phone Status frame: generic 'My Status' mockup with no WhatsApp logo. The narration says only 'download करो, Status पर लगा दो', the user's own step, and claims no Canva or WhatsApp feature. The page supports social-post and story-format output.",
+  "Compare scene 0:27-0:34: 'Free plan: Standard और Premium' / 'सिर्फ Paid: Ultra mode' / 'धीरे-धीरे rollout'. This matches 'Standard and Premium work on free and paid plans. Ultra ... is on paid plans only' and the newsroom's gradual rollout. Accurate.",
+  "Prompt card and chips (दुकान का नाम / offer / last date / रंग) match the narration. The poster's colours match the prompt's red and gold.",
+  "Short ending 0:34-0:39: 'AI tricks के लिए subscribe करो। Link description में है।' and the SUBSCRIBE card make no DM ask. youtube_title and youtube_description have no DM claim, and the description contains the official link, the sources and 'Voice: AI generated'.",
+  "Reel ending: 'Daily AI tricks के लिए follow करो। Link चाहिए तो DM में POSTER भेजो।' The keyword is POSTER, and the link doesn't depend on following. The Instagram caption and dm_message are consistent with the video.",
+  "Captions in both render.json files match the plan text word for word."
+ ]}

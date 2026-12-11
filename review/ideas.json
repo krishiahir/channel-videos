@@ -1,0 +1,101 @@
+[
+  {
+    "topic": "Gemini Notebook free textbooks (S Chand) as study source",
+    "category": "students",
+    "tool": "Gemini Notebook (formerly NotebookLM) - Textbooks source",
+    "why_viewers_care": "Indian students can now add a textbook from Google's free catalog (it includes S Chand Publishing, an Indian publisher) straight into Gemini Notebook and ask doubts that are answered only from that book, with citations back to the page. No PDF hunting, and answers stay tied to the book instead of random internet text.",
+    "angle": "Doubt-solving at 11 pm before an exam: open Gemini Notebook, Add sources > Textbooks, pick a book, then ask one real chapter doubt in simple words and show the cited answer pointing back into the textbook. Frame it as 'apni textbook se hi jawab, bina guesswork'. Do NOT make flashcards/quizzes the main trick (NotebookLM flashcards was already covered this week); mention them in one line only. Do not name specific classes, boards or subjects, since Google did not list them.",
+    "key_facts": [
+      "Google blog post dated October 29, 2026: students can add textbooks as sources in Gemini Notebook; every answer is grounded in the textbook with inline citations and links to the original source.",
+      "Textbook providers named by Google: OpenStax, Open Textbook Library and S Chand Publishing; Google says these providers are in the U.S. and India.",
+      "Google says the textbooks are available at no charge; the post says 'hundreds' of textbooks (no exact count given).",
+      "Steps per Google: open a notebook, select 'Add sources', then select 'Textbooks' to see the catalog.",
+      "Textbook content can be turned into study guides, practice quizzes and flashcards.",
+      "Google's India (Hindi) education page says Gemini Notebook is free to use and available in over 200 countries and regions.",
+      "Google help centre: free users can include up to 50 sources per notebook."
+    ],
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-access-textbooks/",
+        "what_it_confirms": "Oct 29, 2026 launch; Add sources > Textbooks steps; providers OpenStax, Open Textbook Library, S Chand (U.S. and India); at no charge; grounded answers with citations; study guides, quizzes, flashcards."
+      },
+      {
+        "url": "https://support.google.com/gemininotebook/answer/16215270?hl=en",
+        "what_it_confirms": "Official help: adding sources; free users up to 50 sources; source size limits; official app URL notebook.google.com."
+      },
+      {
+        "url": "https://edu.google.com/intl/hi_in/ai-gemini-notebook",
+        "what_it_confirms": "Google India education page (Hindi): Gemini Notebook is free to use and available in 200+ countries and regions."
+      },
+      {
+        "url": "https://notebook.google/",
+        "what_it_confirms": "Official Gemini Notebook product page; 'Try Gemini Notebook' button links to notebook.google.com."
+      },
+      {
+        "url": "https://www.digit.in/news/general/students-can-now-access-free-textbooks-directly-in-google-gemini-notebook-here-is-how.html",
+        "what_it_confirms": "Indian tech coverage (Oct 30, 2026) of the textbook feature for Indian students; supporting evidence only."
+      }
+    ],
+    "official_link": "https://notebook.google/",
+    "free_to_try": true,
+    "trend_evidence": "Announced Oct 29, 2026 (about 6 weeks ago) and covered by Indian outlets (Digit, Education Post) because of the S Chand tie-in; December is pre-board/semester exam season in India, so study-help searches are high."
+  },
+  {
+    "topic": "Canva Cora: dukaan poster from one chat",
+    "category": "business",
+    "tool": "Canva Cora (Canva's new AI agent)",
+    "why_viewers_care": "Canva's new AI assistant Cora is available on the free plan worldwide, so a shop owner can describe an offer in plain words and get an editable design in the Canva editor without knowing design. Brand-new this week, so few Hindi creators have shown it yet.",
+    "angle": "One real dukaan brief end to end: e.g. a kirana or mobile shop's 'Year-end / New Year offer' post for WhatsApp Status and Instagram. Type the brief into Cora (shop name, offer, colours), show the editable result, change one line of text, download. Close with 'free plan pe bhi chalta hai'. Use only Canva's own UI on screen; avoid third-party logos in the demo design.",
+    "key_facts": [
+      "Canva announced Cora, its new AI creative assistant, which 'starts rolling out today'; tech press (9to5Mac) dated the announcement December 8, 2026.",
+      "Canva's official page: 'Cora is currently available on Canva Free, Pro, and Business plans.' Newsroom: available to users 'across the globe'.",
+      "Cora has three modes: Standard, Premium and Ultra. Standard and Premium are on free and paid plans; Ultra is paid plans only.",
+      "Open Cora from the Canva homepage or with the C button at the top left of the editor ('where Canva AI used to be').",
+      "Cora creates editable designs and can work across presentations, documents, websites and videos; it can build a Brand Kit from a website, PDF or existing design.",
+      "Canva does not publish a usage number for free users; do not state one."
+    ],
+    "sources": [
+      {
+        "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+        "what_it_confirms": "Official announcement: what Cora does, 'available from today for Canva Free, Pro, and Business users across the globe', Brand Kit from website/PDF, three model tiers."
+      },
+      {
+        "url": "https://www.canva.com/canva-cora/",
+        "what_it_confirms": "Official product page: available on Free, Pro and Business; Standard and Premium on free plans, Ultra paid only; how to open Cora (homepage or C button in editor)."
+      },
+      {
+        "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+        "what_it_confirms": "Announcement date December 8, 2026 and global rollout incl. free plan; supporting evidence only."
+      }
+    ],
+    "official_link": "https://www.canva.com/canva-cora/",
+    "free_to_try": true,
+    "trend_evidence": "Launched December 8, 2026 (3 days ago) with tech-press coverage; lands right before Christmas/New Year sale season when small shops need offer posters."
+  },
+  {
+    "topic": "ChatGPT Live Dictation: bolo aur text turant dekho",
+    "category": "productivity",
+    "tool": "ChatGPT Live Dictation",
+    "why_viewers_care": "On every ChatGPT plan, including free, dictation now shows your words as text while you speak, and the old 10-minute recording limit is gone, so you can speak a long idea, message or notes instead of typing on a phone keyboard.",
+    "angle": "Phone-first 'typing band karo' demo: speak a long, messy thought (e.g. a full day's to-do list or a long message to a customer/teacher) into ChatGPT's dictation, show the live text appearing, then ask ChatGPT to turn it into a neat list or short message. Show tapping the waveform to show/hide text. Do not claim Hindi/Hinglish recognition quality: the official note doesn't state supported languages, so either demo in English or let the editor test Hinglish first and only show it if it works, without making a claim about it.",
+    "key_facts": [
+      "OpenAI release notes, November 18, 2026: 'Live Dictation is rolling out globally to all ChatGPT plans on iOS, Android, web, and the desktop app.'",
+      "Same entry: 'We've also removed the 10-minute recording limit.'",
+      "Speech is turned into text while you talk; tapping the waveform shows or hides the live text.",
+      "Separate entry dated Nov 10, 2026: Advanced and Standard voice are being retired from ChatGPT Voice on December 11, 2026 - this is about voice conversations, not dictation; do not mix the two in the script."
+    ],
+    "sources": [
+      {
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes?os=io",
+        "what_it_confirms": "Official ChatGPT release notes: Nov 18, 2026 Live Dictation entry (global, all plans, iOS/Android/web/desktop, 10-minute limit removed, waveform tap to show/hide text)."
+      },
+      {
+        "url": "https://chatgpt.com/",
+        "what_it_confirms": "Official ChatGPT site; offers 'Sign up for free' (free account exists)."
+      }
+    ],
+    "official_link": "https://chatgpt.com/",
+    "free_to_try": true,
+    "trend_evidence": "Rolled out Nov 18, 2026 (about 3 weeks ago) to all plans globally; search results show wide press coverage and late-November how-to explainers."
+  }
+]

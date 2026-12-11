@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-11-test01",
+ "slot": "20:30",
+ "topic": "Canva Cora: dukaan offer poster from one line",
+ "category": "business",
+ "keyword": "POSTER",
+ "official_link": "https://www.canva.com/canva-cora/",
+ "sources": [
+  {
+   "url": "https://www.canva.com/canva-cora/",
+   "what_it_confirms": "Cora is currently available on Canva Free, Pro and Business; Standard and Premium modes work on free and paid plans, Ultra is paid only; open it from the Canva homepage or the C button top left in the editor; everything Cora makes is a native, fully editable Canva design."
+  },
+  {
+   "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+   "what_it_confirms": "Official announcement: Cora is Canva's new AI creative assistant, starts rolling out today, available to Free users around the world; designs are fully editable; makes social posts among other formats."
+  },
+  {
+   "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+   "what_it_confirms": "Announcement date December 8, 2026; rollout is global and gradual over the following weeks; free plan included (supporting source)."
+  }
+ ],
+ "theme": "mint",
+ "seed": 7342,
+ "voice": "hm_psi",
+ "speed": 1.0,
+ "music": {
+  "mood": "upbeat",
+  "seed": 58,
+  "level_db": -27
+ },
+ "hook_style": "stop_doing",
+ "scenes": [
+  {
+   "text": "Offer poster के लिए designer का wait बंद!",
+   "say": "ऑफ़र पोस्टर के लिए डिज़ाइनर का वेट बंद!",
+   "visual": {
+    "type": "poster",
+    "headline": "Designer का wait बंद!",
+    "poster": {
+     "shop": "Gupta Mobile Shop",
+     "kicker": "NEW YEAR SALE",
+     "big": "20% OFF",
+     "line": "सभी mobile covers पर",
+     "date": "31 December तक",
+     "bg": "#C8102E",
+     "fg": "#FFFFFF",
+     "accent": "#FFC93C",
+     "footer": "Ph: 98XXX XXXXX"
+    }
+   }
+  },
+  {
+   "text": "Canva खोलो, homepage पर ही Cora मिलेगा। या editor में ऊपर बाएं C button दबाओ।",
+   "say": "कैनवा खोलो, होमपेज पर ही कोरा मिलेगा। या एडिटर में ऊपर बाएं सी बटन दबाओ।",
+   "visual": {
+    "type": "browser",
+    "title": "Cora कहाँ मिलेगा?",
+    "url": "canva.com",
+    "lines": [
+     "Homepage पर Cora",
+     "Editor में ऊपर बाएं C button"
+    ]
+   }
+  },
+  {
+   "text": "अब अपनी दुकान का offer सीधा लिख दो। दुकान का नाम, offer, last date और रंग, बस इतना।",
+   "say": "अब अपनी दुकान का ऑफ़र सीधा लिख दो। दुकान का नाम, ऑफ़र, लास्ट डेट और रंग, बस इतना।",
+   "visual": {
+    "type": "prompt",
+    "title": "Cora को ऐसे लिखो",
+    "text": "Gupta Mobile Shop के लिए New Year offer poster बनाओ: सभी mobile covers पर 20% off, 31 December तक, लाल और सुनहरा रंग",
+    "chips": [
+     "दुकान का नाम",
+     "offer",
+     "last date",
+     "रंग"
+    ]
+   }
+  },
+  {
+   "text": "Cora का design पूरा editable है। कोई भी text या price खुद बदल लो।",
+   "say": "कोरा का डिज़ाइन पूरा एडिटेबल है। कोई भी टेक्स्ट या प्राइस खुद बदल लो।",
+   "visual": {
+    "type": "poster",
+    "headline": "पूरा editable design",
+    "poster": {
+     "shop": "Gupta Mobile Shop",
+     "kicker": "NEW YEAR SALE",
+     "big": "20% OFF",
+     "line": "सभी mobile covers पर",
+     "date": "31 December तक",
+     "bg": "#C8102E",
+     "fg": "#FFFFFF",
+     "accent": "#FFC93C",
+     "footer": "Ph: 98XXX XXXXX"
+    },
+    "edit_to": "30% OFF"
+   }
+  },
+  {
+   "text": "फिर download करो। Status पर लगा दो।",
+   "say": "फिर डाउनलोड करो। स्टेटस पर लगा दो।",
+   "visual": {
+    "type": "poster",
+    "headline": "Status पर लगाओ",
+    "poster": {
+     "shop": "Gupta Mobile Shop",
+     "kicker": "NEW YEAR SALE",
+     "big": "30% OFF",
+     "line": "सभी mobile covers पर",
+     "date": "31 December तक",
+     "bg": "#C8102E",
+     "fg": "#FFFFFF",
+     "accent": "#FFC93C",
+     "footer": "Ph: 98XXX XXXXX"
+    },
+    "frame": "phone",
+    "frame_label": "My Status"
+   }
+  },
+  {
+   "text": "Free plan पर Standard और Premium mode। Ultra सिर्फ paid में। धीरे-धीरे सबको मिल रहा है।",
+   "say": "फ़्री प्लान पर स्टैंडर्ड और प्रीमियम मोड। अल्ट्रा सिर्फ पेड में। धीरे-धीरे सबको मिल रहा है।",
+   "visual": {
+    "type": "compare",
+    "title": "Free में क्या मिलेगा?",
+    "left_head": "Free plan",
+    "left": "Standard + Premium",
+    "right_head": "सिर्फ Paid",
+    "right": "Ultra mode",
+    "badge": "धीरे-धीरे rollout"
+   }
+  },
+  {
+   "text": "AI tricks के लिए subscribe करो। Link description में है।",
+   "say": "ए आई ट्रिक्स के लिए सब्सक्राइब करो। लिंक डिस्क्रिप्शन में है।",
+   "visual": {
+    "type": "cta",
+    "title": "रोज़ नई AI trick",
+    "box": "SUBSCRIBE",
+    "sub": "Link description में",
+    "icon": "🔔"
+   }
+  }
+ ],
+ "youtube_title": "Canva का नया AI Cora: दुकान का Offer Poster #shorts",
+ "youtube_description": "Canva का नया AI assistant Cora: दुकान का offer एक line में लिखो और editable poster पाओ।\n\n1. Canva खोलो, homepage पर Cora या editor में ऊपर बाएं C button\n2. दुकान का नाम, offer, last date और रंग लिखो\n3. Text या price बदलो और download करो\n\nCora Canva Free plan पर भी है (Standard और Premium mode); Ultra mode सिर्फ paid plan में। Rollout धीरे-धीरे हो रहा है।\n\nLink: https://www.canva.com/canva-cora/\n\nSources:\nhttps://www.canva.com/canva-cora/\nhttps://www.canva.com/newsroom/news/cora-ai-creative-partner/\nhttps://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/\n\nVoice: AI generated",
+ "youtube_tags": [
+  "Canva Cora",
+  "Canva AI",
+  "Canva new feature",
+  "offer poster",
+  "dukaan poster",
+  "small business India",
+  "AI tools Hindi",
+  "Canva tutorial Hindi",
+  "shorts"
+ ],
+ "instagram_caption": "Offer poster के लिए designer का wait बंद! Canva का नया AI Cora 🛍️\n\n1. Canva खोलो, homepage पर Cora (या editor में ऊपर बाएं C button)\n2. दुकान का नाम, offer, last date और रंग लिखो\n3. Editable design में text या price बदलो\n4. Download करके Status या post पर लगाओ\n\nFree plan पर Standard और Premium mode चलते हैं। Rollout धीरे-धीरे हो रहा है, अभी न दिखे तो कुछ दिन बाद देखना।\n\nLink चाहिए? DM में POSTER भेजो 📩\nDaily AI tricks के लिए follow करो।\n\nआपकी दुकान का अगला offer क्या है? Comment में बताओ 👇\n\n#CanvaCora #CanvaAI #SmallBusinessIndia #DukaanTips #AITools #HindiTech",
+ "dm_message": "नमस्ते! ये रहा Canva Cora का official link: https://www.canva.com/canva-cora/\n\n1. Canva खोलो, homepage पर Cora मिलेगा या editor में ऊपर बाएं C button दबाओ\n2. दुकान का नाम, offer, last date और रंग लिखकर poster बनाने को बोलो\n3. Text या price बदलो, फिर download करके Status या post पर लगाओ\n\nFree plan पर भी चलता है। अगर अभी Cora न दिखे तो rollout धीरे-धीरे हो रहा है, कुछ दिन बाद फिर देखना।",
+ "variants": {
+  "youtube": {
+   "last_scene": {
+    "text": "AI tricks के लिए subscribe करो। Link description में है।",
+    "say": "ए आई ट्रिक्स के लिए सब्सक्राइब करो। लिंक डिस्क्रिप्शन में है।",
+    "visual": {
+     "type": "cta",
+     "title": "रोज़ नई AI trick",
+     "box": "SUBSCRIBE",
+     "sub": "Link description में",
+     "icon": "🔔"
+    }
+   }
+  }
+ },
+ "cover_line": "Canva का नया AI: Cora"
+}
