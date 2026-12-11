@@ -87,4 +87,6 @@ YouTube description says "Voice: AI generated".
 - `lib/render.py` voiced video from a plan (calls `tts.py`, `music.py`)
 - `lib/qa.py` measurements + contact sheet + frames for reviewers
 - `plan_schema.md` plan format and visual types
+- `routines/` the full prompts for the scheduled runs (production A/B/C,
+  posting, DM link responder, weekly analytics)
 - `state/` config, used topics, variety log, keyword links, DM log, insights
