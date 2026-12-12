@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-12-s3",
+ "topic": "Gemini in Chrome: compare up to 10 tabs, summarize pages (Hindi)",
+ "category": "jobs",
+ "official_link": "https://support.google.com/gemini/answer/16283624",
+ "theme": "ocean",
+ "seed": 5530,
+ "voice": "hf_alpha",
+ "speed": 1.0,
+ "music": {
+  "mood": "curious",
+  "seed": 88,
+  "level_db": -24
+ },
+ "hook_style": "question",
+ "scenes": [
+  {
+   "text": "दस tabs खोलकर compare करते-करते थक गए? Chrome में ये एक button दबाओ।",
+   "say": "दस टैब्स खोलकर कंपेयर करते-करते थक गए? क्रोम में ये एक बटन दबाओ।",
+   "visual": {
+    "type": "hook",
+    "kicker": "CHROME TRICK",
+    "title": "10 tabs, एक जवाब",
+    "sub": "Gemini in Chrome",
+    "icon": "🧭"
+   }
+  },
+  {
+   "text": "Computer पर Chrome update करो। Google account से sign in करो। ऊपर Ask Gemini पर click करो।",
+   "say": "कंप्यूटर पर क्रोम अपडेट करो। गूगल अकाउंट से साइन इन करो। ऊपर, आस्क जेमिनी पर क्लिक करो।",
+   "visual": {
+    "type": "steps",
+    "title": "ऐसे चालू करो",
+    "items": [
+     "Chrome update करो",
+     "Google account से sign in",
+     "ऊपर Ask Gemini दबाओ"
+    ]
+   }
+  },
+  {
+   "text": "@ लिखकर tabs जोड़ो और पूछो। Gemini सबको मिलाकर table बना देगा।",
+   "say": "ऐट लिखकर टैब्स जोड़ो, और पूछो। जेमिनी सबको मिलाकर टेबल बना देगा।",
+   "visual": {
+    "type": "chat",
+    "title": "Example",
+    "messages": [
+     {
+      "from": "you",
+      "text": "@Job1 @Job2 @Job3 इन तीन job posts की skills और experience compare करो, table में"
+     },
+     {
+      "from": "ai",
+      "text": "ये रही table: हर job की ज़रूरी skills, experience और location..."
+     }
+    ]
+   }
+  },
+  {
+   "text": "एक बार में 10 tabs तक। लंबे article का summary। Hindi में भी पूछ सकते हो।",
+   "say": "एक बार में दस टैब्स तक। लंबे आर्टिकल का समरी। हिंदी में भी पूछ सकते हो।",
+   "visual": {
+    "type": "checklist",
+    "title": "और क्या कर सकता है?",
+    "items": [
+     "10 tabs तक एक साथ",
+     "Article का summary",
+     "Hindi में सवाल"
+    ]
+   }
+  },
+  {
+   "text": "ये Windows, Mac और Chromebook Plus पर चलता है। Incognito mode में नहीं चलता।",
+   "say": "ये विंडोज़, मैक और क्रोमबुक प्लस पर चलता है। इनकॉग्निटो मोड में नहीं चलता।",
+   "visual": {
+    "type": "compare",
+    "title": "ज़रूरी बातें",
+    "left_head": "चलेगा ✓",
+    "left": "Windows, Mac, Chromebook Plus",
+    "right_head": "नहीं चलेगा ✗",
+    "right": "Incognito mode",
+    "badge": "Sign in ज़रूरी"
+   }
+  },
+  {
+   "text": "Save करो, बाद में काम आएगा। ऐसी tricks के लिए follow और subscribe करो।",
+   "say": "सेव करो, बाद में काम आएगा। ऐसी ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "रोज़ नई AI trick",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "रोज़ एक काम की AI trick",
+    "icon": "🧭"
+   }
+  }
+ ],
+ "youtube_title": "10 tabs एक साथ compare करो: Chrome का Ask Gemini button #shorts",
+ "youtube_description": "Gemini in Chrome से आप एक साथ 10 open tabs तक के बारे में सवाल पूछ सकते हैं, compare कर सकते हैं, article का summary ले सकते हैं। India में Hindi समेत कई भारतीय भाषाओं में।\n\nकैसे चालू करें:\n1. Computer (Windows, Mac या Chromebook Plus) पर Chrome update करें\n2. Google account से Chrome में sign in करें\n3. Browser में सबसे ऊपर \"Ask Gemini\" पर click करें (पहली बार opt in करना होगा)\n4. @ लिखकर tabs जोड़ें और सवाल पूछें\n\nध्यान दें: Incognito mode में नहीं चलता। 13+ उम्र ज़रूरी। Work/school account पर admin की permission चाहिए।\n\nHelp page: https://support.google.com/gemini/answer/16283624\nVoice: AI generated\n\n#shorts #GeminiInChrome #Chrome #GoogleGemini #JobSearch #AIinHindi",
+ "youtube_tags": [
+  "Gemini in Chrome",
+  "Ask Gemini",
+  "Chrome AI",
+  "Google Gemini Hindi",
+  "compare tabs",
+  "AI tools Hindi",
+  "job search tips"
+ ],
+ "instagram_caption": "10 tabs एक साथ compare करो 🧭\n\nChrome का \"Ask Gemini\" button:\n1️⃣ Computer पर Chrome update करो\n2️⃣ Google account से sign in करो\n3️⃣ ऊपर Ask Gemini दबाओ\n4️⃣ @ लिखकर tabs जोड़ो और पूछो\n\n✅ 10 tabs तक ✅ Article summary ✅ Hindi में भी\n❌ Incognito में नहीं चलता\n\nJob posts, laptops, colleges, कुछ भी compare करो 👇\n(Voice: AI generated)\n\n#GeminiInChrome #Chrome #Gemini #JobSearch #AIinHindi #TechTips"
+}

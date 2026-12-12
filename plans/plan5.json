@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-12-s5",
+ "topic": "LinkedIn headline prompt for freshers",
+ "category": "jobs",
+ "official_link": "https://www.linkedin.com/",
+ "theme": "slate",
+ "seed": 7716,
+ "voice": "hm_omega",
+ "speed": 1.04,
+ "music": {
+  "mood": "tech",
+  "seed": 61,
+  "level_db": -24
+ },
+ "hook_style": "wrong_way",
+ "scenes": [
+  {
+   "text": "LinkedIn headline में सिर्फ Fresher लिखा है? Recruiter के search में आप पीछे रह सकते हो।",
+   "say": "लिंक्डइन हेडलाइन में सिर्फ फ्रेशर लिखा है? रिक्रूटर के सर्च में आप पीछे रह सकते हो।",
+   "visual": {
+    "type": "hook",
+    "kicker": "JOB SEEKERS",
+    "title": "सिर्फ \"Fresher\" मत लिखो",
+    "sub": "LinkedIn headline का सही तरीका",
+    "icon": "💼"
+   }
+  },
+  {
+   "text": "गलत: Fresher, looking for job। सही: role, skills और proof।",
+   "say": "गलत: फ्रेशर, लुकिंग फॉर जॉब। सही: रोल, स्किल्स, और प्रूफ।",
+   "visual": {
+    "type": "compare",
+    "title": "फर्क देखो",
+    "left_head": "गलत",
+    "left": "Fresher | Looking for job",
+    "right_head": "सही",
+    "right": "Data Analyst | Excel, SQL, Power BI | 2 projects",
+    "badge": "Keywords ज़रूरी"
+   }
+  },
+  {
+   "text": "ChatGPT, Gemini या Claude में ये prompt डालो। Brackets में अपनी असली details भरो।",
+   "say": "चैटजीपीटी, जेमिनी या क्लॉड में ये प्रॉम्प्ट डालो। ब्रैकेट्स में अपनी असली डिटेल्स भरो।",
+   "visual": {
+    "type": "prompt",
+    "title": "ये prompt copy करो",
+    "text": "मेरी skills: [ ]. Projects: [ ]. Target role: [ ]. मेरे लिए 3 LinkedIn headlines लिखो, 220 characters के अंदर, recruiter keywords के साथ।",
+    "chips": [
+     "ChatGPT",
+     "Gemini",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "text": "पहले वो role जो चाहिए। फिर top 3 skills। आखिर में एक proof, जैसे project या certificate।",
+   "say": "पहले वो रोल, जो चाहिए। फिर टॉप तीन स्किल्स। आखिर में एक प्रूफ, जैसे प्रोजेक्ट या सर्टिफिकेट।",
+   "visual": {
+    "type": "steps",
+    "title": "Headline formula",
+    "items": [
+     "Target role",
+     "Top 3 skills",
+     "Proof: project / certificate"
+    ]
+   }
+  },
+  {
+   "text": "वही skill लिखो जो सच में आती है, interview में पूछी जाएगी। Headline की limit 220 characters है।",
+   "say": "वही स्किल लिखो जो सच में आती है, इंटरव्यू में पूछी जाएगी। हेडलाइन की लिमिट दो सौ बीस कैरेक्टर्स है।",
+   "visual": {
+    "type": "bignum",
+    "kicker": "HEADLINE LIMIT",
+    "number": "220",
+    "label": "characters, सिर्फ सच्ची skills लिखो"
+   }
+  },
+  {
+   "text": "Job ढूंढ रहे दोस्त को भेजो। ऐसी tricks के लिए follow और subscribe करो।",
+   "say": "जॉब ढूंढ रहे दोस्त को भेजो। ऐसी ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "Job के लिए AI tricks",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "रोज़ एक काम की AI trick",
+    "icon": "💼"
+   }
+  }
+ ],
+ "youtube_title": "LinkedIn headline में सिर्फ \"Fresher\" मत लिखो | AI prompt #shorts",
+ "youtube_description": "Freshers के लिए LinkedIn headline formula: Target role + Top 3 skills + एक proof (project या certificate)। Headline की limit 220 characters है।\n\nPrompt (ChatGPT, Gemini या Claude में):\n\"मेरी skills: [ ]. Projects: [ ]. Target role: [ ]. मेरे लिए 3 LinkedIn headlines लिखो, 220 characters के अंदर, recruiter keywords के साथ।\"\n\nExample: Data Analyst | Excel, SQL, Power BI | 2 projects\n\nसिर्फ वही skills लिखें जो सच में आती हैं। Phone number या address headline में न डालें।\nVoice: AI generated\n\n#shorts #LinkedIn #JobSearch #Freshers #ChatGPTPrompts #AIinHindi",
+ "youtube_tags": [
+  "LinkedIn headline",
+  "LinkedIn tips Hindi",
+  "fresher jobs",
+  "job search India",
+  "ChatGPT prompt",
+  "AI tools Hindi",
+  "career tips"
+ ],
+ "instagram_caption": "LinkedIn headline में सिर्फ \"Fresher\" मत लिखो 💼\n\nFormula: Target role + Top 3 skills + एक proof\nExample: Data Analyst | Excel, SQL, Power BI | 2 projects\n\nPrompt copy करो:\n\"मेरी skills: [ ]. Projects: [ ]. Target role: [ ]. मेरे लिए 3 LinkedIn headlines लिखो, 220 characters के अंदर, recruiter keywords के साथ।\"\n\nसिर्फ सच्ची skills लिखो ✅\n\nJob ढूंढ रहे दोस्त को भेजो 👇\n(Voice: AI generated)\n\n#LinkedIn #JobSearch #Freshers #ChatGPTPrompts #AIinHindi #CareerTips"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-12-s4",
+ "topic": "ChatGPT Study mode (@study) for exam prep",
+ "category": "students",
+ "official_link": "https://help.openai.com/en/articles/11780217",
+ "theme": "paper",
+ "seed": 2209,
+ "voice": "hm_psi",
+ "speed": 1.0,
+ "music": {
+  "mood": "calm",
+  "seed": 33,
+  "level_db": -25
+ },
+ "hook_style": "stop_doing",
+ "scenes": [
+  {
+   "text": "ChatGPT से सिर्फ answer copy करते हो? Exam में वो याद नहीं रहेगा।",
+   "say": "चैटजीपीटी से सिर्फ आंसर कॉपी करते हो? एग्ज़ाम में वो याद नहीं रहेगा।",
+   "visual": {
+    "type": "hook",
+    "kicker": "EXAM TIP",
+    "title": "Answer copy करना बंद करो",
+    "sub": "ChatGPT का Study mode",
+    "icon": "✋"
+   }
+  },
+  {
+   "text": "Message की शुरुआत में @study लिखो, फिर अपना topic।",
+   "say": "मैसेज की शुरुआत में, ऐट स्टडी लिखो, फिर अपना टॉपिक।",
+   "visual": {
+    "type": "prompt",
+    "title": "शुरुआत में लिखो",
+    "text": "@study Newton के laws समझाओ, Class 9 level पर",
+    "chips": [
+     "Step-by-step",
+     "Quiz",
+     "Feedback"
+    ]
+   }
+  },
+  {
+   "text": "Normal chat सीधा पूरा answer देता है। Study mode सवाल पूछकर step-by-step समझाता है।",
+   "say": "नॉर्मल चैट सीधा पूरा आंसर देता है। स्टडी मोड सवाल पूछकर, स्टेप बाय स्टेप समझाता है।",
+   "visual": {
+    "type": "compare",
+    "title": "फर्क क्या है?",
+    "left_head": "Normal chat",
+    "left": "सीधा पूरा answer",
+    "right_head": "Study mode",
+    "right": "सवाल पूछकर step-by-step",
+    "badge": "सभी ChatGPT plans में"
+   }
+  },
+  {
+   "text": "फिर बोलो, मुझसे सवाल पूछो। ये आपकी समझ check करेगा।",
+   "say": "फिर बोलो, मुझसे सवाल पूछो। ये आपकी समझ चेक करेगा।",
+   "visual": {
+    "type": "chat",
+    "title": "Quiz mode",
+    "messages": [
+     {
+      "from": "you",
+      "text": "मुझसे Newton के पहले law पर 1 सवाल पूछो"
+     },
+     {
+      "from": "ai",
+      "text": "Bus अचानक रुके, तो आप आगे की ओर क्यों झुकते हो? पहले खुद सोचो।"
+     }
+    ]
+   }
+  },
+  {
+   "text": "अपने notes या PDF upload करो। गलत जवाब पर feedback माँगो। Textbook से मिलाकर पढ़ो।",
+   "say": "अपने नोट्स या पी डी एफ अपलोड करो। गलत जवाब पर फीडबैक माँगो। टेक्स्टबुक से मिलाकर पढ़ो।",
+   "visual": {
+    "type": "checklist",
+    "title": "Pro tips",
+    "items": [
+     "Notes / PDF upload करो",
+     "Feedback माँगो",
+     "Textbook से मिलाओ"
+    ]
+   }
+  },
+  {
+   "text": "Exam वाले दोस्त को भेजो। ऐसी tricks के लिए follow और subscribe करो।",
+   "say": "एग्ज़ाम वाले दोस्त को भेजो। ऐसी ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "पढ़ाई के लिए AI tricks",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "रोज़ एक काम की AI trick",
+    "icon": "📚"
+   }
+  }
+ ],
+ "youtube_title": "ChatGPT से answer copy करना बंद करो, Study mode use करो #shorts",
+ "youtube_description": "ChatGPT का Study mode सीधा answer देने के बजाय सवाल पूछकर, step-by-step समझाता है, quiz लेता है और feedback देता है। OpenAI के help page के मुताबिक ये सभी ChatGPT plans में web, Android और iPhone पर है।\n\nकैसे चालू करें:\n1. Message की शुरुआत में @study लिखें और Study चुनें (या + दबाकर Study search करें)\n2. अपना topic और class level लिखें\n3. बोलें: \"मुझसे सवाल पूछो\"\n4. Notes या PDF upload करके उन्हीं से पढ़ें\n\nAI गलती कर सकता है, textbook से मिलाकर पढ़ें।\n\nHelp page: https://help.openai.com/en/articles/11780217\nVoice: AI generated\n\n#shorts #ChatGPT #StudyMode #StudyTips #AIforStudents #AIinHindi",
+ "youtube_tags": [
+  "ChatGPT study mode",
+  "ChatGPT Hindi",
+  "study tips",
+  "AI for students",
+  "exam preparation",
+  "AI tools Hindi",
+  "ChatGPT tricks"
+ ],
+ "instagram_caption": "ChatGPT से answer copy करना बंद करो ✋\n\nStudy mode use करो:\n1️⃣ Message की शुरुआत में @study लिखो\n2️⃣ Topic + class level लिखो\n3️⃣ बोलो: \"मुझसे सवाल पूछो\"\n4️⃣ अपने notes / PDF upload करो\n\nये step-by-step समझाता है और quiz लेता है। Textbook से मिलाकर पढ़ो 📚\n\nExam वाले दोस्त को भेजो 👇\n(Voice: AI generated)\n\n#ChatGPT #StudyMode #StudyTips #AIforStudents #AIinHindi #ExamPrep"
+}

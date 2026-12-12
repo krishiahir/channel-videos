@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-12-s1",
+ "topic": "Google AI Plus free 1 year for college students (redeem by 31 Dec 2026)",
+ "category": "students",
+ "official_link": "https://gemini.google/in/students/",
+ "theme": "sunrise",
+ "seed": 3121,
+ "voice": "hf_beta",
+ "speed": 1.02,
+ "music": {
+  "mood": "upbeat",
+  "seed": 17,
+  "level_db": -24
+ },
+ "hook_style": "number",
+ "scenes": [
+  {
+   "text": "College student हो? Google का ₹399 वाला AI plan, एक साल free।",
+   "say": "कॉलेज स्टूडेंट हो? गूगल का तीन सौ निन्यानवे रुपये वाला ए आई प्लान, एक साल फ्री।",
+   "visual": {
+    "type": "hook",
+    "kicker": "STUDENTS",
+    "title": "Google AI Plus 1 साल FREE",
+    "sub": "Offer सिर्फ 31 Dec 2026 तक",
+    "icon": "🎓"
+   }
+  },
+  {
+   "text": "पहले 12 महीने ₹0। उसके बाद ₹399 हर महीने, अगर cancel नहीं किया।",
+   "say": "पहले बारह महीने शून्य रुपये। उसके बाद तीन सौ निन्यानवे रुपये हर महीने, अगर कैंसल नहीं किया।",
+   "visual": {
+    "type": "bignum",
+    "kicker": "12 महीने",
+    "number": "₹0",
+    "label": "फिर ₹399/महीना, अगर cancel नहीं किया"
+   }
+  },
+  {
+   "text": "Gemini की limit दोगुनी। 400 GB storage। Study Notebooks में unlimited uploads।",
+   "say": "जेमिनी की लिमिट दोगुनी। चार सौ जी बी स्टोरेज। स्टडी नोटबुक्स में अनलिमिटेड अपलोड्स।",
+   "visual": {
+    "type": "checklist",
+    "title": "क्या मिलेगा?",
+    "items": [
+     "2x Gemini limit",
+     "400 GB storage",
+     "Study Notebooks: unlimited uploads"
+    ]
+   }
+  },
+  {
+   "text": "gemini.google/in/students खोलो। Student status verify करो। Payment method जोड़ना ज़रूरी है।",
+   "say": "जेमिनी डॉट गूगल स्लैश इन स्लैश स्टूडेंट्स खोलो। स्टूडेंट स्टेटस वेरिफाई करो। पेमेंट मेथड जोड़ना ज़रूरी है।",
+   "visual": {
+    "type": "browser",
+    "title": "ऐसे लो",
+    "url": "gemini.google/in/students",
+    "lines": [
+     "1. Page खोलो",
+     "2. Student status verify करो",
+     "3. Payment method जोड़ो"
+    ]
+   }
+  },
+  {
+   "text": "उम्र 18+ और university student होना चाहिए। Renewal से पहले calendar में reminder लगा लो।",
+   "say": "उम्र अठारह साल से ज़्यादा, और यूनिवर्सिटी स्टूडेंट होना चाहिए। रिन्यूअल से पहले कैलेंडर में रिमाइंडर लगा लो।",
+   "visual": {
+    "type": "checklist",
+    "title": "ध्यान रखो",
+    "items": [
+     "18+ university student",
+     "Renewal से पहले reminder"
+    ]
+   }
+  },
+  {
+   "text": "ऐसे काम के AI updates के लिए follow और subscribe करो। अपने college group में share करो।",
+   "say": "ऐसे काम के ए आई अपडेट्स के लिए फॉलो और सब्सक्राइब करो। अपने कॉलेज ग्रुप में शेयर करो।",
+   "visual": {
+    "type": "cta",
+    "title": "ऐसे काम के AI updates",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "रोज़ एक काम की AI trick",
+    "icon": "🎓"
+   }
+  }
+ ],
+ "youtube_title": "College students के लिए Google AI Plus 1 साल FREE | 31 Dec तक #shorts",
+ "youtube_description": "Google India में eligible university students (18+) को Google AI Plus का student plan 1 साल free दे रहा है। Redeem करने की आखिरी तारीख: 31 December 2026।\n\nक्या मिलेगा:\n- Gemini की 2x usage limit\n- 400 GB storage\n- Study Notebooks, Visuals और Live में unlimited uploads\n\nकैसे लें:\n1. gemini.google/in/students खोलें\n2. Student status verify करें (हर साल verify करना होगा)\n3. Payment method जोड़ें (sign-up पर ज़रूरी)\n\nध्यान दें: trial खत्म होने के बाद, cancel न करने पर ₹399/महीना charge होगा। Renewal से पहले reminder लगा लें।\n\nOfficial page: https://gemini.google/in/students/\nVoice: AI generated\n\n#shorts #GoogleAIPlus #Gemini #AIforStudents #StudentOffer #AIinHindi",
+ "youtube_tags": [
+  "Google AI Plus",
+  "Gemini students",
+  "Gemini free students India",
+  "AI for students",
+  "student offer",
+  "AI tools Hindi",
+  "Google Gemini Hindi"
+ ],
+ "instagram_caption": "College students के लिए Google AI Plus 1 साल FREE 🎓\n\nक्या मिलेगा: 2x Gemini limit, 400 GB storage, Study Notebooks में unlimited uploads\n\nकैसे लें:\n1️⃣ gemini.google/in/students खोलें\n2️⃣ Student status verify करें\n3️⃣ Payment method जोड़ें\n\n⚠️ 18+ university students के लिए। Redeem: 31 Dec 2026 तक। 12 महीने बाद cancel न किया तो ₹399/महीना लगेगा, reminder लगा लो।\n\nअपने college group में share करो 👇\n(Voice: AI generated)\n\n#GoogleAIPlus #Gemini #AIforStudents #StudentOffer #AIinHindi #CollegeLife"
+}

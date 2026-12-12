@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-12-s2",
+ "topic": "Canva Cora AI design agent for small shops",
+ "category": "business",
+ "official_link": "https://www.canva.com/",
+ "theme": "lemon",
+ "seed": 8842,
+ "voice": "hm_omega",
+ "speed": 1.0,
+ "music": {
+  "mood": "tech",
+  "seed": 54,
+  "level_db": -24
+ },
+ "hook_style": "before_after",
+ "scenes": [
+  {
+   "text": "दुकान का poster बनाना है, पर design नहीं आता? Canva का नया AI agent Cora बना देगा।",
+   "say": "दुकान का पोस्टर बनाना है, पर डिज़ाइन नहीं आता? कैनवा का नया ए आई एजेंट, कोरा, बना देगा।",
+   "visual": {
+    "type": "poster",
+    "headline": "बस बोलो, poster तैयार",
+    "poster": {
+     "shop": "शर्मा किराना",
+     "kicker": "NEW YEAR OFFER",
+     "big": "20% OFF",
+     "line": "सभी dry fruits पर",
+     "footer": "31 Dec तक",
+     "bg": "#1d3557",
+     "fg": "#ffffff",
+     "accent": "#ffd166"
+    }
+   }
+  },
+  {
+   "text": "Cora को बस ऐसे लिखो। जितनी detail दोगे, उतना अच्छा design मिलेगा।",
+   "say": "कोरा को बस ऐसे लिखो। जितनी डिटेल दोगे, उतना अच्छा डिज़ाइन मिलेगा।",
+   "visual": {
+    "type": "prompt",
+    "title": "Cora को ऐसे बोलो",
+    "text": "मेरी किराना दुकान के लिए New Year offer का Instagram poster बनाओ: 20% off dry fruits, 31 Dec तक।",
+    "chips": [
+     "Poster",
+     "Story",
+     "Flyer"
+    ]
+   }
+  },
+  {
+   "text": "Poster, presentation, website, सब एक chat से। पूरा design editable मिलता है।",
+   "say": "पोस्टर, प्रेज़ेंटेशन, वेबसाइट, सब एक चैट से। पूरा डिज़ाइन एडिटेबल मिलता है।",
+   "visual": {
+    "type": "checklist",
+    "title": "Cora क्या करता है?",
+    "items": [
+     "Poster, presentation, website",
+     "पूरा design editable"
+    ]
+   }
+  },
+  {
+   "text": "पहले template ढूंढो, text बदलो, घंटों लगाओ। अब एक line लिखो और editable design पाओ।",
+   "say": "पहले टेम्पलेट ढूंढो, टेक्स्ट बदलो, घंटों लगाओ। अब एक लाइन लिखो, और एडिटेबल डिज़ाइन पाओ।",
+   "visual": {
+    "type": "compare",
+    "title": "फर्क देखो",
+    "left_head": "पहले",
+    "left": "Template ढूंढो, text बदलो, घंटों लगाओ",
+    "right_head": "Cora के साथ",
+    "right": "एक line लिखो, editable design पाओ",
+    "badge": "Free plan पर भी"
+   }
+  },
+  {
+   "text": "Free users को ये धीरे-धीरे मिल रहा है। Price और offer खुद check करके ही post करो।",
+   "say": "फ्री यूज़र्स को ये धीरे-धीरे मिल रहा है। प्राइस और ऑफर खुद चेक करके ही पोस्ट करो।",
+   "visual": {
+    "type": "checklist",
+    "title": "ध्यान दो",
+    "items": [
+     "Rollout धीरे-धीरे हो रहा है",
+     "Price और offer खुद check करो"
+    ]
+   }
+  },
+  {
+   "text": "दुकान वाले दोस्तों को भेजो। ऐसी tricks के लिए follow और subscribe करो।",
+   "say": "दुकान वाले दोस्तों को भेजो। ऐसी ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "दुकान के लिए AI tricks",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "रोज़ एक काम की AI trick",
+    "icon": "🛍️"
+   }
+  }
+ ],
+ "youtube_title": "बस बोलो, दुकान का poster तैयार: Canva का नया AI agent Cora #shorts",
+ "youtube_description": "Canva ने 8 December 2026 को Cora launch किया: एक AI agent जो एक chat से poster, presentation, website और social posts बनाता है, पूरी तरह editable। Free plan users के लिए भी rollout शुरू हुआ है, धीरे-धीरे सबको मिलेगा।\n\nTry करें:\n1. Canva खोलें (app या canva.com)\n2. Cora को साफ बताएँ: दुकान, offer, तारीख, format\n3. Design को अपने हिसाब से edit करें\n\nExample prompt: \"मेरी किराना दुकान के लिए New Year offer का Instagram poster बनाओ: 20% off dry fruits, 31 Dec तक।\"\n\nPost करने से पहले price और offer खुद check करें। Video में दिखाया poster एक sample है।\nVoice: AI generated\n\n#shorts #Canva #CanvaAI #SmallBusiness #DukaanTips #AIinHindi",
+ "youtube_tags": [
+  "Canva Cora",
+  "Canva AI",
+  "Canva AI Hindi",
+  "small business India",
+  "poster design AI",
+  "AI tools Hindi",
+  "dukaan marketing"
+ ],
+ "instagram_caption": "बस बोलो, दुकान का poster तैयार 🎨\n\nCanva का नया AI agent Cora (8 Dec 2026): एक chat से poster, presentation, website, सब editable।\n\nPrompt idea:\n\"मेरी किराना दुकान के लिए New Year offer का Instagram poster बनाओ: 20% off dry fruits, 31 Dec तक।\"\n\nFree users को rollout धीरे-धीरे मिल रहा है। Post से पहले price/offer खुद check करो।\n\nदुकान वाले दोस्तों को भेजो 👇\n(Voice: AI generated)\n\n#Canva #CanvaAI #SmallBusiness #Dukaan #AIinHindi #BusinessTips"
+}
