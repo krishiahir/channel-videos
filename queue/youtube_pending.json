@@ -184,5 +184,23 @@
    "Hindi to English",
    "spoken English app"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "short",
+  "video_id": "s1-guided-learning",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s1-guided-learning_short.mp4",
+  "title": "YouTube lecture se AI tutor padhayega #shorts",
+  "topic": "Gemini Guided Learning: YouTube lecture se step-by-step padhai",
+  "planned_slot": "07:15",
+  "description": "Gemini Guided Learning: lecture ka YouTube link do aur bolo 'is video se mujhe step by step padhao'. Ye beech mein sawaal aur quiz ke saath samjhata hai.\n\nOfficial link: https://support.google.com/gemini/answer/16448384?hl=en\n\nSources:\n- https://support.google.com/gemini/answer/16448384?hl=en\n- https://blog.google/products-and-platforms/products/education/guided-learning/\n\nComputer pe gemini.google.com par chalta hai; mobile app mein dheere dheere aa raha hai. Sign in zaroori hai.\n\nVoice: AI generated\n\n#shorts #StudyTips #Gemini",
+  "tags": [
+   "Gemini Guided Learning",
+   "study tips hindi",
+   "AI tutor",
+   "board exam preparation",
+   "YouTube lecture se padhai",
+   "Gemini Hindi"
+  ]
  }
 ]

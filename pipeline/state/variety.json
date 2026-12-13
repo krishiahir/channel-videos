@@ -36,5 +36,43 @@
   "sticker": "BETA",
   "music_mood": "upbeat, confident lo-fi",
   "word_count": 125
+ },
+ {
+  "date": "2026-12-14",
+  "video_id": "s1-guided-learning",
+  "slot": 1,
+  "hook_style": "contrast_wrong_to_right",
+  "scene_order": [
+   "compare",
+   "rows",
+   "prompt",
+   "inbox",
+   "grid",
+   "rows",
+   "roles",
+   "prompt",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hm_omega",
+  "speed": 1.22,
+  "poses": [
+   "point",
+   "surprised",
+   "idle",
+   "surprised",
+   "point",
+   "idle",
+   "idle",
+   "point",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   4
+  ],
+  "sticker": "COPY NAHI",
+  "music_mood": "focused, light piano-pluck",
+  "word_count": 128
  }
 ]
