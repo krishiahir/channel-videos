@@ -5,12 +5,14 @@ You publish only videos that have **both** approvals recorded
 No approval, no post.
 
 ## In a production run (preparing)
-1. Push each approved `<video_id>.mp4` and `<video_id>_cover.jpg` to the
-   orphan branch `day-YYYY-MM-DD` under `videos/`. Raw URL format:
+1. Rename the approved files to `<video_id>_reel.mp4`, `<video_id>_short.mp4`
+   and `<video_id>_cover.jpg` (the Reel's cover), and push them to the orphan branch `day-YYYY-MM-DD` under `videos/`. Raw URL format:
    `https://raw.githubusercontent.com/krishiahir/channel-videos/day-YYYY-MM-DD/videos/<file>`.
    Check that the raw URL answers HTTP 200 and the size matches.
 2. Add one entry per video to `queue/instagram.json` with its slot time (see
-   `pipeline/README.md`), caption, `cover_url`, `keyword` and `posted: false`.
+   `pipeline/README.md`), the Reel's `video_url`, caption (`post.caption` plus
+   the hashtags), `cover_url`, `keyword` and `posted: false`. YouTube uses the
+   Short file, `short_post.yt_title` and `short_post.caption`.
 3. YouTube (Windsor connector `youtube`, account 177419, action
    `upload_video`, `made_for_kids: false`, category 27 Education or 28 Science
    & Technology):
@@ -24,7 +26,10 @@ No approval, no post.
      happened (check `log/posts.csv`), upload nothing.
 4. Add the keyword to `pipeline/state/links.json`:
    `{"KEYWORD": {"url": "official link", "topic": "...", "video_id": "...",
-   "message": "Hindi DM text with the link and 2-3 steps"}}`.
+   "message": "..."}}`. With `link_route` `comment_reply` the message is the
+   public comment reply: short Hinglish, the official link, and nothing else
+   (e.g. "Ye raha link 👉 canva.com/canva-cora ... try karke batao!"). With
+   `manychat` it is the DM text with the link and 2 to 3 steps.
 5. Append the topic to `pipeline/state/topics_used.json` and the variety
    choices to `pipeline/state/variety.json`.
 

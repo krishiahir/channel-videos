@@ -1,0 +1,40 @@
+{
+  "name": "Sellbird Reel",
+  "voice": "sellbird_voice.mp3",
+  "out_dir": "out",
+  "cover": { "lines": ["AI SALES AGENT", "24/7 KAAM", "SALARY ZERO"], "highlight": 1, "sticker": "FREE", "tag": "Comment SELL" },
+  "post": {
+    "yt_title": "Ye AI raat bhar clients dhoondhta hai (FREE) #shorts",
+    "caption": "Tum so rahe ho... aur tumhara AI sales agent naye clients dhoondh raha hai. Khud businesses dhoondhta hai, personal email likhta hai, replies sambhalta hai, aur meeting book karta hai.",
+    "hashtags": ["#AI", "#Claude", "#SalesAgent", "#Automation", "#Freelancer", "#Startup", "#AItools"]
+  },
+  "beats": [
+    { "text": "Bhai, raat ke teen baje tum so rahe ho...", "headline": ["RAAT KE", "3 BAJE"], "pose": "sleep", "night": true,
+      "scene": { "type": "phone_lock", "time": "3:00", "status": "Sleep mode", "slide_up": true } },
+    { "text": "aur ek AI, tumhare liye naye clients dhoondh raha hai!", "headline": ["NAYE", "CLIENTS"], "pose": "surprised", "night": true,
+      "scene": { "type": "phone_lock", "time": "3:00", "notifications": [["AI Agent", "Found 12 new businesses"], ["AI Agent", "Email sent: Smile Dental"], ["AI Agent", "New reply: \"Let's talk!\""], ["AI Agent", "Meeting booked: Thu 11am"]] } },
+    { "text": "Na koi salary, na koi chhutti... ye chaubees ghante kaam karta hai.", "headline": ["24/7", "KAAM"],
+      "scene": { "type": "rows", "title": "Your new employee", "big": "AI Agent", "big_sub": "Working right now...",
+                 "rows": [["Salary", "Rs 40,000", "Rs 0"], ["Chhutti", "24 days", "0 days"], ["Shift", "9 to 6", "24 x 7"]] } },
+    { "text": "Ye khud aise businesses dhoondhta hai, jinko tumhare product ki sach mein zarurat hai.", "headline": ["KHUD", "DHOONDHTA HAI"],
+      "scene": { "type": "map", "query": "businesses that need you", "pins": [["Smile Dental", true], ["FitZone Gym", true], ["Urban Realty", true], ["Style Salon", false], ["Bright Coaching", true]], "result": "4 perfect matches" } },
+    { "text": "Phir har ek ko personal email likhta hai. Copy-paste spam nahi, ekdum personal!", "headline": ["SPAM NAHI,", "PERSONAL"],
+      "scene": { "type": "email", "bad_lines": ["Dear Sir/Madam,", "We are pleased to offer you the", "BEST services at LOWEST price!!!", "Click here to know more >>>"],
+                 "to": "Dr. Mehta  <mehta@smiledental.in>", "subject": "Quick idea for your Kothrud clinic",
+                 "body": ["Hi Dr. Mehta,", "Loved the new clinic in Kothrud!", "Saw your weekday slots open up -", "I can help you fill them. 10 min call?"] } },
+    { "text": "Koi reply kare? Ye padhta hai, interested logon ko alag karta hai, aur meeting tak le jaata hai.", "headline": ["REPLIES +", "MEETINGS"],
+      "scene": { "type": "inbox", "replies": [["Rahul - FitZone Gym", "Not right now, thanks", false], ["Dr. Mehta - Smile Dental", "Interesting! Can we talk Thursday?", true], ["Priya - Urban Realty", "Send me more details", true]],
+                 "meeting": { "day": "THU", "date": "18", "title": "Meeting booked", "sub": "11:00 AM - Dr. Mehta - Google Meet" } } },
+    { "text": "Freelancer ho, agency ho, ya startup... ye tumhari poori sales team hai.", "headline": ["POORI", "SALES TEAM"], "pose": "idle",
+      "scene": { "type": "roles", "items": [["Freelancer", "Clients without cold-calling", "blue"], ["Agency", "Pipeline that never sleeps", "red"], ["Startup", "Sales before hiring sales", "green"]], "stamp": "POORI SALES TEAM" } },
+    { "text": "Aur sabse badi baat? Ye bilkul free hai, aur Claude ke andar chalta hai.", "headline": ["BILKUL", "FREE"],
+      "scene": { "type": "rows", "title": "Monthly cost", "rows": [["Sales executive salary", "", "Rs 0"], ["Lead database", "", "Rs 0"], ["Extra API bill", "", "Rs 0"], ["Tool license", "", "Rs 0"]],
+                 "note": "Runs inside Claude", "stamp": "FREE", "stamp_at": 0.4 } },
+    { "text": "Naam hai... Sellbird.", "headline": ["NAAM", "HAI..."], "hold": 1.0,
+      "scene": { "type": "reveal", "reveal_word": "Sellbird.", "slug": "sellbird", "name_lines": ["SELLBIRD"], "colors": ["green"],
+                 "sub": "AI sales agent - inside Claude", "chips": ["Free", "Open-source", "24/7"] } },
+    { "text": "Link chahiye? Comment karo SELL, main seedha DM mein bhej dunga!", "headline": ["COMMENT", "SELL"],
+      "scene": { "type": "cta", "keyword": "SELL", "dm": "Ye raha tumhara Sellbird link",
+                 "comments": [["aman.builds", "bhai ye kaam karta hai??"], ["neha.design", "SELL"], ["rohit_agency", "SELL"]] } }
+  ]
+}

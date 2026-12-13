@@ -29,5 +29,5 @@ they can change). Say clearly that it is an estimate.
    (topics/categories) and 3 for the Editor/Content Lead (hook style, length,
    pacing, voice, visual types).
 4. Monetization estimate.
-5. DM keyword replies sent this week (from `pipeline/state/dm_replied.json`).
+5. Keyword link replies sent this week (from `pipeline/state/dm_replied.json`).
 Keep it under 300 words. These notes feed the next research run.

@@ -36,10 +36,13 @@ def main(mp4, workdir):
     a = [s for s in probe["streams"] if s["codec_type"] == "audio"]
     dur = float(probe["format"]["duration"])
     fps = eval(v["r_frame_rate"])
-    render = json.load(open(os.path.join(workdir, "render.json"), encoding="utf-8"))
+    rp = os.path.join(workdir, "render.json")
+    render = json.load(open(rp, encoding="utf-8")) if os.path.exists(rp) else {"scenes": [], "captions": []}
+    vw = os.path.join(workdir, "voice.wav"); mw = os.path.join(workdir, "music.wav")
+    has_v = os.path.exists(vw)
     music_db = None
-    voice_l = loudness(os.path.join(workdir, "voice.wav"))
-    music_l = loudness(os.path.join(workdir, "music.wav"))
+    voice_l = loudness(vw) if has_v else None
+    music_l = loudness(mw) if os.path.exists(mw) else None
     plan_level = None
     issues = []
     res = {
@@ -47,7 +50,7 @@ def main(mp4, workdir):
         "width": v["width"], "height": v["height"], "fps": round(fps, 2), "duration": round(dur, 2),
         "has_audio": bool(a), "final_lufs": loudness(mp4),
         "voice_lufs_raw": voice_l, "music_lufs_raw": music_l,
-        "voice_gaps_over_1s": silences(os.path.join(workdir, "voice.wav"), 1.0),
+        "voice_gaps_over_1s": silences(vw, 1.0) if has_v else [],
         "scenes": render["scenes"], "voice": render.get("voice"), "theme": render.get("theme"),
     }
     if (v["width"], v["height"]) != (1080, 1920):
@@ -86,7 +89,7 @@ def main(mp4, workdir):
         sheet.paste(Image.open(os.path.join(tiles, n)), ((i % cols) * 216, (i // cols) * 384))
     sheet.save(os.path.join(workdir, "contact_sheet.jpg"), quality=85)
     res["review_material"] = {"contact_sheet": os.path.join(workdir, "contact_sheet.jpg"),
-                              "frames_dir": fr, "captions": render["captions"]}
+                              "frames_dir": fr, "captions": render.get("captions", [])}
     json.dump(res, open(os.path.join(workdir, "qa.json"), "w"), ensure_ascii=False, indent=1)
     return res
 

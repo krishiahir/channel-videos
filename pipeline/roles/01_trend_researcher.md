@@ -45,7 +45,7 @@ tech words.
   "angle": "the original angle for this channel",
   "key_facts": ["fact 1 with exact numbers/names", "fact 2"],
   "sources": [{"url": "https://...", "what_it_confirms": "..."}],
-  "official_link": "https://official page the DM reply will send",
+  "official_link": "https://official page the link reply will send",
   "free_to_try": true,
   "trend_evidence": "why this is timely (date of launch, coverage, search interest)"
 }]

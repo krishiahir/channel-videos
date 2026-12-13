@@ -1,8 +1,11 @@
 # 6-role video pipeline
 
-Makes voiced vertical videos (1080x1920, Hindi narration, captions, quiet
-original music) that post as both an Instagram Reel and a YouTube Short, each
-approved by two reviewers before it can be posted.
+Makes 40 to 50 second vertical Hinglish explainer reels (1080x1920) in the
+channel's reel-maker style (`reel_maker/`: illustrated office, teal-hoodie
+presenter, app-screen scenes, paper headlines, 3-word captions, name reveal,
+comment-keyword CTA), voiced by the ElevenLabs Bunty voice. Each video comes in
+two versions from one voice recording: an Instagram Reel and a YouTube Short.
+Each is approved by two reviewers before it can be posted.
 
 ## Roles (instructions in `roles/`)
 | # | Role | Runs in | Does |
@@ -19,13 +22,21 @@ subagent (Agent tool) with that role's file, passes files between them, and
 enforces the review loops. Subagents never post anything themselves.
 
 ## Production run flow
-1. Setup: `bash pipeline/setup.sh` (installs the voice, fonts, models). Use a
+1. Setup: `bash pipeline/setup.sh` (installs the reel-maker fonts and
+   libraries, and the offline fallback voice). Use a
    work folder outside the repo, e.g. `~/run`.
 2. **Research:** Trend Researcher gets N+2 (N = videos this run), the used
    topics and the latest insights. Output `ideas.json`.
 3. **Idea review:** Content Lead approves, rejects, or returns ideas with
-   feedback (max 2 rounds back to the researcher), then writes N plans.
+   feedback (max 2 rounds back to the researcher), then writes N plans
+   (`reel.json` + `voice_lines.json`, see `plan_schema.md`).
+3b. **Voice:** the orchestrator makes one ElevenLabs Bunty recording per video
+   (one call only, never retried, because each call spends credits). If the
+   download host `elevenlabsusercontent.com` isn't reachable, or anything
+   fails after the call, it uses the offline Kokoro voice (`lib/kokoro_voice.py`).
 4. **Production:** one Editor subagent per video (run up to 3 at once).
+   `lib/reel_variants.py` aligns the beats on the voice once and renders both
+   the Reel and the Short.
 5. **Two reviews, in parallel, per video:** Content Lead (facts) and Video
    Quality Reviewer (craft). Both return JSON verdicts with timestamped notes.
 6. **Revisions:** if either asks for changes, the Editor fixes exactly those
@@ -60,21 +71,24 @@ Run A also keeps `queue/buffer.json` stocked with 2 approved evergreen videos,
 so a posting slot still has a video if a production run fails.
 
 ## Variety rules (so the channel doesn't look mass-produced)
-- No two videos on the same day share the same theme + voice pair; the same
-  theme at most twice a day.
-- Rotate hook styles; no hook style twice in a row.
-- Change `seed` and `music.seed` every video; rotate music moods.
-- Vary structure: different visual-type order, length 25 to 45 s.
+The look stays the same on purpose (it's the channel's brand), so everything
+else must change:
 - Topics: never repeat within 30 days (`state/topics_used.json`).
+- Rotate hook styles; no hook style twice in a row.
+- Vary the scene types and their order, the colours inside scenes, the
+  presenter poses, night/day beats and the cover sticker. Never reuse a script
+  structure word for word.
 - Record each video's choices in `state/variety.json`.
 
-## Link automation (comment / DM to get the link)
-Every video ends with a keyword ("DM में NOTES भेजो"). The DM responder
-routine reads Instagram DMs through Windsor and replies to anyone who sent a
-day's keyword with that video's official link (`state/links.json`).
-Instagram only allows a reply within 24 hours of the person's message, so it
-runs every 2 hours. Comments that contain a keyword get a short public reply
-asking them to DM the keyword (Windsor can't send a private reply to a comment).
+## Link automation (comment to get the link)
+`state/config.json` → `link_route` decides how links go out.
+- `comment_reply` (default): the Reel says "Comment karo KEYWORD, main reply
+  mein bhej dunga". The link responder routine reads comments through Windsor
+  every 2 hours and replies to each keyword comment with that video's link
+  (`state/links.json`). Windsor can't read or send Instagram DMs.
+- `manychat`: once ManyChat is set up for the keywords, the Reel promises the
+  link in DM ("main seedha DM mein bhej dunga") and ManyChat sends it; the
+  responder does nothing.
 Following is asked for, never required: it can't be checked through the API.
 
 ## Content rules (all roles)
@@ -84,9 +98,12 @@ Instagram AI label on (`is_ai_generated: true`) because the voice is AI-made;
 YouTube description says "Voice: AI generated".
 
 ## Files
-- `lib/render.py` voiced video from a plan (calls `tts.py`, `music.py`)
+- `reel_maker/` the reel-maker skill (engine, scenes, fonts, script formula)
+- `lib/reel_variants.py` Reel + Short from one spec and one voice file
+- `lib/kokoro_voice.py` offline fallback voice from `voice_lines.json`
+- `lib/render.py`, `tts.py`, `music.py` the older plain style (not used now)
 - `lib/qa.py` measurements + contact sheet + frames for reviewers
 - `plan_schema.md` plan format and visual types
 - `routines/` the full prompts for the scheduled runs (production A/B/C,
-  posting, DM link responder, weekly analytics)
+  posting, link responder, weekly analytics)
 - `state/` config, used topics, variety log, keyword links, DM log, insights

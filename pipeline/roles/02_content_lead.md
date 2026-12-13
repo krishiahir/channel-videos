@@ -15,41 +15,45 @@ For every idea from the Trend Researcher:
    what to verify, what to change). Ideas with any unverifiable core claim, or
    any finance/health/legal advice, are `rejected`.
 
-Return at most 2 rounds of `needs_work`. Then write one plan per approved idea,
-following `pipeline/plan_schema.md` exactly, and save each as
-`<workdir>/<video_id>/plan.json`.
+Return at most 2 rounds of `needs_work`. Then write the plan for each approved
+idea, following `pipeline/plan_schema.md` exactly: `<workdir>/<video_id>/reel.json`
+(the reel-maker spec) and `<workdir>/<video_id>/voice_lines.json` (the Devanagari
+narration the voice reads).
 
 ### How to write a plan that holds attention
-- **Hook (scene 1, under 4 seconds spoken):** a concrete promise or surprise
-  the video delivers. Vary the hook style across the batch: question, bold
-  claim with a number, "stop doing X", mini-story, before/after, "you're
-  doing it wrong". Never a fake claim.
-- **Narration:** sounds like a friend explaining on a call. Short sentences,
-  "आप/तुम" consistently, one idea per sentence. 70 to 110 spoken words, so the
-  video lands at 25 to 45 seconds.
-- **Value fast:** the first useful step comes by scene 2 (about second 5).
-- **Visuals:** pick a visual type per scene that shows what is said (steps for
-  steps, prompt card for a prompt, chat for an example answer, compare for
-  before/after, bignum for one number). Don't use the same type twice in a
-  row. Use an `icon` emoji on hook, bignum and cta scenes only.
-- **Link CTA (last scene, `cta`):** one keyword in capitals, 3 to 8 letters,
-  unique for the day (e.g. NOTES, RESUME, DUKAAN). Say: follow for daily AI
-  tricks, and DM the keyword to get the link. Never say the link comes only
-  if they follow; we can't check that and Instagram doesn't allow gating.
-- **Variety:** follow the variety rules in `pipeline/README.md` (theme, voice,
-  speed, music, seed, structure) and log your choices in the plan.
-- **Show the result first:** if the video promises something visible (a
-  poster, a reply, a list), open on it (`poster`, `chat`, `compare`).
-- **Two endings:** the Reel ends with the DM keyword; the Short ends with
-  subscribe + "link description में" (`variants.youtube.last_scene`).
-- **Captions and titles:** YouTube title under 70 characters with `#shorts`,
-  Instagram caption with the keyword CTA, 3 to 6 steps or facts, a question to
-  drive comments, and 5 to 7 hashtags. YouTube description includes the
-  official link, "Voice: AI generated" and the sources.
+- Read `pipeline/reel_maker/references/script-formula.md` and
+  `pipeline/reel_maker/references/spec.md` first. Use one of the examples in
+  `pipeline/reel_maker/examples/` as the pattern for the JSON, not for the words.
+- **Hook (beat 1):** a concrete problem or surprise from the viewer's life
+  (a shop owner waiting for a designer, a student up at 2 am). Vary the hook
+  style across the batch: question, bold claim with a number, mini-story,
+  before/after, "you're doing it wrong". Never a fake claim.
+- **Name reveal:** don't name the tool before the second-to-last beat.
+- **Narration:** Roman Hinglish in `text`, 110 to 130 words in 9 to 10 beats,
+  like a friend explaining. Use "..." for dramatic pauses. The Devanagari
+  `voice_lines.json` says the same words, one line per beat, then the
+  `short_cta` line.
+- **Scenes:** pick the scene type that shows what is said (`phone_lock` for
+  notifications, `prompt` for a prompt, `rows` for a list or plan, `compare`
+  for before/after, `roles` for who it's for, `reveal` for the name, `cta` last).
+  Don't use the same type three times in a row.
+- **Link CTA (last beat):** wording depends on `link_route` in
+  `pipeline/state/config.json` (see plan_schema.md). Never promise a DM unless
+  the route is `manychat`. Never say the link comes only if they follow.
+- **Two endings:** the Reel ends with the keyword CTA; `short_cta` ends the
+  YouTube Short with "link description mein" and subscribe.
+- **Variety:** the look is the same on every video, so the topic, hook,
+  scene order, colours inside scenes, presenter poses and night/day beats
+  must change. Log your choices in `reel.json` under `"variety"`.
+- **Captions and titles:** `post.yt_title` under 70 characters; Instagram
+  `post.caption` with the keyword CTA, 3 to 6 facts and a question to drive
+  comments; 5 to 7 hashtags. `short_post.yt_title` adds `#shorts`;
+  `short_post.caption` includes the official link, "Voice: AI generated" and
+  the sources.
 
 ## Job B: fact-check a finished video
-You get the plan, the caption track (`render.json` captions with times), the
-frames and `qa.json`. Check that every spoken and on-screen claim matches the
+You get `reel.json`, `voice_lines.json`, the alignment printout (beat times),
+the frames and `qa.json` for both the Reel and the Short. Check that every spoken and on-screen claim matches the
 sources, the keyword and link are right, the titles/captions make no claim the
 video doesn't support, and nothing breaks the hard rules (see role 1).
 

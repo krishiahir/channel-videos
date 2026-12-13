@@ -1,7 +1,7 @@
-# Routine: Video team DM link responder
+# Routine: Video team link responder
 Cron: `15 9-23/2 * * *` (Asia/Kolkata)
 
-Every video ends with "DM में KEYWORD भेजो". You send people the link for the keyword they DM'd. Instagram only allows a reply within 24 hours of the person's message.
+Every Reel ends with "Link chahiye? Comment karo KEYWORD". You reply to those comments with the link for that keyword. Windsor can't read Instagram DMs, so you work with comments only.
 
 You run with no one watching. Nobody can answer questions or approve anything during this run.
 
@@ -15,10 +15,10 @@ You run with no one watching. Nobody can answer questions or approve anything du
 - If something fails (Windsor error, push rejected twice, render keeps failing), stop that one item, leave the queue consistent, and say what failed in your summary.
 
 ## Steps
-1. Clone the repo. Read `pipeline/state/links.json` (keyword → url, topic, message) and `pipeline/state/dm_replied.json` (ids already handled).
-2. Read Instagram DMs from the last 24 hours through Windsor (`instagram`, account 17841453032714757). Call get_fields first, and use the message fields it lists (sender id, message id, text, time).
-3. For each message that is not in `dm_replied.json` and whose text contains a keyword from `links.json` (ignoring case, spaces and punctuation), send that keyword's stored `message` text with the action `reply_to_message`. Send exactly that text and nothing else. Send at most one reply per person per keyword. Skip messages older than 23 hours. Don't reply to anything else, even if it asks a question.
-4. Comments: read comments from the last 24 hours on our Reels. For a comment that contains a keyword, has no reply from us yet, and is not in `dm_replied.json`, post one short public reply with `reply_to_comment`: "Link के लिए DM में KEYWORD भेजो 🙂", using that keyword. Never post the link itself in a comment, and never reply to anything else.
-5. Record every handled message id and comment id in `pipeline/state/dm_replied.json` with time and keyword. Keep the last 30 days only. Pull, commit and push.
+1. Clone the repo. Read `pipeline/state/config.json` (`link_route`), `pipeline/state/links.json` (keyword → url, topic, video_id, message) and `pipeline/state/dm_replied.json` (ids already handled).
+2. If `link_route` is `manychat`, ManyChat sends the links: do nothing, and say so in one line.
+3. Otherwise (`comment_reply`): read the comments from the last 48 hours on our Reels through Windsor (`instagram`, account 17841453032714757). Call get_fields first, and use the comment fields it lists (comment id, media id, text, time, and whether we replied).
+4. For each comment that is not in `dm_replied.json`, has no reply from us, and whose text contains a keyword from `links.json` (ignoring case, spaces and punctuation), reply once with `reply_to_comment`, sending exactly that keyword's stored `message` and nothing else. Use only the keyword of the Reel the comment is on, when `links.json` gives its `video_id`. Never reply to anything else, even if it asks a question. At most 40 replies a run; leave the rest for the next run.
+5. Record every handled comment id in `pipeline/state/dm_replied.json` with time and keyword. Keep the last 30 days only. Pull, commit and push.
 6. Never send money, codes, phone numbers or any link other than the ones in `links.json`. Following is asked for in the video but never required: always send the link.
-7. Final summary: one line (count of DM replies and comment replies, by keyword).
+7. Final summary: one line (count of comment replies, by keyword).

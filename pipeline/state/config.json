@@ -1,5 +1,12 @@
 {
  "windsor_plan": "free",
  "videos_per_day": 10,
- "timezone": "Asia/Kolkata"
+ "timezone": "Asia/Kolkata",
+ "style": "reel_maker",
+ "voice": "elevenlabs",
+ "elevenlabs_voice_id": "ibbx9zDYGvLgtYzRbqqG",
+ "elevenlabs_voice_name": "Bunty",
+ "elevenlabs_model": "eleven_v4",
+ "fallback_voice": "kokoro:hm_omega",
+ "link_route": "comment_reply"
 }

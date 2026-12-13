@@ -1,0 +1,43 @@
+{
+  "name": "UI UX Pro Max Reel",
+  "voice": "story_voice.mp3",
+  "out_dir": "out",
+  "cover": { "lines": ["SCROLL KARO", "TRAIN CHALEGI", "AI WEBSITE"], "highlight": 1, "sticker": "MINUTES MEIN", "tag": "Comment STORY" },
+  "post": {
+    "yt_title": "AI ne ye animated website minutes mein banayi #shorts",
+    "caption": "Ek website khulti hai... scroll karo aur train chal padti hai. Topic do, AI khud kahani, colours aur fonts chunta hai aur smooth animated storyteller website banata hai.",
+    "hashtags": ["#AI", "#Claude", "#WebDesign", "#UIUX", "#Website", "#NoCode", "#AItools"]
+  },
+  "beats": [
+    { "text": "Bhai, ek website khulti hai... aur tum scroll karte ho.", "headline": ["EK WEBSITE", "KHULTI HAI"],
+      "scene": { "type": "browser_footage", "frames": "rec_frames", "url": "pmmodi-blue.vercel.app", "start": 0, "speed": 1.0 } },
+    { "text": "Aur achanak, ek train chal padti hai!", "headline": ["TRAIN", "CHAL PADI!"], "pose": "surprised",
+      "scene": { "type": "browser_footage", "frames": "rec_frames", "url": "pmmodi-blue.vercel.app", "start": 5.6, "speed": 1.3 } },
+    { "text": "Har scroll pe ek naya station, ek nayi kahani.", "headline": ["HAR SCROLL,", "NAYI KAHANI"],
+      "scene": { "type": "browser_footage", "frames": "rec_frames", "url": "pmmodi-blue.vercel.app", "start": 9.0, "speed": 2.0 } },
+    { "text": "Ye kisi designer ne hafton mein nahi banaya... ek AI ne banaya, minton mein.", "headline": ["DESIGNER?", "NAHI. AI."],
+      "scene": { "type": "compare", "title": "Ek story website banane mein...", "left": { "label": "Designer", "value": "3 hafte" },
+                 "right": { "label": "AI", "value": "minutes" }, "stamp": "AI NE BANAYA" } },
+    { "text": "Tum bas topic batao. Ye khud kahani dhoondhta hai, colours chunta hai, fonts chunta hai.", "headline": ["BAS TOPIC", "BATAO"],
+      "scene": { "type": "prompt", "prompt": "Ek train journey ki story website banao",
+                 "results": [{ "label": "STORY", "value": "Journey - railway ka safar" },
+                             { "label": "COLOURS", "colors": ["#FBEDD9", "#EE9E40", "#2C3B61", "#CC4033", "#73B373"] },
+                             { "label": "FONTS", "value": "Hindi headlines + clean body" }] } },
+    { "text": "Aur phir banata hai, ek smooth, animated, scroll wali storyteller website.", "headline": ["SMOOTH +", "ANIMATED"],
+      "scene": { "type": "browser_footage", "frames": "rec_frames", "url": "pmmodi-blue.vercel.app", "start": 15.6, "speed": 2.15 } },
+    { "text": "Brand ho, portfolio ho, launch ho, ya kisi ki life story... sab kuch ek film jaisa lagta hai.", "headline": ["SAB KUCH", "FILM JAISA"], "pose": "idle",
+      "scene": { "type": "grid", "stamp": "FILM JAISA", "items": [
+        { "title": "BRAND", "sub": "launches in style", "bg": "#125A5C", "fg": "#F7F7F2", "accent": "#FF8C5C" },
+        { "title": "PORTFOLIO", "sub": "your work, your story", "bg": "#F7F5ED", "fg": "#1A1A1F", "accent": "#D94D40" },
+        { "title": "LAUNCH", "sub": "countdown begins", "bg": "#1A1433", "fg": "#FFFFFF", "accent": "#BFFF4D" },
+        { "title": "LIFE STORY", "sub": "har padaav, ek kahani", "bg": "#7A2130", "fg": "#FAF5ED", "accent": "#F2B03D" } ] } },
+    { "text": "Na designer ki fees, na coding ka tension.", "headline": ["NA FEES,", "NA CODING"],
+      "scene": { "type": "code_cost", "title": "Designer fees", "old": "Rs 50,000", "new": "Rs 0", "code_line": "0 lines of code", "stamp": "NO TENSION" } },
+    { "text": "Naam hai... UI UX Pro Max. Ek Claude skill.", "headline": ["NAAM", "HAI..."],
+      "scene": { "type": "reveal", "reveal_word": "UI", "path": "claude  >  skills", "slug": "ui-ux-pro-max", "name_lines": ["UI UX", "PRO MAX"],
+                 "colors": ["ink", "#7A2130"], "sub": "Ek Claude skill", "chips": ["Story scroll", "Animations", "Any topic"] } },
+    { "text": "Link chahiye? Comment karo STORY, main seedha DM mein bhej dunga!", "headline": ["COMMENT", "STORY"],
+      "scene": { "type": "cta", "keyword": "STORY", "dm": "Ye raha UI UX Pro Max link",
+                 "comments": [["aman.builds", "bhai ye kaise banaya??"], ["neha.design", "STORY"], ["rohit.agency", "STORY"]] } }
+  ]
+}
