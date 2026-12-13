@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-13-s1",
+ "topic": "Previous year papers se important topics (ChatGPT file upload)",
+ "category": "students",
+ "theme": "midnight",
+ "seed": 7311,
+ "voice": "hf_alpha",
+ "speed": 1.03,
+ "music": {
+  "mood": "curious",
+  "seed": 12,
+  "level_db": -24
+ },
+ "hook_style": "number",
+ "scenes": [
+  {
+   "text": "पिछले 5 साल के papers। AI बताएगा कौन सा chapter बार-बार आया।",
+   "say": "पिछले पाँच साल के पेपर्स। ए आई बताएगा कौन सा चैप्टर बार बार आया।",
+   "visual": {
+    "type": "hook",
+    "kicker": "EXAM TIP",
+    "title": "5 साल के papers, 1 table",
+    "sub": "कौन सा chapter सबसे ज़्यादा आया?",
+    "icon": "📄"
+   }
+  },
+  {
+   "text": "ChatGPT खोलो और + दबाओ। पिछले 5 साल के papers की PDF या photos डालो। फिर नीचे वाला prompt paste करो।",
+   "say": "चैटजीपीटी खोलो और प्लस दबाओ। पिछले पाँच साल के पेपर्स की पी डी एफ या फ़ोटोज़ डालो। फिर नीचे वाला प्रॉम्प्ट पेस्ट करो।",
+   "visual": {
+    "type": "steps",
+    "title": "3 steps",
+    "items": [
+     "ChatGPT खोलो, + दबाओ",
+     "5 साल के papers डालो",
+     "Prompt paste करो"
+    ]
+   }
+  },
+  {
+   "text": "ये prompt copy करो। AI chapter-wise table बना देगा।",
+   "say": "ये प्रॉम्प्ट कॉपी करो। ए आई चैप्टर वाइज़ टेबल बना देगा।",
+   "visual": {
+    "type": "prompt",
+    "title": "Prompt copy करो",
+    "text": "इन papers में हर chapter से कितने सवाल और कितने marks आए? Table बनाओ, सबसे ज़्यादा marks वाले chapter ऊपर।",
+    "chips": [
+     "Chapter-wise",
+     "Marks",
+     "Ranking"
+    ]
+   }
+  },
+  {
+   "text": "फिर पूछो, पहले किन chapters पर focus करूँ? AI table के हिसाब से order बता देगा।",
+   "say": "फिर पूछो, पहले किन चैप्टर्स पर फ़ोकस करूँ? ए आई टेबल के हिसाब से ऑर्डर बता देगा।",
+   "visual": {
+    "type": "chat",
+    "title": "Revision plan",
+    "messages": [
+     {
+      "from": "you",
+      "text": "पहले किन 3 chapters पर focus करूँ?"
+     },
+     {
+      "from": "ai",
+      "text": "Table में सबसे ऊपर वाले 3 chapters से शुरू करो, फिर बाकी।"
+     }
+    ]
+   }
+  },
+  {
+   "text": "इस साल syllabus बदला हो तो check करो। AI गिनती में गलती कर सकता है। पूरा syllabus फिर भी पढ़ो।",
+   "say": "इस साल सिलेबस बदला हो तो चेक करो। ए आई गिनती में गलती कर सकता है। पूरा सिलेबस फिर भी पढ़ो।",
+   "visual": {
+    "type": "checklist",
+    "title": "ध्यान रखो",
+    "items": [
+     "Syllabus बदला? check करो",
+     "AI गलती कर सकता है",
+     "पूरा syllabus पढ़ो"
+    ]
+   }
+  },
+  {
+   "text": "काम का लगा तो दोस्त को भेजो। ऐसी AI tricks के लिए follow और subscribe करो।",
+   "say": "काम का लगा तो दोस्त को भेजो। ऐसी ए आई ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "Smart revision, रोज़",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "रोज़ एक काम की AI trick",
+    "icon": "🎯"
+   }
+  }
+ ],
+ "youtube_title": "5 साल के Question Papers से Important Topics निकालो, AI से | Exam Tip #shorts",
+ "youtube_description": "Exam से पहले पता करो कि पिछले सालों में कौन से chapters से सबसे ज़्यादा सवाल आए।\n\nकैसे करें:\n1. ChatGPT खोलें और + दबाकर पिछले 5 साल के question papers की PDF या photos डालें\n2. Prompt: \"इन papers में हर chapter से कितने सवाल और कितने marks आए? Table बनाओ, सबसे ज़्यादा marks वाले chapter ऊपर।\"\n3. फिर पूछें: \"पहले किन 3 chapters पर focus करूँ?\"\n\nध्यान दें: Free plan में भी files/images upload कर सकते हैं, पर upload की limit है। इस साल syllabus बदला हो तो check करें। AI गिनती में गलती कर सकता है, इसलिए पूरा syllabus फिर भी पढ़ें।\n\nVoice: AI generated\n\n#shorts #ExamTips #BoardExam #StudyTips #ChatGPT #AIforStudents #AIinHindi",
+ "youtube_tags": [
+  "previous year question paper",
+  "important topics",
+  "board exam tips",
+  "ChatGPT for students",
+  "study tips Hindi",
+  "AI tools Hindi",
+  "exam preparation"
+ ],
+ "instagram_caption": "5 साल के papers, 1 table 📄\n\nAI से पता करो कौन सा chapter सबसे ज़्यादा आया:\n1️⃣ ChatGPT में + दबाकर पिछले 5 साल के papers डालो\n2️⃣ Prompt: \"हर chapter से कितने सवाल और marks आए? Table बनाओ, सबसे ज़्यादा वाले ऊपर\"\n3️⃣ पूछो: \"पहले किन 3 chapters पर focus करूँ?\"\n\n⚠️ Syllabus बदला हो तो check करो। AI गलती कर सकता है, पूरा syllabus पढ़ो।\n\nExam वाले दोस्त को भेजो 👇\n(Voice: AI generated)\n\n#ExamTips #BoardExam #StudyTips #ChatGPT #AIforStudents #AIinHindi"
+}

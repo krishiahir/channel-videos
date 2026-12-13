@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-13-s4",
+ "topic": "AI se Google review ka reply (small business)",
+ "category": "business",
+ "theme": "sunrise",
+ "seed": 3388,
+ "voice": "hm_psi",
+ "speed": 0.98,
+ "music": {
+  "mood": "calm",
+  "seed": 63,
+  "level_db": -25
+ },
+ "hook_style": "before_after",
+ "scenes": [
+  {
+   "text": "Customer ने 1 star दिया? गुस्से में reply मत करो।",
+   "say": "कस्टमर ने वन स्टार दिया? गुस्से में रिप्लाई मत करो।",
+   "visual": {
+    "type": "hook",
+    "kicker": "DUKAAN TIP",
+    "title": "1 star review आया?",
+    "sub": "AI से शांत और सही reply",
+    "icon": "⭐"
+   }
+  },
+  {
+   "text": "गुस्से वाला reply नए customers को भगा सकता है। माफ़ी और solution वाला reply भरोसा बनाता है।",
+   "say": "गुस्से वाला रिप्लाई नए कस्टमर्स को भगा सकता है। माफ़ी और सॉल्यूशन वाला रिप्लाई भरोसा बनाता है।",
+   "visual": {
+    "type": "compare",
+    "title": "कौन सा reply?",
+    "left_head": "गुस्से वाला",
+    "left": "\"आप गलत हो!\"",
+    "right_head": "AI वाला",
+    "right": "माफ़ी + solution",
+    "badge": "नए customers भी पढ़ते हैं"
+   }
+  },
+  {
+   "text": "Review copy करो और ये prompt ChatGPT या Gemini में डालो।",
+   "say": "रिव्यू कॉपी करो और ये प्रॉम्प्ट चैटजीपीटी या जेमिनाई में डालो।",
+   "visual": {
+    "type": "prompt",
+    "title": "Prompt copy करो",
+    "text": "मैं एक दुकान का owner हूँ। इस review का polite reply 3 lines में लिखो: माफ़ी माँगो और बताओ हम क्या सुधारेंगे। Review: [यहाँ paste करो]",
+    "chips": [
+     "Polite",
+     "3 lines",
+     "Hindi / English"
+    ]
+   }
+  },
+  {
+   "text": "Customer ने लिखा, delivery late थी। AI ने माफ़ी और solution के साथ reply लिखा।",
+   "say": "कस्टमर ने लिखा, डिलीवरी लेट थी। ए आई ने माफ़ी और सॉल्यूशन के साथ रिप्लाई लिखा।",
+   "visual": {
+    "type": "chat",
+    "title": "Example",
+    "messages": [
+     {
+      "from": "you",
+      "text": "Review: Order 2 घंटे late आया। ⭐"
+     },
+     {
+      "from": "ai",
+      "text": "देर के लिए माफ़ी। हम delivery का समय सुधार रहे हैं। अगली बार हमें सीधा call करें।"
+     }
+    ]
+   }
+  },
+  {
+   "text": "कोई झूठा offer या promise मत लिखो। Customer की personal details मत डालो। Post से पहले reply खुद पढ़ो।",
+   "say": "कोई झूठा ऑफ़र या प्रॉमिस मत लिखो। कस्टमर की पर्सनल डिटेल्स मत डालो। पोस्ट से पहले रिप्लाई खुद पढ़ो।",
+   "visual": {
+    "type": "checklist",
+    "title": "ध्यान रखो",
+    "items": [
+     "झूठा promise नहीं",
+     "Personal details नहीं",
+     "Post से पहले पढ़ो"
+    ]
+   }
+  },
+  {
+   "text": "काम का लगा तो दोस्त को भेजो। ऐसी AI tricks के लिए follow और subscribe करो।",
+   "say": "काम का लगा तो दोस्त को भेजो। ऐसी ए आई ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "दुकान के लिए AI tricks",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "दुकान वाले दोस्त को भेजो",
+    "icon": "🛍️"
+   }
+  }
+ ],
+ "youtube_title": "1 Star Review आया? AI से Polite Reply लिखो | Dukaan Tip #shorts",
+ "youtube_description": "Bad review पर गुस्से में reply करने की बजाय AI से शांत, polite reply लिखवाएँ। नए customers भी आपके replies पढ़ते हैं।\n\nकैसे करें:\n1. Review copy करें\n2. ChatGPT या Gemini में prompt डालें: \"मैं एक दुकान का owner हूँ। इस review का polite reply 3 lines में लिखो: माफ़ी माँगो और बताओ हम क्या सुधारेंगे। Review: [paste]\"\n3. Reply पढ़कर, अपनी दुकान के हिसाब से बदलकर post करें\n\nध्यान दें: झूठा offer या promise न लिखें, customer की personal details न डालें। Video में दिखाया review और reply एक example है।\n\nVoice: AI generated\n\n#shorts #SmallBusiness #GoogleReviews #Dukaan #ChatGPTPrompts #AIinHindi #BusinessTips",
+ "youtube_tags": [
+  "google review reply",
+  "small business tips",
+  "customer review reply",
+  "ChatGPT for business",
+  "dukaan tips",
+  "AI tools Hindi",
+  "business tips Hindi"
+ ],
+ "instagram_caption": "1 star review आया? गुस्से में reply मत करो ⭐\n\nAI prompt:\n\"मैं एक दुकान का owner हूँ। इस review का polite reply 3 lines में लिखो: माफ़ी माँगो और बताओ हम क्या सुधारेंगे। Review: [paste]\"\n\n✅ माफ़ी + solution\n❌ झूठा offer या promise नहीं\n❌ Customer की personal details नहीं\n\nदुकान वाले दोस्त को भेजो 👇\n(Voice: AI generated)\n\n#SmallBusiness #GoogleReviews #Dukaan #ChatGPTPrompts #AIinHindi #BusinessTips"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-13-s2",
+ "topic": "Resume vs job description keyword gap prompt",
+ "category": "jobs",
+ "theme": "mint",
+ "seed": 5523,
+ "voice": "hm_omega",
+ "speed": 1.02,
+ "music": {
+  "mood": "upbeat",
+  "seed": 41,
+  "level_db": -24
+ },
+ "hook_style": "wrong_way",
+ "scenes": [
+  {
+   "text": "हर job पर एक ही resume भेजते हो? ये गलती मत करो।",
+   "say": "हर जॉब पर एक ही रिज़्यूमे भेजते हो? ये गलती मत करो।",
+   "visual": {
+    "type": "hook",
+    "kicker": "JOB TIP",
+    "title": "एक resume, हर job?",
+    "sub": "Job description से match करो",
+    "icon": "🎯"
+   }
+  },
+  {
+   "text": "Job post से पूरा description copy करो। ChatGPT में अपना resume paste करो, phone और address हटाकर। फिर ये prompt लिखो।",
+   "say": "जॉब पोस्ट से पूरा डिस्क्रिप्शन कॉपी करो। चैटजीपीटी में अपना रिज़्यूमे पेस्ट करो, फ़ोन और एड्रेस हटाकर। फिर ये प्रॉम्प्ट लिखो।",
+   "visual": {
+    "type": "steps",
+    "title": "ऐसे करो",
+    "items": [
+     "Job description copy करो",
+     "Resume paste करो (phone/address हटाकर)",
+     "Prompt लिखो"
+    ]
+   }
+  },
+  {
+   "text": "ये prompt copy करो। AI आपके resume को job description से मिलाकर देखेगा।",
+   "say": "ये प्रॉम्प्ट कॉपी करो। ए आई आपके रिज़्यूमे को जॉब डिस्क्रिप्शन से मिलाकर देखेगा।",
+   "visual": {
+    "type": "prompt",
+    "title": "Prompt",
+    "text": "इस job description और मेरे resume को compare करो। कौन से ज़रूरी skills और keywords मेरे resume में missing हैं? List बनाओ।",
+    "chips": [
+     "Missing skills",
+     "Keywords",
+     "Match"
+    ]
+   }
+  },
+  {
+   "text": "AI बताएगा कौन से keywords match हैं। और कौन से missing हैं।",
+   "say": "ए आई बताएगा कौन से कीवर्ड्स मैच हैं। और कौन से मिसिंग हैं।",
+   "visual": {
+    "type": "compare",
+    "title": "Example result",
+    "left_head": "Match",
+    "left": "Excel, Communication",
+    "right_head": "Missing",
+    "right": "SQL, Power BI",
+    "badge": "Example"
+   }
+  },
+  {
+   "text": "सिर्फ वही skill जोड़ो जो सच में आती है। Missing skill के लिए छोटा project बनाओ। हर job के लिए resume थोड़ा बदलो।",
+   "say": "सिर्फ वही स्किल जोड़ो जो सच में आती है। मिसिंग स्किल के लिए छोटा प्रोजेक्ट बनाओ। हर जॉब के लिए रिज़्यूमे थोड़ा बदलो।",
+   "visual": {
+    "type": "checklist",
+    "title": "Rule",
+    "items": [
+     "सिर्फ सच्ची skills",
+     "Missing skill = छोटा project",
+     "हर job, थोड़ा नया resume"
+    ]
+   }
+  },
+  {
+   "text": "काम का लगा तो दोस्त को भेजो। ऐसी AI tricks के लिए follow और subscribe करो।",
+   "say": "काम का लगा तो दोस्त को भेजो। ऐसी ए आई ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "Job search की AI tricks",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "Job ढूंढ रहे दोस्त को भेजो",
+    "icon": "💼"
+   }
+  }
+ ],
+ "youtube_title": "हर Job पर एक ही Resume? AI से Job Description Match करो #shorts",
+ "youtube_description": "Apply करने से पहले अपने resume को job description से match करो।\n\nकैसे करें:\n1. Job post से पूरा job description copy करें\n2. ChatGPT (या Gemini/Claude) में अपना resume paste करें, phone number और address हटाकर\n3. Prompt: \"इस job description और मेरे resume को compare करो। कौन से ज़रूरी skills और keywords मेरे resume में missing हैं? List बनाओ।\"\n\nRule: सिर्फ वही skills लिखें जो सच में आती हैं। Missing skill के लिए छोटा project बनाएँ। Video में दिखाया result सिर्फ example है।\n\nVoice: AI generated\n\n#shorts #JobSearch #Resume #Freshers #ChatGPTPrompts #AIinHindi #CareerTips",
+ "youtube_tags": [
+  "resume tips",
+  "job description",
+  "resume keywords",
+  "ChatGPT resume",
+  "freshers jobs",
+  "job search India",
+  "AI tools Hindi"
+ ],
+ "instagram_caption": "हर job पर एक ही resume? ❌\n\nApply से पहले AI से match करो:\n1️⃣ Job description copy करो\n2️⃣ Resume paste करो (phone/address हटाकर)\n3️⃣ Prompt: \"इस job description और मेरे resume को compare करो। कौन से skills और keywords missing हैं? List बनाओ।\"\n\n✅ सिर्फ सच्ची skills लिखो\n✅ Missing skill के लिए छोटा project बनाओ\n\nJob ढूंढ रहे दोस्त को भेजो 👇\n(Voice: AI generated)\n\n#JobSearch #Resume #Freshers #ChatGPTPrompts #AIinHindi #CareerTips"
+}

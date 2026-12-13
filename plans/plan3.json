@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-13-s3",
+ "topic": "ChatGPT Live Dictation (all plans, Nov 2026)",
+ "category": "tool",
+ "theme": "neon",
+ "seed": 9042,
+ "voice": "hf_beta",
+ "speed": 1.05,
+ "music": {
+  "mood": "tech",
+  "seed": 77,
+  "level_db": -24
+ },
+ "hook_style": "question",
+ "scenes": [
+  {
+   "text": "Typing slow लगती है? अब ChatGPT में बोलो, text साथ-साथ लिखा जाएगा।",
+   "say": "टाइपिंग स्लो लगती है? अब चैटजीपीटी में बोलो, टेक्स्ट साथ साथ लिखा जाएगा।",
+   "visual": {
+    "type": "hook",
+    "kicker": "NEW IN CHATGPT",
+    "title": "बोलो, text लाइव",
+    "sub": "Live Dictation",
+    "icon": "🎙️"
+   }
+  },
+  {
+   "text": "OpenAI ने 18 November को Live Dictation निकाला। ये सभी ChatGPT plans में आ रहा है।",
+   "say": "ओपन ए आई ने अठारह नवंबर को लाइव डिक्टेशन निकाला। ये सभी चैटजीपीटी प्लान्स में आ रहा है।",
+   "visual": {
+    "type": "bignum",
+    "number": "18 Nov",
+    "label": "सभी plans में rollout",
+    "kicker": "LIVE DICTATION",
+    "icon": "🗓️"
+   }
+  },
+  {
+   "text": "Chat box में mic icon दबाओ, Voice button नहीं। बोलना शुरू करो। Text देखने के लिए waveform पर tap करो। भेजने से पहले text check करो।",
+   "say": "चैट बॉक्स में माइक आइकन दबाओ, वॉइस बटन नहीं। बोलना शुरू करो। टेक्स्ट देखने के लिए वेवफ़ॉर्म पर टैप करो। भेजने से पहले टेक्स्ट चेक करो।",
+   "visual": {
+    "type": "steps",
+    "title": "कैसे use करें",
+    "items": [
+     "Mic icon दबाओ",
+     "बोलना शुरू करो",
+     "Waveform tap = text दिखे",
+     "भेजने से पहले check"
+    ]
+   }
+  },
+  {
+   "text": "Dictation बस आपकी बात को text बनाता है। Voice में AI से बातचीत होती है।",
+   "say": "डिक्टेशन बस आपकी बात को टेक्स्ट बनाता है। वॉइस में ए आई से बातचीत होती है।",
+   "visual": {
+    "type": "compare",
+    "title": "दोनों अलग हैं",
+    "left_head": "Dictation",
+    "left": "बोलो → text",
+    "right_head": "Voice",
+    "right": "AI से बातचीत",
+    "badge": "Rollout धीरे-धीरे"
+   }
+  },
+  {
+   "text": "लंबा email या application। Class के notes। बड़े prompts बिना typing।",
+   "say": "लंबा ईमेल या एप्लिकेशन। क्लास के नोट्स। बड़े प्रॉम्प्ट्स बिना टाइपिंग।",
+   "visual": {
+    "type": "checklist",
+    "title": "कहाँ काम आएगा",
+    "items": [
+     "Email / application",
+     "Class notes",
+     "लंबे prompts"
+    ]
+   }
+  },
+  {
+   "text": "काम का लगा तो दोस्त को भेजो। ऐसी AI tricks के लिए follow और subscribe करो।",
+   "say": "काम का लगा तो दोस्त को भेजो। ऐसी ए आई ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "नए AI features, सबसे पहले",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "अभी न दिखे तो app update करो",
+    "icon": "⚡"
+   }
+  }
+ ],
+ "youtube_title": "ChatGPT में बोलो, Text Live लिखा जाएगा: Live Dictation कैसे use करें #shorts",
+ "youtube_description": "OpenAI ने 18 November 2026 को ChatGPT में Live Dictation शुरू किया: आप बोलते हैं और आपकी बात साथ-साथ text बनती है। Release notes के मुताबिक ये सभी ChatGPT plans में, iOS, Android, web और desktop पर धीरे-धीरे rollout हो रहा है। 10 मिनट वाली recording limit भी हटा दी गई है।\n\nकैसे use करें:\n1. Text chat में mic icon दबाएँ (Voice button नहीं)\n2. बोलना शुरू करें\n3. Text दिखाने/छुपाने के लिए waveform पर tap करें\n4. Send से पहले text पढ़कर ठीक करें\n\nअभी न दिखे तो app update करें, rollout धीरे-धीरे है। OpenAI ने supported languages की list नहीं दी है, पहले एक छोटा sentence try करें।\n\nRelease notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes\nVoice: AI generated\n\n#shorts #ChatGPT #LiveDictation #AINews #AIinHindi #TechTips",
+ "youtube_tags": [
+  "ChatGPT live dictation",
+  "ChatGPT new feature",
+  "ChatGPT Hindi",
+  "voice typing",
+  "AI news Hindi",
+  "AI tools Hindi",
+  "ChatGPT tips"
+ ],
+ "instagram_caption": "Typing slow? ChatGPT में बोलो, text live लिखा जाएगा 🎙️\n\nLive Dictation (18 Nov 2026, सभी plans में rollout):\n1️⃣ Chat box में mic icon दबाओ (Voice नहीं)\n2️⃣ बोलो\n3️⃣ Text देखने के लिए waveform पर tap करो\n4️⃣ भेजने से पहले check करो\n\nअभी न दिखे तो app update करो, rollout धीरे-धीरे है।\n\nTag करो उस दोस्त को जो लंबे messages type करता है 👇\n(Voice: AI generated)\n\n#ChatGPT #LiveDictation #AINews #AIinHindi #TechTips #Productivity"
+}

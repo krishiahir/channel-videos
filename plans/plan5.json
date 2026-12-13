@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-13-s5",
+ "topic": "ChatGPT se handwritten answer check karao (photo upload)",
+ "category": "students",
+ "theme": "paper",
+ "seed": 6120,
+ "voice": "hf_alpha",
+ "speed": 0.97,
+ "music": {
+  "mood": "calm",
+  "seed": 29,
+  "level_db": -25
+ },
+ "hook_style": "story",
+ "scenes": [
+  {
+   "text": "Answer लिख लिया, पर पता नहीं कितने marks मिलेंगे? AI से check कराओ।",
+   "say": "आंसर लिख लिया, पर पता नहीं कितने मार्क्स मिलेंगे? ए आई से चेक कराओ।",
+   "visual": {
+    "type": "hook",
+    "kicker": "BOARD PREP",
+    "title": "अपना answer AI से check कराओ",
+    "sub": "Photo खींचो, feedback पाओ",
+    "icon": "✍️"
+   }
+  },
+  {
+   "text": "Answer कागज़ पर लिखो, जैसे exam में। साफ और सीधी photo खींचो। ChatGPT में photo और सवाल दोनों डालो।",
+   "say": "आंसर कागज़ पर लिखो, जैसे एग्ज़ाम में। साफ और सीधी फ़ोटो खींचो। चैटजीपीटी में फ़ोटो और सवाल दोनों डालो।",
+   "visual": {
+    "type": "steps",
+    "title": "3 steps",
+    "items": [
+     "कागज़ पर answer लिखो",
+     "साफ photo खींचो",
+     "Photo + सवाल डालो"
+    ]
+   }
+  },
+  {
+   "text": "फिर ये prompt लिखो। AI examiner बनकर marks और missing points बताएगा।",
+   "say": "फिर ये प्रॉम्प्ट लिखो। ए आई एग्ज़ामिनर बनकर मार्क्स और मिसिंग पॉइंट्स बताएगा।",
+   "visual": {
+    "type": "prompt",
+    "title": "Prompt",
+    "text": "तुम Class 10 के examiner हो। ये 5 marks का answer है। Marks दो, कौन से points missing हैं बताओ, और presentation कैसे सुधारूँ?",
+    "chips": [
+     "Marks",
+     "Missing points",
+     "Presentation"
+    ]
+   }
+  },
+  {
+   "text": "आपने answer की photo भेजी। AI ने बताया क्या missing है।",
+   "say": "आपने आंसर की फ़ोटो भेजी। ए आई ने बताया क्या मिसिंग है।",
+   "visual": {
+    "type": "chat",
+    "title": "Example",
+    "messages": [
+     {
+      "from": "you",
+      "text": "📷 Q: Photosynthesis समझाओ (5 marks)"
+     },
+     {
+      "from": "ai",
+      "text": "अंदाज़न 3/5। Equation और diagram के labels missing हैं।"
+     }
+    ]
+   }
+  },
+  {
+   "text": "AI के marks सिर्फ अंदाज़ा हैं। Teacher से भी check कराओ। साफ handwriting AI भी बेहतर पढ़ता है।",
+   "say": "ए आई के मार्क्स सिर्फ अंदाज़ा हैं। टीचर से भी चेक कराओ। साफ हैंडराइटिंग ए आई भी बेहतर पढ़ता है।",
+   "visual": {
+    "type": "checklist",
+    "title": "ध्यान रखो",
+    "items": [
+     "Marks = सिर्फ अंदाज़ा",
+     "Teacher से भी check",
+     "साफ handwriting"
+    ]
+   }
+  },
+  {
+   "text": "काम का लगा तो दोस्त को भेजो। ऐसी AI tricks के लिए follow और subscribe करो।",
+   "say": "काम का लगा तो दोस्त को भेजो। ऐसी ए आई ट्रिक्स के लिए फॉलो और सब्सक्राइब करो।",
+   "visual": {
+    "type": "cta",
+    "title": "Board prep की AI tricks",
+    "box": "FOLLOW + SUBSCRIBE",
+    "sub": "Exam वाले दोस्त को भेजो",
+    "icon": "📚"
+   }
+  }
+ ],
+ "youtube_title": "अपना Answer AI से Check कराओ: Photo खींचो, Feedback पाओ | Board Exam #shorts",
+ "youtube_description": "Practice answer लिखो और ChatGPT से feedback लो कि कौन से points missing हैं।\n\nकैसे करें:\n1. Answer कागज़ पर लिखें, जैसे exam में\n2. साफ, सीधी photo खींचें\n3. ChatGPT में photo और सवाल डालें (Free plan में भी image upload होता है, limit के साथ)\n4. Prompt: \"तुम Class 10 के examiner हो। ये 5 marks का answer है। Marks दो, कौन से points missing हैं बताओ, और presentation कैसे सुधारूँ?\"\n\nध्यान दें: AI के marks सिर्फ अंदाज़ा हैं, असली marking scheme नहीं। Teacher से भी check कराएँ। Video में दिखाया feedback एक example है।\n\nVoice: AI generated\n\n#shorts #BoardExam #StudyTips #ChatGPT #AIforStudents #ExamTips #AIinHindi",
+ "youtube_tags": [
+  "board exam tips",
+  "answer writing",
+  "ChatGPT for students",
+  "study tips Hindi",
+  "class 10 board exam",
+  "AI tools Hindi",
+  "exam preparation"
+ ],
+ "instagram_caption": "अपना answer AI से check कराओ ✍️\n\n1️⃣ Answer कागज़ पर लिखो\n2️⃣ साफ photo खींचो\n3️⃣ ChatGPT में photo + सवाल डालो\n4️⃣ Prompt: \"तुम Class 10 के examiner हो। ये 5 marks का answer है। Marks दो, missing points बताओ, presentation कैसे सुधारूँ?\"\n\n⚠️ AI के marks सिर्फ अंदाज़ा हैं, teacher से भी check कराओ।\n\nExam वाले दोस्त को भेजो 👇\n(Voice: AI generated)\n\n#BoardExam #StudyTips #ChatGPT #AIforStudents #ExamTips #AIinHindi"
+}
