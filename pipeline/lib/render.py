@@ -362,7 +362,17 @@ def _states_for(scene, theme):
             size, lines = tk.fit(v["text"], SAFE_R - SAFE_L - 80, 520, start=60, minimum=34, family="sans_reg")
             box = [SAFE_L, y, SAFE_R, y + 80 + len(lines) * tk.line_h(size) + 30]
             rounded(d, box, 34, fill=theme["card"], outline=on_card_accent(theme), width=5)
-            plines = tk.wrap(partial, size, SAFE_R - SAFE_L - 80, "sans_reg")
+            # reveal words inside the FINAL line layout, so words never jump
+            # between lines (a re-wrap overlaps itself during crossfades)
+            left = len(partial.split(" "))
+            plines = []
+            for full_ln in lines:
+                wds = full_ln.split(" ")
+                if left <= 0:
+                    break
+                plines.append(" ".join(wds[:left]))
+                left -= len(wds)
+            plines = plines or [""]
             for j, ln in enumerate(plines):
                 tk.draw(d, (box[0] + 40, box[1] + 40 + j * tk.line_h(size)), ln, size, theme["card_fg"], "sans_reg")
             if partial != v["text"]:  # typing cursor
