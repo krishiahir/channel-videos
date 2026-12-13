@@ -1,170 +1,188 @@
 [
-  {
-    "date": "2026-12-11",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short2-notebooklm-flashcards.mp4",
-    "title": "Exam से पहले ये AI trick: Notes से Flashcards + Quiz | NotebookLM #shorts",
-    "topic": "NotebookLM flashcards quiz"
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short3-interview-prompt.mp4",
-    "title": "Interview से डर लगता है? ये ChatGPT prompt copy करो #shorts",
-    "topic": "ChatGPT mock interview prompt"
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short4-zapier-agent-zaps.mp4",
-    "title": "Automation के लिए coding नहीं, बस AI को बोलो | Zapier Agent-built Zaps #shorts",
-    "topic": "Zapier agent-built Zaps"
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short5-product-description.mp4",
-    "title": "दुकान का product online बेचना है? AI से 30 सेकंड में description #shorts",
-    "topic": "AI product description small business"
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s2-canva-cora-poster.mp4",
-    "title": "बस बोलो, दुकान का poster तैयार: Canva का नया AI agent Cora #shorts",
-    "topic": "Canva Cora AI design agent for small shops",
-    "description": "Canva ने 8 December 2026 को Cora launch किया: एक AI agent जो एक chat से poster, presentation, website और social posts बनाता है, पूरी तरह editable। Free plan users के लिए भी rollout शुरू हुआ है, धीरे-धीरे सबको मिलेगा।\n\nTry करें:\n1. Canva खोलें (app या canva.com)\n2. Cora को साफ बताएँ: दुकान, offer, तारीख, format\n3. Design को अपने हिसाब से edit करें\n\nExample prompt: \"मेरी किराना दुकान के लिए New Year offer का Instagram poster बनाओ: 20% off dry fruits, 31 Dec तक।\"\n\nPost करने से पहले price और offer खुद check करें। Video में दिखाया poster एक sample है।\nVoice: AI generated\n\n#shorts #Canva #CanvaAI #SmallBusiness #DukaanTips #AIinHindi",
-    "tags": [
-      "Canva Cora",
-      "Canva AI",
-      "Canva AI Hindi",
-      "small business India",
-      "poster design AI",
-      "AI tools Hindi",
-      "dukaan marketing"
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s3-gemini-chrome-tabs.mp4",
-    "title": "10 tabs एक साथ compare करो: Chrome का Ask Gemini button #shorts",
-    "topic": "Gemini in Chrome: compare up to 10 tabs, summarize pages (Hindi)",
-    "description": "Gemini in Chrome से आप एक साथ 10 open tabs तक के बारे में सवाल पूछ सकते हैं, compare कर सकते हैं, article का summary ले सकते हैं। India में Hindi समेत कई भारतीय भाषाओं में।\n\nकैसे चालू करें:\n1. Computer (Windows, Mac या Chromebook Plus) पर Chrome update करें\n2. Google account से Chrome में sign in करें\n3. Browser में सबसे ऊपर \"Ask Gemini\" पर click करें (पहली बार opt in करना होगा)\n4. @ लिखकर tabs जोड़ें और सवाल पूछें\n\nध्यान दें: Incognito mode में नहीं चलता। 13+ उम्र ज़रूरी। Work/school account पर admin की permission चाहिए।\n\nHelp page: https://support.google.com/gemini/answer/16283624\nVoice: AI generated\n\n#shorts #GeminiInChrome #Chrome #GoogleGemini #JobSearch #AIinHindi",
-    "tags": [
-      "Gemini in Chrome",
-      "Ask Gemini",
-      "Chrome AI",
-      "Google Gemini Hindi",
-      "compare tabs",
-      "AI tools Hindi",
-      "job search tips"
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s4-chatgpt-study-mode.mp4",
-    "title": "ChatGPT से answer copy करना बंद करो, Study mode use करो #shorts",
-    "topic": "ChatGPT Study mode (@study) for exam prep",
-    "description": "ChatGPT का Study mode सीधा answer देने के बजाय सवाल पूछकर, step-by-step समझाता है, quiz लेता है और feedback देता है। OpenAI के help page के मुताबिक ये सभी ChatGPT plans में web, Android और iPhone पर है।\n\nकैसे चालू करें:\n1. Message की शुरुआत में @study लिखें और Study चुनें (या + दबाकर Study search करें)\n2. अपना topic और class level लिखें\n3. बोलें: \"मुझसे सवाल पूछो\"\n4. Notes या PDF upload करके उन्हीं से पढ़ें\n\nAI गलती कर सकता है, textbook से मिलाकर पढ़ें।\n\nHelp page: https://help.openai.com/en/articles/11780217\nVoice: AI generated\n\n#shorts #ChatGPT #StudyMode #StudyTips #AIforStudents #AIinHindi",
-    "tags": [
-      "ChatGPT study mode",
-      "ChatGPT Hindi",
-      "study tips",
-      "AI for students",
-      "exam preparation",
-      "AI tools Hindi",
-      "ChatGPT tricks"
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s5-linkedin-headline.mp4",
-    "title": "LinkedIn headline में सिर्फ \"Fresher\" मत लिखो | AI prompt #shorts",
-    "topic": "LinkedIn headline prompt for freshers",
-    "description": "Freshers के लिए LinkedIn headline formula: Target role + Top 3 skills + एक proof (project या certificate)। Headline की limit 220 characters है।\n\nPrompt (ChatGPT, Gemini या Claude में):\n\"मेरी skills: [ ]. Projects: [ ]. Target role: [ ]. मेरे लिए 3 LinkedIn headlines लिखो, 220 characters के अंदर, recruiter keywords के साथ।\"\n\nExample: Data Analyst | Excel, SQL, Power BI | 2 projects\n\nसिर्फ वही skills लिखें जो सच में आती हैं। Phone number या address headline में न डालें।\nVoice: AI generated\n\n#shorts #LinkedIn #JobSearch #Freshers #ChatGPTPrompts #AIinHindi",
-    "tags": [
-      "LinkedIn headline",
-      "LinkedIn tips Hindi",
-      "fresher jobs",
-      "job search India",
-      "ChatGPT prompt",
-      "AI tools Hindi",
-      "career tips"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s2-resume-jd-match.mp4",
-    "title": "हर Job पर एक ही Resume? AI से Job Description Match करो #shorts",
-    "topic": "Resume vs job description keyword gap prompt",
-    "planned_slot": "14:30",
-    "description": "Apply करने से पहले अपने resume को job description से match करो।\n\nकैसे करें:\n1. Job post से पूरा job description copy करें\n2. ChatGPT (या Gemini/Claude) में अपना resume paste करें, phone number और address हटाकर\n3. Prompt: \"इस job description और मेरे resume को compare करो। कौन से ज़रूरी skills और keywords मेरे resume में missing हैं? List बनाओ।\"\n\nRule: सिर्फ वही skills लिखें जो सच में आती हैं। Missing skill के लिए छोटा project बनाएँ। Video में दिखाया result सिर्फ example है।\n\nVoice: AI generated\n\n#shorts #JobSearch #Resume #Freshers #ChatGPTPrompts #AIinHindi #CareerTips",
-    "tags": [
-      "resume tips",
-      "job description",
-      "resume keywords",
-      "ChatGPT resume",
-      "freshers jobs",
-      "job search India",
-      "AI tools Hindi"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s3-chatgpt-live-dictation.mp4",
-    "title": "ChatGPT में बोलो, Text Live लिखा जाएगा: Live Dictation कैसे use करें #shorts",
-    "topic": "ChatGPT Live Dictation (all plans, Nov 2026)",
-    "planned_slot": "17:00",
-    "description": "OpenAI ने 18 November 2026 को ChatGPT में Live Dictation शुरू किया: आप बोलते हैं और आपकी बात साथ-साथ text बनती है। Release notes के मुताबिक ये सभी ChatGPT plans में, iOS, Android, web और desktop पर धीरे-धीरे rollout हो रहा है। 10 मिनट वाली recording limit भी हटा दी गई है।\n\nकैसे use करें:\n1. Text chat में mic icon दबाएँ (Voice button नहीं)\n2. बोलना शुरू करें\n3. Text दिखाने/छुपाने के लिए waveform पर tap करें\n4. Send से पहले text पढ़कर ठीक करें\n\nअभी न दिखे तो app update करें, rollout धीरे-धीरे है। OpenAI ने supported languages की list नहीं दी है, पहले एक छोटा sentence try करें।\n\nRelease notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes\nVoice: AI generated\n\n#shorts #ChatGPT #LiveDictation #AINews #AIinHindi #TechTips",
-    "tags": [
-      "ChatGPT live dictation",
-      "ChatGPT new feature",
-      "ChatGPT Hindi",
-      "voice typing",
-      "AI news Hindi",
-      "AI tools Hindi",
-      "ChatGPT tips"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s4-review-reply-dukaan.mp4",
-    "title": "1 Star Review आया? AI से Polite Reply लिखो | Dukaan Tip #shorts",
-    "topic": "AI se Google review ka reply (small business)",
-    "planned_slot": "19:00",
-    "description": "Bad review पर गुस्से में reply करने की बजाय AI से शांत, polite reply लिखवाएँ। नए customers भी आपके replies पढ़ते हैं।\n\nकैसे करें:\n1. Review copy करें\n2. ChatGPT या Gemini में prompt डालें: \"मैं एक दुकान का owner हूँ। इस review का polite reply 3 lines में लिखो: माफ़ी माँगो और बताओ हम क्या सुधारेंगे। Review: [paste]\"\n3. Reply पढ़कर, अपनी दुकान के हिसाब से बदलकर post करें\n\nध्यान दें: झूठा offer या promise न लिखें, customer की personal details न डालें। Video में दिखाया review और reply एक example है।\n\nVoice: AI generated\n\n#shorts #SmallBusiness #GoogleReviews #Dukaan #ChatGPTPrompts #AIinHindi #BusinessTips",
-    "tags": [
-      "google review reply",
-      "small business tips",
-      "customer review reply",
-      "ChatGPT for business",
-      "dukaan tips",
-      "AI tools Hindi",
-      "business tips Hindi"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "kind": "short",
-    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s5-answer-sheet-check.mp4",
-    "title": "अपना Answer AI से Check कराओ: Photo खींचो, Feedback पाओ | Board Exam #shorts",
-    "topic": "ChatGPT se handwritten answer check karao (photo upload)",
-    "planned_slot": "21:00",
-    "description": "Practice answer लिखो और ChatGPT से feedback लो कि कौन से points missing हैं।\n\nकैसे करें:\n1. Answer कागज़ पर लिखें, जैसे exam में\n2. साफ, सीधी photo खींचें\n3. ChatGPT में photo और सवाल डालें (Free plan में भी image upload होता है, limit के साथ)\n4. Prompt: \"तुम Class 10 के examiner हो। ये 5 marks का answer है। Marks दो, कौन से points missing हैं बताओ, और presentation कैसे सुधारूँ?\"\n\nध्यान दें: AI के marks सिर्फ अंदाज़ा हैं, असली marking scheme नहीं। Teacher से भी check कराएँ। Video में दिखाया feedback एक example है।\n\nVoice: AI generated\n\n#shorts #BoardExam #StudyTips #ChatGPT #AIforStudents #ExamTips #AIinHindi",
-    "tags": [
-      "board exam tips",
-      "answer writing",
-      "ChatGPT for students",
-      "study tips Hindi",
-      "class 10 board exam",
-      "AI tools Hindi",
-      "exam preparation"
-    ]
-  }
+ {
+  "date": "2026-12-11",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short2-notebooklm-flashcards.mp4",
+  "title": "Exam से पहले ये AI trick: Notes से Flashcards + Quiz | NotebookLM #shorts",
+  "topic": "NotebookLM flashcards quiz"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short3-interview-prompt.mp4",
+  "title": "Interview से डर लगता है? ये ChatGPT prompt copy करो #shorts",
+  "topic": "ChatGPT mock interview prompt"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short4-zapier-agent-zaps.mp4",
+  "title": "Automation के लिए coding नहीं, बस AI को बोलो | Zapier Agent-built Zaps #shorts",
+  "topic": "Zapier agent-built Zaps"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short5-product-description.mp4",
+  "title": "दुकान का product online बेचना है? AI से 30 सेकंड में description #shorts",
+  "topic": "AI product description small business"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s2-canva-cora-poster.mp4",
+  "title": "बस बोलो, दुकान का poster तैयार: Canva का नया AI agent Cora #shorts",
+  "topic": "Canva Cora AI design agent for small shops",
+  "description": "Canva ने 8 December 2026 को Cora launch किया: एक AI agent जो एक chat से poster, presentation, website और social posts बनाता है, पूरी तरह editable। Free plan users के लिए भी rollout शुरू हुआ है, धीरे-धीरे सबको मिलेगा।\n\nTry करें:\n1. Canva खोलें (app या canva.com)\n2. Cora को साफ बताएँ: दुकान, offer, तारीख, format\n3. Design को अपने हिसाब से edit करें\n\nExample prompt: \"मेरी किराना दुकान के लिए New Year offer का Instagram poster बनाओ: 20% off dry fruits, 31 Dec तक।\"\n\nPost करने से पहले price और offer खुद check करें। Video में दिखाया poster एक sample है।\nVoice: AI generated\n\n#shorts #Canva #CanvaAI #SmallBusiness #DukaanTips #AIinHindi",
+  "tags": [
+   "Canva Cora",
+   "Canva AI",
+   "Canva AI Hindi",
+   "small business India",
+   "poster design AI",
+   "AI tools Hindi",
+   "dukaan marketing"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s3-gemini-chrome-tabs.mp4",
+  "title": "10 tabs एक साथ compare करो: Chrome का Ask Gemini button #shorts",
+  "topic": "Gemini in Chrome: compare up to 10 tabs, summarize pages (Hindi)",
+  "description": "Gemini in Chrome से आप एक साथ 10 open tabs तक के बारे में सवाल पूछ सकते हैं, compare कर सकते हैं, article का summary ले सकते हैं। India में Hindi समेत कई भारतीय भाषाओं में।\n\nकैसे चालू करें:\n1. Computer (Windows, Mac या Chromebook Plus) पर Chrome update करें\n2. Google account से Chrome में sign in करें\n3. Browser में सबसे ऊपर \"Ask Gemini\" पर click करें (पहली बार opt in करना होगा)\n4. @ लिखकर tabs जोड़ें और सवाल पूछें\n\nध्यान दें: Incognito mode में नहीं चलता। 13+ उम्र ज़रूरी। Work/school account पर admin की permission चाहिए।\n\nHelp page: https://support.google.com/gemini/answer/16283624\nVoice: AI generated\n\n#shorts #GeminiInChrome #Chrome #GoogleGemini #JobSearch #AIinHindi",
+  "tags": [
+   "Gemini in Chrome",
+   "Ask Gemini",
+   "Chrome AI",
+   "Google Gemini Hindi",
+   "compare tabs",
+   "AI tools Hindi",
+   "job search tips"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s4-chatgpt-study-mode.mp4",
+  "title": "ChatGPT से answer copy करना बंद करो, Study mode use करो #shorts",
+  "topic": "ChatGPT Study mode (@study) for exam prep",
+  "description": "ChatGPT का Study mode सीधा answer देने के बजाय सवाल पूछकर, step-by-step समझाता है, quiz लेता है और feedback देता है। OpenAI के help page के मुताबिक ये सभी ChatGPT plans में web, Android और iPhone पर है।\n\nकैसे चालू करें:\n1. Message की शुरुआत में @study लिखें और Study चुनें (या + दबाकर Study search करें)\n2. अपना topic और class level लिखें\n3. बोलें: \"मुझसे सवाल पूछो\"\n4. Notes या PDF upload करके उन्हीं से पढ़ें\n\nAI गलती कर सकता है, textbook से मिलाकर पढ़ें।\n\nHelp page: https://help.openai.com/en/articles/11780217\nVoice: AI generated\n\n#shorts #ChatGPT #StudyMode #StudyTips #AIforStudents #AIinHindi",
+  "tags": [
+   "ChatGPT study mode",
+   "ChatGPT Hindi",
+   "study tips",
+   "AI for students",
+   "exam preparation",
+   "AI tools Hindi",
+   "ChatGPT tricks"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s5-linkedin-headline.mp4",
+  "title": "LinkedIn headline में सिर्फ \"Fresher\" मत लिखो | AI prompt #shorts",
+  "topic": "LinkedIn headline prompt for freshers",
+  "description": "Freshers के लिए LinkedIn headline formula: Target role + Top 3 skills + एक proof (project या certificate)। Headline की limit 220 characters है।\n\nPrompt (ChatGPT, Gemini या Claude में):\n\"मेरी skills: [ ]. Projects: [ ]. Target role: [ ]. मेरे लिए 3 LinkedIn headlines लिखो, 220 characters के अंदर, recruiter keywords के साथ।\"\n\nExample: Data Analyst | Excel, SQL, Power BI | 2 projects\n\nसिर्फ वही skills लिखें जो सच में आती हैं। Phone number या address headline में न डालें।\nVoice: AI generated\n\n#shorts #LinkedIn #JobSearch #Freshers #ChatGPTPrompts #AIinHindi",
+  "tags": [
+   "LinkedIn headline",
+   "LinkedIn tips Hindi",
+   "fresher jobs",
+   "job search India",
+   "ChatGPT prompt",
+   "AI tools Hindi",
+   "career tips"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s2-resume-jd-match.mp4",
+  "title": "हर Job पर एक ही Resume? AI से Job Description Match करो #shorts",
+  "topic": "Resume vs job description keyword gap prompt",
+  "planned_slot": "14:30",
+  "description": "Apply करने से पहले अपने resume को job description से match करो।\n\nकैसे करें:\n1. Job post से पूरा job description copy करें\n2. ChatGPT (या Gemini/Claude) में अपना resume paste करें, phone number और address हटाकर\n3. Prompt: \"इस job description और मेरे resume को compare करो। कौन से ज़रूरी skills और keywords मेरे resume में missing हैं? List बनाओ।\"\n\nRule: सिर्फ वही skills लिखें जो सच में आती हैं। Missing skill के लिए छोटा project बनाएँ। Video में दिखाया result सिर्फ example है।\n\nVoice: AI generated\n\n#shorts #JobSearch #Resume #Freshers #ChatGPTPrompts #AIinHindi #CareerTips",
+  "tags": [
+   "resume tips",
+   "job description",
+   "resume keywords",
+   "ChatGPT resume",
+   "freshers jobs",
+   "job search India",
+   "AI tools Hindi"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s3-chatgpt-live-dictation.mp4",
+  "title": "ChatGPT में बोलो, Text Live लिखा जाएगा: Live Dictation कैसे use करें #shorts",
+  "topic": "ChatGPT Live Dictation (all plans, Nov 2026)",
+  "planned_slot": "17:00",
+  "description": "OpenAI ने 18 November 2026 को ChatGPT में Live Dictation शुरू किया: आप बोलते हैं और आपकी बात साथ-साथ text बनती है। Release notes के मुताबिक ये सभी ChatGPT plans में, iOS, Android, web और desktop पर धीरे-धीरे rollout हो रहा है। 10 मिनट वाली recording limit भी हटा दी गई है।\n\nकैसे use करें:\n1. Text chat में mic icon दबाएँ (Voice button नहीं)\n2. बोलना शुरू करें\n3. Text दिखाने/छुपाने के लिए waveform पर tap करें\n4. Send से पहले text पढ़कर ठीक करें\n\nअभी न दिखे तो app update करें, rollout धीरे-धीरे है। OpenAI ने supported languages की list नहीं दी है, पहले एक छोटा sentence try करें।\n\nRelease notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes\nVoice: AI generated\n\n#shorts #ChatGPT #LiveDictation #AINews #AIinHindi #TechTips",
+  "tags": [
+   "ChatGPT live dictation",
+   "ChatGPT new feature",
+   "ChatGPT Hindi",
+   "voice typing",
+   "AI news Hindi",
+   "AI tools Hindi",
+   "ChatGPT tips"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s4-review-reply-dukaan.mp4",
+  "title": "1 Star Review आया? AI से Polite Reply लिखो | Dukaan Tip #shorts",
+  "topic": "AI se Google review ka reply (small business)",
+  "planned_slot": "19:00",
+  "description": "Bad review पर गुस्से में reply करने की बजाय AI से शांत, polite reply लिखवाएँ। नए customers भी आपके replies पढ़ते हैं।\n\nकैसे करें:\n1. Review copy करें\n2. ChatGPT या Gemini में prompt डालें: \"मैं एक दुकान का owner हूँ। इस review का polite reply 3 lines में लिखो: माफ़ी माँगो और बताओ हम क्या सुधारेंगे। Review: [paste]\"\n3. Reply पढ़कर, अपनी दुकान के हिसाब से बदलकर post करें\n\nध्यान दें: झूठा offer या promise न लिखें, customer की personal details न डालें। Video में दिखाया review और reply एक example है।\n\nVoice: AI generated\n\n#shorts #SmallBusiness #GoogleReviews #Dukaan #ChatGPTPrompts #AIinHindi #BusinessTips",
+  "tags": [
+   "google review reply",
+   "small business tips",
+   "customer review reply",
+   "ChatGPT for business",
+   "dukaan tips",
+   "AI tools Hindi",
+   "business tips Hindi"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "short",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s5-answer-sheet-check.mp4",
+  "title": "अपना Answer AI से Check कराओ: Photo खींचो, Feedback पाओ | Board Exam #shorts",
+  "topic": "ChatGPT se handwritten answer check karao (photo upload)",
+  "planned_slot": "21:00",
+  "description": "Practice answer लिखो और ChatGPT से feedback लो कि कौन से points missing हैं।\n\nकैसे करें:\n1. Answer कागज़ पर लिखें, जैसे exam में\n2. साफ, सीधी photo खींचें\n3. ChatGPT में photo और सवाल डालें (Free plan में भी image upload होता है, limit के साथ)\n4. Prompt: \"तुम Class 10 के examiner हो। ये 5 marks का answer है। Marks दो, कौन से points missing हैं बताओ, और presentation कैसे सुधारूँ?\"\n\nध्यान दें: AI के marks सिर्फ अंदाज़ा हैं, असली marking scheme नहीं। Teacher से भी check कराएँ। Video में दिखाया feedback एक example है।\n\nVoice: AI generated\n\n#shorts #BoardExam #StudyTips #ChatGPT #AIforStudents #ExamTips #AIinHindi",
+  "tags": [
+   "board exam tips",
+   "answer writing",
+   "ChatGPT for students",
+   "study tips Hindi",
+   "class 10 board exam",
+   "AI tools Hindi",
+   "exam preparation"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "short",
+  "video_id": "s2-translate-practice",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s2-translate-practice_short.mp4",
+  "title": "English bolne mein atakte ho? AI se practice #shorts",
+  "topic": "Google Translate Practice: interview English speaking practice (Hindi speakers, beta)",
+  "planned_slot": "08:45",
+  "description": "Google Translate app ka Practice feature: Hindi bolne walon ke liye English speaking practice (limited beta). Apna 'job interview' scenario banao aur AI ke saath bol ke practice karo.\n\nOfficial link: https://support.google.com/translate/answer/16475590?hl=en\n\nSources:\n- https://support.google.com/translate/answer/16475590?hl=en\n\nAndroid aur iOS. India supported countries mein listed hai.\n\nVoice: AI generated\n\n#shorts #InterviewTips #EnglishSpeaking",
+  "tags": [
+   "English speaking practice",
+   "interview English",
+   "Google Translate Practice",
+   "fresher interview tips",
+   "Hindi to English",
+   "spoken English app"
+  ]
+ }
 ]

@@ -1,1 +1,40 @@
-[]
+[
+ {
+  "date": "2026-12-14",
+  "video_id": "s2-translate-practice",
+  "slot": 2,
+  "hook_style": "question",
+  "scene_order": [
+   "email",
+   "inbox",
+   "rows",
+   "grid",
+   "prompt",
+   "rows",
+   "compare",
+   "roles",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hf_alpha",
+  "speed": 1.2,
+  "poses": [
+   "surprised",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   7
+  ],
+  "sticker": "BETA",
+  "music_mood": "upbeat, confident lo-fi",
+  "word_count": 125
+ }
+]
