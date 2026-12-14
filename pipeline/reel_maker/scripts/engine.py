@@ -480,7 +480,9 @@ def P_rows(ctx, t, d, T, s):
             strike(ctx, PX + 395, yy - 12, w + 10, st, RED, 5)
             text(ctx, new, PX + PW - 60, yy, BODY, 42, GREEN, True, "r", st)
         else:
-            text(ctx, new, PX + PW - 60, yy, BODY, 38, GREEN, True, "r", q)
+            # optional: value_color / value_size (e.g. big grey "?" for unknown values)
+            text(ctx, new, PX + PW - 60, yy + (s.get("value_size", 38) - 38) * .3, BODY, s.get("value_size", 38),
+                 colr(s.get("value_color", "green")), True, "r", q)
         ctx.new_path(); ctx.rectangle(PX + 60, yy + 30, PW - 120, 2); fill(ctx, LINE, q)
     if s.get("note"):
         q = eback(prog(t, d * .5, d * .5 + .35))
@@ -489,7 +491,7 @@ def P_rows(ctx, t, d, T, s):
             text(ctx, s["note"], PX + 95, PY + PH - 143, BODY, 32, (.75, .35, .22), True, "l", clamp(q))
     if s.get("stamp"):
         sx_, sy_ = s.get("stamp_xy", [PX + PW - 250, PY + PH - 110])
-        stamp(ctx, t, d * s.get("stamp_at", .45), sx_, sy_, s["stamp"], colr(s.get("stamp_color", "green")), 110, -.12)
+        stamp(ctx, t, d * s.get("stamp_at", .45), sx_, sy_, s["stamp"], colr(s.get("stamp_color", "green")), s.get("stamp_size", 110), -.12)
 
 
 def P_compare(ctx, t, d, T, s):

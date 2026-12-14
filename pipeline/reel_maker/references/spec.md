@@ -37,10 +37,13 @@ Colours can be names (`ink grey white red green blue yellow paper purple orange`
 | `email` | spam vs a personal message | `bad_title`, `bad_lines ×≤4`, `bad_stamp`, `to`, `subject`, `body ×≤4`, `good_stamp` |
 | `inbox` | replies sorted, meeting booked | `title`, `replies: [[who, msg, hot]] ×≤3`, `hot_label`, `meeting: {day, date, title, sub}` |
 | `roles` | who it's for | `items: [[title, subtitle, colour]] ×≤3`, `stamp` |
-| `grid` | many kinds of output (4 mini sites or cards) | `items: [{title, sub, bg, fg, accent}] ×≤4`, `stamp` |
+| `grid` | many kinds of output (4 mini sites or cards) | `items: [{title, sub, bg, fg, accent}] ×≤4`, `stamp`, optional `sub_size` (default 22; 42 reads at phone size), `center_last` (3 items: 3rd card centred), `highlight` (index of the winning card: ring + tick) |
 | `code_cost` | no fees, no code | `title`, `old`, `new`, `code_line`, `stamp` |
 | `reveal` | the name reveal | `reveal_word` (the spoken word that triggers the pop, e.g. "Sellbird." or "UI"), `path`, `slug`, `name_lines` (1–2 lines), `colors`, `sub`, `chips ×≤3` |
 | `cta` | comment keyword + DM arrives | `keyword`, `comments: [[user, msg]] ×≤3`, `dm` |
+
+- `chat` with a `question` field draws an interview-style chat instead of the quick-reply flow: `title`, `title_color`, `asker`, `question` (big, `q_size` default 72), `answerer`, `reply` (with typing dots, `reply_size` default 54), `static: true` (all in place at t=0).
+- Beat field `"settled": true`: the headline and panel are already in place on the beat's first frame (no slide-in, no blink) — use on the first beat for a composed frame 0.
 
 ## Timing notes
 - Scene cuts fall in the middle of the pause between two lines, so the screen changes as the next line starts.
