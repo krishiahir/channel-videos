@@ -120,8 +120,10 @@
     "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s1-guided-learning_cover.jpg",
     "caption": "Answer copy karna band karo... AI se samajh ke padho.\n\n- Gemini ka Guided Learning step by step padhata hai aur beech mein sawaal poochhta hai\n- Lecture ka YouTube link de kar bolo: is video se mujhe padhao\n- Jawab mein images, diagrams aur quiz aa sakte hain\n- Computer pe gemini.google.com > text box mein + (Add files) > More tools > Guided Learning (phone app mein dheere dheere aa raha hai)\n- Sign in zaroori hai\n\nTum kaunsa chapter isse padhoge? Comment mein batao.\n\nLink chahiye? Comment karo TUTOR, main reply mein bhej dunga!\n\n(Voice: AI generated)\n\n#StudyTips #BoardExam #Gemini #AIforStudents #ExamPrep #Hinglish",
     "keyword": "TUTOR",
-    "posted": false,
-    "post_error": "2026-12-14T10:08+05:30 posting run: Windsor create_video_post failed twice (\"unknown error\", Instagram did not create the media). Video URL is 200, 5.27 MB, h264 1080x1920, 45 s; cover 200 JPEG. No Reel was created. Left unposted for retry."
+    "posted": true,
+    "posted_at": "2026-12-14T12:07:27+05:30",
+    "media_id": "pending_readback",
+    "post_note": "Posted late (slot 07:00) in the 12:00 run: no slot-4 entry was queued and the buffer was empty. Windsor create_video_post timed out client-side but its action history shows success at 06:37:27Z. The media id was not yet visible in the cached media read."
   },
   {
     "date": "2026-12-14",
