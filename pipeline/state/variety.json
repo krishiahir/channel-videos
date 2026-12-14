@@ -74,5 +74,43 @@
   "sticker": "COPY NAHI",
   "music_mood": "focused, light piano-pluck",
   "word_count": 128
+ },
+ {
+  "date": "2026-12-14",
+  "video_id": "s5-gemini-jee-mock",
+  "slot": 5,
+  "hook_style": "bold_claim_number",
+  "scene_order": [
+   "phone_lock",
+   "code_cost",
+   "rows",
+   "prompt",
+   "rows",
+   "prompt",
+   "roles",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hm_psi",
+  "speed": 1.18,
+  "poses": [
+   "surprised",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "point",
+   "idle",
+   "point",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   1
+  ],
+  "sticker": "NO-COST",
+  "music_mood": "driven, ticking-clock electronic",
+  "word_count": 118
  }
 ]
