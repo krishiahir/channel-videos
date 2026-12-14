@@ -464,13 +464,21 @@ def P_compare(ctx, t, d, T, s):
 def P_prompt(ctx, t, d, T, s):
     """AI chat prompt typed, then result cards (text or colour swatches)."""
     card(ctx, PX, PY, PW, PH, title=s.get("title", "Claude"), tcol=ORANGE)
-    box(ctx, PX + 30, PY + 120, PW - 60, 110, 30, (.96, .95, .93))
-    full = s["prompt"]; cut = full.rfind(" ", 0, 21) if len(full) > 21 else len(full)
-    typ, going = typed(full, t, .2, 30)
-    for k, ln in enumerate([typ[:cut], typ[cut:].lstrip()]):
-        text(ctx, ln, PX + 60, PY + 165 + k * 46, BODY, 36, INK, True, "l")
+    rdy = 0  # optional "prompt_lines" (explicit lines, taller box), "prompt_size", "prompt_cps"
+    if s.get("prompt_lines"):
+        pls = s["prompt_lines"]; psz = s.get("prompt_size", 30); lh = psz * 1.2; bh = 34 + len(pls) * lh
+        box(ctx, PX + 30, PY + 120, PW - 60, bh, 30, (.96, .95, .93)); rdy = max(0, PY + 120 + bh + 20 - (PY + 270))
+        n = int(max(0, t - .2) * s.get("prompt_cps", 30))
+        for k, ln in enumerate(pls):
+            text(ctx, ln[:max(0, n)], PX + 60, PY + 120 + 9 + lh * (k + 1), BODY, psz, INK, True, "l"); n -= len(ln) + 1
+    else:
+        box(ctx, PX + 30, PY + 120, PW - 60, 110, 30, (.96, .95, .93))
+        full = s["prompt"]; cut = full.rfind(" ", 0, 21) if len(full) > 21 else len(full)
+        typ, going = typed(full, t, .2, 30)
+        for k, ln in enumerate([typ[:cut], typ[cut:].lstrip()]):
+            text(ctx, ln, PX + 60, PY + 165 + k * 46, BODY, 36, INK, True, "l")
     for k, it in enumerate(s.get("results", [])[:3]):
-        t0 = 1.6 + k * 1.0; y = PY + 270 + k * 160
+        t0 = 1.6 + k * 1.0; y = PY + 270 + rdy + k * 160
         ctx.save(); q = popin(ctx, t, t0, W / 2, y + 65)
         if q > 0:
             box(ctx, PX + 30, y, PW - 60, 135, 26, WHITE); ctx.new_path(); rrect(ctx, PX + 30, y, PW - 60, 135, 26)
@@ -522,24 +530,25 @@ def P_map(ctx, t, d, T, s):
 
 
 def P_email(ctx, t, d, T, s):
-    swap = d * .40
+    # optional timing fields: swap_at, bad_stamp_at, body_delay, type_cps, line_gap, good_stamp_at (s, scene-local)
+    swap = s.get("swap_at", d * .40)
     if t < swap + .3:
         o = eout(prog(t, swap, swap + .3)); ctx.save(); ctx.translate(-o * 900, 0); ctx.rotate(-o * .1)
         card(ctx, PX, PY + 40, PW, 560, title=s.get("bad_title", "Generic blast · to 5,000 people"), tcol=GREY)
         for k, ln in enumerate(s.get("bad_lines", [])[:4]):
             text(ctx, ln, PX + 50, PY + 220 + k * 70, BODY, 38, INK, alpha=.8, align="l")
-        stamp(ctx, t, .7, W / 2 + 120, PY + 420, s.get("bad_stamp", "SPAM"), RED, 110); ctx.restore()
+        stamp(ctx, t, s.get("bad_stamp_at", .7), W / 2 + 120, PY + 420, s.get("bad_stamp", "SPAM"), RED, 110); ctx.restore()
     if t > swap:
         q = eout(prog(t, swap, swap + .4)); ctx.save(); ctx.translate((1 - q) * 800, 0)
         card(ctx, PX, PY, PW, PH, title="New message", tcol=(.85, .25, .22))
         for k, (l, v) in enumerate([("To", s.get("to", "")), ("Subject", s.get("subject", ""))]):
             yy = PY + 150 + k * 80; text(ctx, l, PX + 40, yy, BODY, 30, GREY, True, "l"); text(ctx, v, PX + 170, yy, BODY, 30, INK, True, "l")
             ctx.new_path(); ctx.rectangle(PX + 40, yy + 24, PW - 80, 2); fill(ctx, LINE)
-        st = swap + .5
+        st = swap + s.get("body_delay", .5)
         for k, ln in enumerate(s.get("body", [])[:4]):
-            sub, _ = typed(ln, t, st + k * .75, 48); text(ctx, sub, PX + 40, PY + 360 + k * 62, BODY, 36, INK, align="l")
+            sub, _ = typed(ln, t, st + k * s.get("line_gap", .75), s.get("type_cps", 48)); text(ctx, sub, PX + 40, PY + 360 + k * 62, BODY, 36, INK, align="l")
         box(ctx, PX + 40, PY + PH - 120, 170, 76, 38, BLUE); text(ctx, "Send", PX + 125, PY + PH - 70, BODY, 34, WHITE, True)
-        stamp(ctx, t, st + 2.2, PX + PW - 230, PY + PH - 90, s.get("good_stamp", "PERSONAL"), GREEN, 78, -.1)
+        stamp(ctx, t, s.get("good_stamp_at", st + 2.2), PX + PW - 230, PY + PH - 90, s.get("good_stamp", "PERSONAL"), GREEN, 78, -.1)
         ctx.restore()
 
 
@@ -713,7 +722,7 @@ def P_cta(ctx, t, d, T, s):
 
 def P_cta_overlay(ctx, t, d, T, s):
     q = eback(prog(t, d * .4, d * .4 + .45))
-    if q <= 0 or t > d - .3: return  # gone before the panel slides out
+    if q <= 0 or (t > d - .3 and not s.get("no_slide_out")): return  # gone before the panel slides out
     # sits over the comment box at the bottom of the comments card, so no comment is covered
     y0 = 710 + (1 - clamp(q)) * 120
     shadow(ctx, 130, y0 + 120, 820, 150, 34); box(ctx, 130, y0 + 120, 820, 150, 34, WHITE)
@@ -798,6 +807,7 @@ def draw_panel(ctx, kind, t, d, T, s):
     ctx.save()
     pin = eout(prog(t, 0, .45)); pout = prog(t, d - .25, d)
     if kind == "phone_lock" and s.get("no_slide_in"): pin = 1
+    if s.get("no_slide_out"): pout = 0  # optional: panel stays to the last frame (end beats)
     ctx.translate((1 - pin) * 700 - eout(pout) * 900, 0)
     if kind not in UNSCALED:
         ctx.translate(W / 2, PY + PH / 2); ctx.rotate((1 - pin) * .06); ctx.translate(-W / 2, -(PY + PH / 2))
