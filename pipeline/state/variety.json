@@ -224,5 +224,45 @@
   "sticker": "BOLKE SEEKHO",
   "music_mood": "curious soft marimba, building to bright",
   "word_count": 111
+ },
+ {
+  "date": "2026-12-14",
+  "video_id": "s9-board-plan",
+  "slot": 9,
+  "hook_style": "countdown_urgency",
+  "scene_order": [
+   "phone_lock",
+   "rows",
+   "compare",
+   "prompt",
+   "grid",
+   "rows",
+   "code_cost",
+   "roles",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hm_psi",
+  "speed": 1.25,
+  "poses": [
+   "surprised",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   1,
+   2
+  ],
+  "sticker": "1 PROMPT",
+  "music_mood": "warm hopeful acoustic guitar, steady tick",
+  "word_count": 126,
+  "grid_palette": "teal / orange / mustard / slate"
  }
 ]
