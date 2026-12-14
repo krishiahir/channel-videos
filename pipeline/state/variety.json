@@ -264,5 +264,42 @@
   "music_mood": "warm hopeful acoustic guitar, steady tick",
   "word_count": 126,
   "grid_palette": "teal / orange / mustard / slate"
+ },
+ {
+  "date": "2026-12-14",
+  "video_id": "s10-yuva-ai-course",
+  "slot": 10,
+  "hook_style": "pov_relatable (job description card)",
+  "scene_order": [
+   "rows",
+   "compare",
+   "code_cost",
+   "grid",
+   "rows",
+   "prompt",
+   "rows",
+   "roles",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hm_psi",
+  "speed": 1.26,
+  "poses": [
+   "idle",
+   "surprised",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [],
+  "sticker": "4.5 GHANTE",
+  "music_mood": "bright desi-pop percussion, light flute",
+  "word_count": 116,
+  "short_cta_scene": "rows"
  }
 ]

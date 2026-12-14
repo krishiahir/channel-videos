@@ -2,23 +2,6 @@
  {
   "date": "2026-12-12",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s2-canva-cora-poster.mp4",
-  "title": "बस बोलो, दुकान का poster तैयार: Canva का नया AI agent Cora #shorts",
-  "topic": "Canva Cora AI design agent for small shops",
-  "description": "Canva ने 8 December 2026 को Cora launch किया: एक AI agent जो एक chat से poster, presentation, website और social posts बनाता है, पूरी तरह editable। Free plan users के लिए भी rollout शुरू हुआ है, धीरे-धीरे सबको मिलेगा।\n\nTry करें:\n1. Canva खोलें (app या canva.com)\n2. Cora को साफ बताएँ: दुकान, offer, तारीख, format\n3. Design को अपने हिसाब से edit करें\n\nExample prompt: \"मेरी किराना दुकान के लिए New Year offer का Instagram poster बनाओ: 20% off dry fruits, 31 Dec तक।\"\n\nPost करने से पहले price और offer खुद check करें। Video में दिखाया poster एक sample है।\nVoice: AI generated\n\n#shorts #Canva #CanvaAI #SmallBusiness #DukaanTips #AIinHindi",
-  "tags": [
-   "Canva Cora",
-   "Canva AI",
-   "Canva AI Hindi",
-   "small business India",
-   "poster design AI",
-   "AI tools Hindi",
-   "dukaan marketing"
-  ]
- },
- {
-  "date": "2026-12-12",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s3-gemini-chrome-tabs.mp4",
   "title": "10 tabs एक साथ compare करो: Chrome का Ask Gemini button #shorts",
   "topic": "Gemini in Chrome: compare up to 10 tabs, summarize pages (Hindi)",
@@ -239,6 +222,24 @@
    "Viva",
    "ChatGPT",
    "StudyTips"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "short",
+  "video_id": "s10-yuva-ai-course",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s10-yuva-ai-course_short.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s10-yuva-ai-course_short_cover.jpg",
+  "title": "Resume mein AI skills: Govt ka free AI course #shorts",
+  "topic": "Resume mein 'AI skills': Govt ka free YUVA AI for ALL course + certificate (Hindi mein bhi)",
+  "planned_slot": "22:15",
+  "description": "Resume mein AI skills likhne ke liye kuch nahi? Government of India ka free YUVA AI for ALL course.\n\n- MeitY ne IndiaAI Mission ke under launch kiya (18 Nov 2025)\n- Free, 4.5 ghante, self-paced, 6 modules\n- Course poora karne pe Government of India ka certificate\n- English, Hindi, Tamil, Marathi, Bengali samet 12 bhashayein\n- Basics course hai: certificate se job pakki nahi hoti\n\nOfficial link: https://www.futureskillsprime.in/course/yuva-ai-for-all/\n\nSources:\nhttps://pib.gov.in/PressReleasePage.aspx?PRID=2191334\nhttps://www.futureskillsprime.in/course/yuva-ai-for-all/\n\nVoice: AI generated\n\n#shorts #Freshers #Resume #AIcourse #IndiaAI #JobSearch",
+  "tags": [
+   "Freshers",
+   "Resume",
+   "AIcourse",
+   "IndiaAI",
+   "JobSearch"
   ]
  }
 ]
