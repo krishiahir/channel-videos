@@ -436,10 +436,11 @@ def _lost_search(ctx, t, d, T, s):
         if not found: _spinner(ctx, cx, fy + 95, 44, T, GREY)
         else:
             cq = eout(prog(t, rt, rt + .25))  # crack across the file + red cross badge
-            ctx.new_path(); pts = [(fx + 10, fy + 70), (fx + 70, fy + 105), (fx + 95, fy + 80), (fx + 140, fy + 125), (fx + fw - 10, fy + 110)]
-            ctx.move_to(*pts[0])
-            for px_, py_ in pts[1:]: ctx.line_to(fx + 10 + (px_ - fx - 10) * cq, py_ if cq >= 1 else fy + 70 + (py_ - fy - 70) * cq)
-            ctx.set_source_rgb(.55, .55, .6); ctx.set_line_width(6); ctx.stroke()
+            pts = [(fx + 95, fy), (fx + 70, fy + 45), (fx + 112, fy + 82), (fx + 80, fy + 122), (fx + 108, fy + fh - 100)]
+            n_ = 1 + int(cq * (len(pts) - 1))  # crack runs down the file
+            ctx.new_path(); ctx.move_to(*pts[0])
+            for px_, py_ in pts[1:n_]: ctx.line_to(px_, py_)
+            ctx.set_source_rgb(.50, .50, .55); ctx.set_line_width(7); ctx.set_line_join(cairo.LINE_JOIN_MITER); ctx.stroke()
             bq = clamp(eback(prog(t, rt + .1, rt + .4)), 0, 1.2)
             if bq > 0:
                 ctx.save(); ctx.translate(fx + fw - 6, fy + 18); ctx.scale(bq, bq)
@@ -931,7 +932,7 @@ def P_subscribe(ctx, t, d, T, s):
         text(ctx, st, rx + 190, y2 + 92, BODY, 60, INK, True, "l", q); text(ctx, ss, rx + 190, y2 + 148, BODY, 34, GREY, True, "l", q)
         lab = s.get("done", "Subscribed") if done else s.get("button", "Subscribe")
         bw = max(tw(ctx, s.get("done", "Subscribed"), BODY, 32, True), tw(ctx, s.get("button", "Subscribe"), BODY, 32, True)) + 70
-        bxx, byy = rx + rw - 30 - bw, y2 + rh - 78
+        bxx, byy = rx + rw - 30 - bw, y2 + rh / 2 - 30
         pr = clamp(1 - abs(t - tap) / .2)
         ctx.save(); ctx.translate(bxx + bw / 2, byy + 30); ctx.scale(1 - .08 * pr, 1 - .08 * pr); ctx.translate(-(bxx + bw / 2), -(byy + 30))
         box(ctx, bxx, byy, bw, 60, 30, (.86, .86, .88) if done else RED, q)
