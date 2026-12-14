@@ -425,7 +425,7 @@ def _lost_search(ctx, t, d, T, s):
             lw_ = tw(ctx, lab, BODY, 30, True) + 44
             box(ctx, bx + bw - 20 - lw_, by + 22, lw_, 52, 26, RED, .14 * rq); text(ctx, lab, bx + bw - 20 - lw_ / 2, by + 58, BODY, 30, RED, True, alpha=rq)
     if s.get("lost_file") is not None:
-        cx, cy, fw, fh = W / 2, PY + 445, 200, 250; fx, fy = cx - fw / 2, cy - fh / 2; fold = 56
+        cx, cy, fw, fh = s.get("lost_x", W / 2), PY + 445, 200, 250; fx, fy = cx - fw / 2, cy - fh / 2; fold = 56
         sh_ = math.sin(t * 40) * 8 * (1 - prog(t, rt, rt + .35)) if found else 0
         ctx.save(); ctx.translate(sh_, 0)
         ctx.new_path(); ctx.move_to(fx, fy); ctx.line_to(fx + fw - fold, fy); ctx.line_to(fx + fw, fy + fold); ctx.line_to(fx + fw, fy + fh)
@@ -450,10 +450,10 @@ def _lost_search(ctx, t, d, T, s):
         ctx.restore()
         name = s["lost_file"]
         if name:
-            w_ = text(ctx, name, cx, cy + fh / 2 + 70, BODY, 44, GREY if found else INK, True)
-            if found: strike(ctx, cx - w_ / 2 - 8, cy + fh / 2 + 55, w_ + 16, eout(prog(t, rt + .1, rt + .4)), RED, 6)
+            w_ = text(ctx, name, W / 2, cy + fh / 2 + 70, BODY, 44, GREY if found else INK, True)
+            if found: strike(ctx, W / 2 - w_ / 2 - 8, cy + fh / 2 + 55, w_ + 16, eout(prog(t, rt + .1, rt + .4)), RED, 6)
         if s.get("lost_sub"):
-            text(ctx, s["lost_sub"], cx, cy + fh / 2 + 135, BODY, 40, RED, True, alpha=.65 + .35 * (.5 + .5 * math.sin(T * 6)))
+            text(ctx, s["lost_sub"], W / 2, cy + fh / 2 + 135, BODY, 40, RED, True, alpha=.65 + .35 * (.5 + .5 * math.sin(T * 6)))
 
 
 def P_rows(ctx, t, d, T, s):
@@ -929,14 +929,14 @@ def P_subscribe(ctx, t, d, T, s):
         bx_, by_ = rx + 95, y2 + rh / 2; ctx.set_source_rgba(*WHITE, q)
         ctx.new_path(); ctx.move_to(bx_ - 26, by_ + 16); ctx.curve_to(bx_ - 22, by_ - 34, bx_ + 22, by_ - 34, bx_ + 26, by_ + 16); ctx.close_path(); ctx.fill()
         ctx.new_path(); ctx.arc(bx_, by_ + 24, 8, 0, 2 * math.pi); ctx.fill()
-        text(ctx, st, rx + 190, y2 + 92, BODY, 60, INK, True, "l", q); text(ctx, ss, rx + 190, y2 + 148, BODY, 34, GREY, True, "l", q)
+        text(ctx, st, rx + 190, y2 + 92, BODY, 60, INK, True, "l", q); text(ctx, ss, rx + 190, y2 + 146, BODY, 30, GREY, True, "l", q)
         lab = s.get("done", "Subscribed") if done else s.get("button", "Subscribe")
-        bw = max(tw(ctx, s.get("done", "Subscribed"), BODY, 32, True), tw(ctx, s.get("button", "Subscribe"), BODY, 32, True)) + 70
+        bw = max(tw(ctx, s.get("done", "Subscribed"), BODY, 28, True), tw(ctx, s.get("button", "Subscribe"), BODY, 28, True)) + 50
         bxx, byy = rx + rw - 30 - bw, y2 + rh / 2 - 30
         pr = clamp(1 - abs(t - tap) / .2)
         ctx.save(); ctx.translate(bxx + bw / 2, byy + 30); ctx.scale(1 - .08 * pr, 1 - .08 * pr); ctx.translate(-(bxx + bw / 2), -(byy + 30))
         box(ctx, bxx, byy, bw, 60, 30, (.86, .86, .88) if done else RED, q)
-        text(ctx, lab, bxx + bw / 2, byy + 41, BODY, 32, INK if done else WHITE, True, alpha=q); ctx.restore()
+        text(ctx, lab, bxx + bw / 2, byy + 40, BODY, 28, INK if done else WHITE, True, alpha=q); ctx.restore()
         if 0 <= t - tap < .5:
             rg = prog(t, tap, tap + .5)
             ctx.new_path(); ctx.arc(bxx + bw / 2, byy + 30, 30 + 60 * rg, 0, 2 * math.pi); ctx.set_source_rgba(*RED, .6 * (1 - rg)); ctx.set_line_width(8); ctx.stroke()
