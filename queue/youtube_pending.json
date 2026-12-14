@@ -2,13 +2,6 @@
  {
   "date": "2026-12-11",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short4-zapier-agent-zaps.mp4",
-  "title": "Automation के लिए coding नहीं, बस AI को बोलो | Zapier Agent-built Zaps #shorts",
-  "topic": "Zapier agent-built Zaps"
- },
- {
-  "date": "2026-12-11",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short5-product-description.mp4",
   "title": "दुकान का product online बेचना है? AI से 30 सेकंड में description #shorts",
   "topic": "AI product description small business"
@@ -219,6 +212,22 @@
    "Referral",
    "ChatGPT",
    "JobSearch"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "short",
+  "video_id": "spare-scam-sms-check",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/spare-scam-sms-check_short.mp4",
+  "title": "Fake job SMS? Tap se pehle circle karo #shorts",
+  "topic": "Fake job / KYC SMS scam check with Circle to Search (Lens screenshot on iPhone)",
+  "planned_slot": "17:45",
+  "description": "Circle to Search can review a suspicious text and show an AI Overview with red flags and next steps. No Circle to Search (or iPhone)? Screenshot, open Lens in the Google app, pick the screenshot. Results may vary; it is guidance, not a guarantee. Circle to Search is on select premium Android phones.\n\nOfficial link: https://search.google/ways-to-search/circle-to-search/\n\nSources:\nhttps://blog.google/innovation-and-ai/technology/safety-security/circle-to-search-android-text-message-scams/\nhttps://blog.google/products-and-platforms/products/search/scam-detection-circle-to-search-lens/\nhttps://search.google/ways-to-search/circle-to-search/\n\nVoice: AI generated\n\n#shorts #ScamAlert #CircleToSearch #FakeJob #CyberSafety",
+  "tags": [
+   "ScamAlert",
+   "CircleToSearch",
+   "FakeJob",
+   "CyberSafety"
   ]
  }
 ]

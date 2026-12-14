@@ -150,5 +150,43 @@
   "sticker": "COPY PROMPT",
   "music_mood": "clean corporate pop, light claps",
   "word_count": 118
+ },
+ {
+  "date": "2026-12-14",
+  "video_id": "spare-scam-sms-check",
+  "slot": 7,
+  "hook_style": "before_after",
+  "scene_order": [
+   "phone_lock",
+   "compare",
+   "rows",
+   "prompt",
+   "rows",
+   "roles",
+   "grid",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hf_alpha",
+  "speed": 1.22,
+  "poses": [
+   "point",
+   "idle",
+   "point",
+   "point",
+   "surprised",
+   "point",
+   "idle",
+   "idle",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   1
+  ],
+  "sticker": "SAFETY CHECK",
+  "music_mood": "tense synth pulse resolving to relief",
+  "word_count": 120
  }
 ]
