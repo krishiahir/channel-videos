@@ -138,9 +138,9 @@
     "keyword": "MOCK",
     "is_ai_generated": true,
     "posted": true,
-    "posted_at": "2026-12-14T13:45:00+05:30",
+    "posted_at": "2026-12-14T13:44:15+05:30",
     "media_id": "pending_readback",
-    "post_note": "13:30 run: Windsor create_video_post timed out client-side (60s); outcome not yet in action history. Marked posted to block a duplicate post; do NOT re-post. Confirm via action history / media read and fill media_id."
+    "post_note": "Posted in the 13:30 run. Windsor create_video_post timed out client-side but its action history shows success at 08:14:15Z. Media id not yet visible: Windsor media read is cached (~1.6 h old, no on-demand refresh on plan). Fill media_id/permalink once readable; do NOT re-post."
   },
   {
     "date": "2026-12-14",
