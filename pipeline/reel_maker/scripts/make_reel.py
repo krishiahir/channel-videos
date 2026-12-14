@@ -182,11 +182,12 @@ def build(spec_path, mode="full"):
         if b.get("night") and i + 1 < len(beats) and not beats[i + 1].get("night"):
             night = 1 - E.prog(t, dur[i] - .6, dur[i])
         E.background(ctx, night)
-        E.draw_panel(ctx, s["type"], t, dur[i], T, s)
-        E.presenter(ctx, T, t, b.get("pose", "point"), float(env[min(len(env) - 1, int(T * E.FPS))]))
+        st = bool(b.get("settled"))  # beat field: headline + panel already in place at the beat's first frame
+        E.draw_panel(ctx, s["type"], t, dur[i], T, s, st)
+        E.presenter(ctx, T, t, b.get("pose", "point"), float(env[min(len(env) - 1, int(T * E.FPS))]), not (st and t < .4))
         ctx.restore()
         hl = b.get("headline", ["", ""])
-        E.headline(ctx, t, hl[0], hl[1])
+        E.headline(ctx, max(t, .4) if st else t, hl[0], hl[1])
         E.captions(ctx, T, CH)
         return surf
 

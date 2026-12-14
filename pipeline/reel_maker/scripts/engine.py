@@ -192,9 +192,10 @@ def background(ctx, night=0.0):
 
 
 # ---------------- presenter ----------------
-def presenter(ctx, T, t, pose="point", e=0.0):
-    """pose: point | idle | surprised | sleep. e = voice loudness 0..1 for lip sync."""
-    sleep = pose == "sleep"; surprised = pose == "surprised" and t < 1.2
+def presenter(ctx, T, t, pose="point", e=0.0, blink_ok=True):
+    """pose: point | idle | surprised | sleep | worried (wide eyes, raised inner brows, no smile for the whole beat).
+    e = voice loudness 0..1 for lip sync. blink_ok=False keeps the eyes open."""
+    sleep = pose == "sleep"; worried = pose == "worried"; surprised = (pose == "surprised" and t < 1.2) or worried
     pointing = pose == "point"
     cx = 250; bob = math.sin(T * 2.2) * 5
     tilt = (0.16 if sleep else 0.04 * math.sin(T * 1.3)) + e * 0.05
@@ -225,8 +226,8 @@ def presenter(ctx, T, t, pose="point", e=0.0):
     by = -46 - (14 if surprised else 0) - e * 6
     ctx.set_source_rgb(*HAIR); ctx.set_line_width(10)
     for sn in (-1, 1):
-        ctx.new_path(); ctx.move_to(sn * 22, by - 5); ctx.line_to(sn * 62, by + 1); ctx.stroke()
-    blink = (T % 3.7) < 0.12
+        ctx.new_path(); ctx.move_to(sn * 22, by - (16 if worried else 5)); ctx.line_to(sn * 62, by + (8 if worried else 1)); ctx.stroke()
+    blink = blink_ok and (T % 3.7) < 0.12
     for sn in (-1, 1):
         ex = sn * 40
         if sleep or blink:
@@ -241,6 +242,8 @@ def presenter(ctx, T, t, pose="point", e=0.0):
     m = clamp(e * 1.6)
     if sleep:
         ctx.new_path(); ctx.move_to(-14, 52); ctx.line_to(14, 52); ctx.set_source_rgb(*INK); ctx.set_line_width(5); ctx.stroke()
+    elif worried and m < 0.08:  # small open "o" instead of the resting smile
+        ctx.save(); ctx.translate(0, 46); ctx.scale(1, 1.25); ctx.new_path(); ctx.arc(0, 0, 13, 0, 2 * math.pi); ctx.restore(); fill(ctx, (.40, .12, .12))
     elif m < 0.08:
         ctx.new_path(); ctx.arc(0, 36, 26, 0.35, math.pi - 0.35); ctx.set_source_rgb(.45, .18, .16); ctx.set_line_width(6); ctx.stroke()
     else:
@@ -395,9 +398,67 @@ def _panel_xform(ctx):
     ctx.translate(W / 2, 370); ctx.scale(0.84, 0.84); ctx.translate(-W / 2, -PY)
 
 
+def _spinner(ctx, cx, cy, r, T, c=GREY, a=1.0):
+    for k in range(12):
+        ang = k / 12 * 2 * math.pi + int(T * 12) / 12 * 2 * math.pi
+        ctx.new_path(); ctx.move_to(cx + math.cos(ang) * r * .55, cy + math.sin(ang) * r * .55)
+        ctx.line_to(cx + math.cos(ang) * r, cy + math.sin(ang) * r)
+        ctx.set_source_rgba(*c, a * (.15 + .85 * k / 11)); ctx.set_line_width(r * .2); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
+
+
+def _lost_search(ctx, t, d, T, s):
+    """Rows option (fields "search" and/or "lost_file"): a search bar typing the query with a spinner that ends in
+    search_result (e.g. "0 results"), above a big greyed file icon that cracks and gets a red cross when nothing is
+    found, with the file name struck through and lost_sub under it. result_at (0-1 of the scene) sets the moment."""
+    rt = d * s.get("result_at", .45); found = t >= rt
+    if s.get("search"):
+        bx, by, bw, bh = PX + 40, PY + 122, PW - 80, 96
+        box(ctx, bx, by, bw, bh, 48, (.95, .95, .96))
+        ctx.new_path(); ctx.arc(bx + 58, by + 44, 17, 0, 2 * math.pi); ctx.set_source_rgb(*GREY); ctx.set_line_width(6); ctx.stroke()
+        ctx.new_path(); ctx.move_to(bx + 70, by + 57); ctx.line_to(bx + 84, by + 71); ctx.stroke()
+        q, going = typed(s["search"], t, .1, 26)
+        if going and int(T * 3) % 2 == 0: q += "|"
+        text(ctx, q, bx + 110, by + 61, BODY, 38, INK, True, "l")
+        if not found: _spinner(ctx, bx + bw - 55, by + bh / 2, 26, T, BLUE)
+        else:
+            lab = s.get("search_result", "0 results"); rq = clamp(eback(prog(t, rt, rt + .3)))
+            lw_ = tw(ctx, lab, BODY, 30, True) + 44
+            box(ctx, bx + bw - 20 - lw_, by + 22, lw_, 52, 26, RED, .14 * rq); text(ctx, lab, bx + bw - 20 - lw_ / 2, by + 58, BODY, 30, RED, True, alpha=rq)
+    if s.get("lost_file") is not None:
+        cx, cy, fw, fh = W / 2, PY + 445, 200, 250; fx, fy = cx - fw / 2, cy - fh / 2; fold = 56
+        sh_ = math.sin(t * 40) * 8 * (1 - prog(t, rt, rt + .35)) if found else 0
+        ctx.save(); ctx.translate(sh_, 0)
+        ctx.new_path(); ctx.move_to(fx, fy); ctx.line_to(fx + fw - fold, fy); ctx.line_to(fx + fw, fy + fold); ctx.line_to(fx + fw, fy + fh)
+        ctx.line_to(fx, fy + fh); ctx.close_path(); ctx.set_source_rgb(.93, .93, .94); ctx.fill_preserve()
+        ctx.set_source_rgb(.72, .72, .76); ctx.set_line_width(5); ctx.set_dash([16, 10]); ctx.stroke(); ctx.set_dash([])
+        ctx.new_path(); ctx.move_to(fx + fw - fold, fy); ctx.line_to(fx + fw - fold, fy + fold); ctx.line_to(fx + fw, fy + fold); ctx.close_path(); fill(ctx, (.82, .82, .85))
+        box(ctx, fx + 28, fy + fh - 92, fw - 56, 58, 12, (.70, .70, .74)); text(ctx, "PDF", cx, fy + fh - 47, BODY, 36, WHITE, True)
+        if not found: _spinner(ctx, cx, fy + 95, 44, T, GREY)
+        else:
+            cq = eout(prog(t, rt, rt + .25))  # crack across the file + red cross badge
+            ctx.new_path(); pts = [(fx + 10, fy + 70), (fx + 70, fy + 105), (fx + 95, fy + 80), (fx + 140, fy + 125), (fx + fw - 10, fy + 110)]
+            ctx.move_to(*pts[0])
+            for px_, py_ in pts[1:]: ctx.line_to(fx + 10 + (px_ - fx - 10) * cq, py_ if cq >= 1 else fy + 70 + (py_ - fy - 70) * cq)
+            ctx.set_source_rgb(.55, .55, .6); ctx.set_line_width(6); ctx.stroke()
+            bq = clamp(eback(prog(t, rt + .1, rt + .4)), 0, 1.2)
+            if bq > 0:
+                ctx.save(); ctx.translate(fx + fw - 6, fy + 18); ctx.scale(bq, bq)
+                ctx.new_path(); ctx.arc(0, 0, 40, 0, 2 * math.pi); fill(ctx, RED)
+                ctx.set_source_rgb(*WHITE); ctx.set_line_width(9); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+                ctx.new_path(); ctx.move_to(-14, -14); ctx.line_to(14, 14); ctx.move_to(14, -14); ctx.line_to(-14, 14); ctx.stroke(); ctx.restore()
+        ctx.restore()
+        name = s["lost_file"]
+        if name:
+            w_ = text(ctx, name, cx, cy + fh / 2 + 70, BODY, 44, GREY if found else INK, True)
+            if found: strike(ctx, cx - w_ / 2 - 8, cy + fh / 2 + 55, w_ + 16, eout(prog(t, rt + .1, rt + .4)), RED, 6)
+        if s.get("lost_sub"):
+            text(ctx, s["lost_sub"], cx, cy + fh / 2 + 135, BODY, 40, RED, True, alpha=.65 + .35 * (.5 + .5 * math.sin(T * 6)))
+
+
 def P_rows(ctx, t, d, T, s):
     """Card with rows: [label, old, new]. old may be ''. Great for cost/salary/before-after lists."""
     card(ctx, PX, PY, PW, PH, title=s.get("title"), tcol=colr(s.get("title_color", "ink")))
+    if s.get("search") or s.get("lost_file") is not None: _lost_search(ctx, t, d, T, s)
     y0 = PY + 170
     if s.get("big"):
         text(ctx, s["big"], PX + 60, PY + 220, BODY, 58, INK, True, "l")
@@ -643,18 +704,29 @@ def P_roles(ctx, t, d, T, s):
 
 
 def P_grid(ctx, t, d, T, s):
-    """2x2 grid of mini website/product cards: {title, sub, bg, fg, accent}."""
+    """2x2 grid of mini website/product cards: {title, sub, bg, fg, accent}.
+    Optional: sub_size (default 22), center_last (3 items: the 3rd card centred on the bottom row),
+    highlight (index of the winning card: yellow ring + tick, drawn slightly larger)."""
     gw, gh = 410, 330
-    for k, it in enumerate(s.get("items", [])[:4]):
+    items = s.get("items", [])[:4]; ss = s.get("sub_size", 22); hi = s.get("highlight")
+    for k, it in enumerate(items):
         bg, fg, ac = colr(it.get("bg", "#124F52")), colr(it.get("fg", "#FFFFFF")), colr(it.get("accent", "#FF8A5B"))
         x = PX + 10 + (k % 2) * (gw + 20); y = PY + 10 + (k // 2) * (gh + 30)
+        if s.get("center_last") and len(items) == 3 and k == 2: x = W / 2 - gw / 2; y += 45
         ctx.save(); q = popin(ctx, t, .15 + k * .7, x + gw / 2, y + gh / 2, .45)
         if q > 0:
+            if k == hi:
+                sc = 1.08; ctx.translate(x + gw / 2, y + gh / 2); ctx.scale(sc, sc); ctx.translate(-(x + gw / 2), -(y + gh / 2))
             shadow(ctx, x, y, gw, gh, 24, 1, 20, 12); box(ctx, x, y, gw, gh, 24, bg)
             box(ctx, x + 20, y + 20, 60, 12, 6, fg, .6); box(ctx, x + gw - 90, y + 16, 70, 22, 11, ac)
-            text(ctx, it.get("title", ""), x + gw / 2, y + gh * .52, SERIF, 46, fg, True)
-            text(ctx, it.get("sub", ""), x + gw / 2, y + gh * .52 + 40, BODY, 22, ac, True)
+            ty = y + gh * (.52 if ss == 22 else .46); text(ctx, it.get("title", ""), x + gw / 2, ty, SERIF, 46, fg, True)
+            text(ctx, it.get("sub", ""), x + gw / 2, ty + (40 if ss == 22 else ss + 26), BODY, ss, ac, True)
             box(ctx, x + gw / 2 - 60, y + gh - 62, 120, 36, 18, ac)
+            if k == hi:
+                ctx.new_path(); rrect(ctx, x - 8, y - 8, gw + 16, gh + 16, 30); ctx.set_source_rgb(*YEL); ctx.set_line_width(10); ctx.stroke()
+                bq = eback(prog(t, .15 + k * .7 + .35, .15 + k * .7 + .7))
+                if bq > 0:
+                    ctx.save(); ctx.translate(x + gw - 6, y + 6); ctx.scale(bq, bq); badge(ctx, 0, 0, 40); ctx.restore()
         ctx.restore()
     if s.get("stamp"): stamp(ctx, t, d * .72, W / 2, PY + 700, s["stamp"], RED, 90, -.06)
 
@@ -738,6 +810,7 @@ def P_chat(ctx, t, d, T, s):
     """A chat showing how a quick reply is used: customer asks, '/' typed, the list of quick replies opens,
     one is picked, its text fills the input box, then send. Fields: title, customer, list [[shortcut, preview]] x<=4,
     pick (index), reply (full text), steps x<=3, label, times {slash, list, pick, fill, send} in seconds."""
+    if s.get("question"): return _chat_question(ctx, t, d, T, s)
     tm = {"slash": .1 * d, "list": .25 * d, "pick": .5 * d, "fill": .6 * d, "send": .78 * d}; tm.update(s.get("times", {}))
     card(ctx, PX, PY, PW, PH, title=s.get("title", "Customer chat"), tcol=GREEN)
     # step pills
@@ -797,16 +870,91 @@ def P_chat(ctx, t, d, T, s):
 
 
 
+def _chat_question(ctx, t, d, T, s):
+    """Chat variant (P_chat with a "question" field): one big incoming question bubble and a reply being typed.
+    Fields: title, title_color, asker (name), question, q_size (default 72), answerer, reply, reply_size (default 54),
+    static (true: everything already in place at t=0, for a composed first frame)."""
+    card(ctx, PX, PY, PW, PH, title=s.get("title", "Chat"), tcol=colr(s.get("title_color", "green")))
+    st = s.get("static", False)
+    q = 1.0 if st else eout(prog(t, .1, .4)); qs = s.get("q_size", 72)
+    ql = wrap(ctx, s["question"], PW - 230, BODY, qs, True)[:3]
+    ax, ay = PX + 80, PY + 160
+    avatar(ctx, ax, ay + 40, 40, (s.get("asker", "HR") or "H")[0].upper(), BLUE, q)
+    text(ctx, s.get("asker", "HR"), ax + 60, ay + 30, BODY, 30, GREY, True, "l", q)
+    bw = max(tw(ctx, ln, BODY, qs, True) for ln in ql) + 80; bh = 50 + qs * 1.15 * len(ql)
+    bx, by = ax + 50, ay + 55
+    box(ctx, bx, by, bw, bh, 30, (.92, .94, .99), q)
+    for j, ln in enumerate(ql): text(ctx, ln, bx + 40, by + 25 + qs * .95 + qs * 1.15 * j, BODY, qs, INK, True, "l", q)
+    r = 1.0 if st else eout(prog(t, .6, .9)); rs = s.get("reply_size", 54)
+    if s.get("reply") and r > 0:
+        rw = tw(ctx, s["reply"], BODY, rs, True) + 150; rh = rs * 1.15 + 60
+        rx = PX + PW - 40 - rw; ry = by + bh + 70
+        text(ctx, s.get("answerer", "Tum"), PX + PW - 50, ry - 18, BODY, 30, GREY, True, "r", r)
+        box(ctx, rx, ry, rw, rh, 30, (.86, .97, .88), r)
+        text(ctx, s["reply"], rx + 40, ry + 30 + rs * .9, BODY, rs, INK, True, "l", r)
+        for k in range(3):  # typing dots after the reply
+            a = .35 + .65 * (.5 + .5 * math.sin(T * 8 - k * .9))
+            ctx.new_path(); ctx.arc(rx + rw - 90 + k * 26, ry + rh / 2 + 4, 8, 0, 2 * math.pi); fill(ctx, GREEN, r * a)
+
+
+def P_subscribe(ctx, t, d, T, s):
+    """Short ending: a "link" row and a "subscribe" row whose button gets tapped (Subscribe -> Subscribed), with the
+    stamp sitting on the subscribe row. Fields: title, title_color, link [title, sub], sub [title, sub], button, done,
+    row2_at, tap_at, stamp_at (fractions of the scene), stamp, stamp_color."""
+    card(ctx, PX, PY, PW, PH, title=s.get("title"), tcol=colr(s.get("title_color", "ink")))
+    rx, rw, rh = PX + 40, PW - 80, 230
+    lt, ls = (s.get("link", ["Link", "Description mein"]) + [""])[:2]
+    y1 = PY + 130; q = eout(prog(t, .1, .45))
+    if q > 0:
+        ctx.save(); ctx.translate((1 - q) * 160, 0)
+        box(ctx, rx, y1, rw, rh, 28, (.93, .95, 1.0), q)
+        ix, iy = rx + 95, y1 + rh / 2  # chain-link icon
+        ctx.set_line_width(12); ctx.set_source_rgba(*BLUE, q)
+        for dx_ in (-20, 20):
+            ctx.save(); ctx.translate(ix + dx_, iy + (12 if dx_ > 0 else -12)); ctx.rotate(-.78)
+            ctx.new_path(); rrect(ctx, -38, -20, 76, 40, 20); ctx.stroke(); ctx.restore()
+        text(ctx, lt, rx + 190, y1 + 100, BODY, 60, INK, True, "l", q); text(ctx, ls, rx + 190, y1 + 162, BODY, 38, BLUE, True, "l", q)
+        ay = y1 + rh / 2 + 10 * math.sin(T * 7); ax = rx + rw - 80  # bouncing down arrow
+        ctx.set_source_rgba(*BLUE, q); ctx.set_line_width(12); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.new_path(); ctx.move_to(ax, ay - 50); ctx.line_to(ax, ay + 40); ctx.move_to(ax - 32, ay + 10); ctx.line_to(ax, ay + 42); ctx.line_to(ax + 32, ay + 10); ctx.stroke()
+        ctx.restore()
+    st, ss = (s.get("sub", ["Subscribe", ""]) + [""])[:2]
+    y2 = y1 + rh + 40; t2 = d * s.get("row2_at", .3); q = eout(prog(t, t2, t2 + .35))
+    tap = d * s.get("tap_at", .6); done = t >= tap
+    if q > 0:
+        ctx.save(); ctx.translate((1 - q) * 160, 0)
+        box(ctx, rx, y2, rw, rh, 28, (1.0, .94, .93), q)
+        ctx.new_path(); ctx.arc(rx + 95, y2 + rh / 2, 58, 0, 2 * math.pi); fill(ctx, RED, q)  # bell avatar
+        bx_, by_ = rx + 95, y2 + rh / 2; ctx.set_source_rgba(*WHITE, q)
+        ctx.new_path(); ctx.move_to(bx_ - 26, by_ + 16); ctx.curve_to(bx_ - 22, by_ - 34, bx_ + 22, by_ - 34, bx_ + 26, by_ + 16); ctx.close_path(); ctx.fill()
+        ctx.new_path(); ctx.arc(bx_, by_ + 24, 8, 0, 2 * math.pi); ctx.fill()
+        text(ctx, st, rx + 190, y2 + 92, BODY, 60, INK, True, "l", q); text(ctx, ss, rx + 190, y2 + 148, BODY, 34, GREY, True, "l", q)
+        lab = s.get("done", "Subscribed") if done else s.get("button", "Subscribe")
+        bw = max(tw(ctx, s.get("done", "Subscribed"), BODY, 32, True), tw(ctx, s.get("button", "Subscribe"), BODY, 32, True)) + 70
+        bxx, byy = rx + rw - 30 - bw, y2 + rh - 78
+        pr = clamp(1 - abs(t - tap) / .2)
+        ctx.save(); ctx.translate(bxx + bw / 2, byy + 30); ctx.scale(1 - .08 * pr, 1 - .08 * pr); ctx.translate(-(bxx + bw / 2), -(byy + 30))
+        box(ctx, bxx, byy, bw, 60, 30, (.86, .86, .88) if done else RED, q)
+        text(ctx, lab, bxx + bw / 2, byy + 41, BODY, 32, INK if done else WHITE, True, alpha=q); ctx.restore()
+        if 0 <= t - tap < .5:
+            rg = prog(t, tap, tap + .5)
+            ctx.new_path(); ctx.arc(bxx + bw / 2, byy + 30, 30 + 60 * rg, 0, 2 * math.pi); ctx.set_source_rgba(*RED, .6 * (1 - rg)); ctx.set_line_width(8); ctx.stroke()
+        ctx.restore()
+    if s.get("stamp"):
+        stamp(ctx, t, d * s.get("stamp_at", .68), rx + rw / 2 - 70, y2 + rh - 12, s["stamp"], colr(s.get("stamp_color", "red")), 84, -.06)
+
+
 PANELS = {"phone_lock": P_phone_lock, "phone_footage": P_phone_footage, "browser_footage": P_browser_footage,
           "rows": P_rows, "compare": P_compare, "prompt": P_prompt, "map": P_map, "email": P_email, "inbox": P_inbox,
-          "roles": P_roles, "grid": P_grid, "code_cost": P_code_cost, "reveal": P_reveal, "cta": P_cta, "chat": P_chat}
+          "roles": P_roles, "grid": P_grid, "code_cost": P_code_cost, "reveal": P_reveal, "cta": P_cta, "chat": P_chat,
+          "subscribe": P_subscribe}
 UNSCALED = {"phone_lock", "phone_footage", "browser_footage"}
 
 
-def draw_panel(ctx, kind, t, d, T, s):
+def draw_panel(ctx, kind, t, d, T, s, settled=False):
     ctx.save()
     pin = eout(prog(t, 0, .45)); pout = prog(t, d - .25, d)
-    if kind == "phone_lock" and s.get("no_slide_in"): pin = 1
+    if (kind == "phone_lock" and s.get("no_slide_in")) or settled: pin = 1
     if s.get("no_slide_out"): pout = 0  # optional: panel stays to the last frame (end beats)
     ctx.translate((1 - pin) * 700 - eout(pout) * 900, 0)
     if kind not in UNSCALED:
