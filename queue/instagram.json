@@ -134,5 +134,18 @@
     "keyword": "MOCK",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-14",
+    "slot": 6,
+    "slot_time": "15:30",
+    "video_id": "s6-chatgpt-referral",
+    "topic": "LinkedIn referral request message: copy-paste ChatGPT prompt (job ID + 2 matching skills, under 60 words)",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s6-chatgpt-referral_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s6-chatgpt-referral_cover.jpg",
+    "caption": "'Sir please refer me'... ye message bhejna band karo.\n\nPrompt (copy karo, brackets bharo):\nWrite a polite LinkedIn referral request, under 60 words, in English, for the [role] role, job ID [ID], at [company]. My 2 skills that match the JD: [skill 1], [skill 2]. Include the job ID, one line on my skills, and end with one simple ask. No flattery.\n\n- Job ID zaroor daalo, employee ko pata chale kis job ke liye\n- JD se match karti sirf 2 skills\n- 60 words se kam, end mein ek simple ask\n- ChatGPT ka free version sabke liye available hai\n- Referral ki guarantee koi message nahi deta, par specific message samajhna aasaan hai\n\nTumne last referral message mein kya likha tha? Comment mein batao.\n\nLink chahiye? Comment karo REFER, main reply mein bhej dunga!\n\n(Voice: AI generated)\n\n#LinkedIn #Referral #ChatGPT #JobSearch #Freshers #PromptTips",
+    "keyword": "REFER",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]

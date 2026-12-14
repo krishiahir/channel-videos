@@ -112,5 +112,43 @@
   "sticker": "NO-COST",
   "music_mood": "driven, ticking-clock electronic",
   "word_count": 118
+ },
+ {
+  "date": "2026-12-14",
+  "video_id": "s6-chatgpt-referral",
+  "slot": 6,
+  "hook_style": "youre_doing_it_wrong",
+  "scene_order": [
+   "rows",
+   "grid",
+   "inbox",
+   "prompt",
+   "rows",
+   "email",
+   "roles",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hf_beta",
+  "speed": 1.14,
+  "poses": [
+   "point",
+   "surprised",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "idle",
+   "surprised",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   6
+  ],
+  "sticker": "COPY PROMPT",
+  "music_mood": "clean corporate pop, light claps",
+  "word_count": 118
  }
 ]

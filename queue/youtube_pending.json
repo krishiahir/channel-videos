@@ -2,13 +2,6 @@
  {
   "date": "2026-12-11",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short3-interview-prompt.mp4",
-  "title": "Interview से डर लगता है? ये ChatGPT prompt copy करो #shorts",
-  "topic": "ChatGPT mock interview prompt"
- },
- {
-  "date": "2026-12-11",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short4-zapier-agent-zaps.mp4",
   "title": "Automation के लिए coding नहीं, बस AI को बोलो | Zapier Agent-built Zaps #shorts",
   "topic": "Zapier agent-built Zaps"
@@ -210,6 +203,22 @@
    "Gemini",
    "MockTest",
    "StudyTips"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "short",
+  "video_id": "s6-chatgpt-referral",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s6-chatgpt-referral_short.mp4",
+  "title": "Referral maangne ka sahi message (ChatGPT prompt) #shorts",
+  "topic": "LinkedIn referral request message: copy-paste ChatGPT prompt (job ID + 2 matching skills, under 60 words)",
+  "planned_slot": "15:45",
+  "description": "Prompt: Write a polite LinkedIn referral request, under 60 words, in English, for the [role] role, job ID [ID], at [company]. My 2 skills that match the JD: [skill 1], [skill 2]. Include the job ID, one line on my skills, and end with one simple ask. No flattery.\n\nFree version of ChatGPT is available to everyone (OpenAI pricing page). No referral or job is guaranteed.\n\nOfficial link: https://chatgpt.com/\n\nSources:\nhttps://chatgpt.com/pricing\nhttps://chatgpt.com/\n\nVoice: AI generated\n\n#shorts #LinkedIn #Referral #ChatGPT #JobSearch",
+  "tags": [
+   "LinkedIn",
+   "Referral",
+   "ChatGPT",
+   "JobSearch"
   ]
  }
 ]
