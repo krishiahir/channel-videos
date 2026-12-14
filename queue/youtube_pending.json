@@ -2,23 +2,6 @@
  {
   "date": "2026-12-12",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s3-gemini-chrome-tabs.mp4",
-  "title": "10 tabs एक साथ compare करो: Chrome का Ask Gemini button #shorts",
-  "topic": "Gemini in Chrome: compare up to 10 tabs, summarize pages (Hindi)",
-  "description": "Gemini in Chrome से आप एक साथ 10 open tabs तक के बारे में सवाल पूछ सकते हैं, compare कर सकते हैं, article का summary ले सकते हैं। India में Hindi समेत कई भारतीय भाषाओं में।\n\nकैसे चालू करें:\n1. Computer (Windows, Mac या Chromebook Plus) पर Chrome update करें\n2. Google account से Chrome में sign in करें\n3. Browser में सबसे ऊपर \"Ask Gemini\" पर click करें (पहली बार opt in करना होगा)\n4. @ लिखकर tabs जोड़ें और सवाल पूछें\n\nध्यान दें: Incognito mode में नहीं चलता। 13+ उम्र ज़रूरी। Work/school account पर admin की permission चाहिए।\n\nHelp page: https://support.google.com/gemini/answer/16283624\nVoice: AI generated\n\n#shorts #GeminiInChrome #Chrome #GoogleGemini #JobSearch #AIinHindi",
-  "tags": [
-   "Gemini in Chrome",
-   "Ask Gemini",
-   "Chrome AI",
-   "Google Gemini Hindi",
-   "compare tabs",
-   "AI tools Hindi",
-   "job search tips"
-  ]
- },
- {
-  "date": "2026-12-12",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s4-chatgpt-study-mode.mp4",
   "title": "ChatGPT से answer copy करना बंद करो, Study mode use करो #shorts",
   "topic": "ChatGPT Study mode (@study) for exam prep",
@@ -241,5 +224,25 @@
    "IndiaAI",
    "JobSearch"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "short",
+  "video_id": "s4-whatsapp-quick-replies",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s4-whatsapp-quick-replies_short.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s4-whatsapp-quick-replies_short_cover.jpg",
+  "title": "WhatsApp Business: ek / mein customer ko jawab #shorts",
+  "topic": "Dukaan pe baar baar 'price kya hai?': WhatsApp Business Quick Replies + AI se 5 ready replies",
+  "description": "Steps: AI se 5 replies likhwao (price, delivery, timing, stock, payment). WhatsApp Business app > Tools > Quick replies > + > message > shortcut > Save. Chat mein '/' likho, reply chuno (text box mein aa jayega), edit karo ya send dabao. 50 tak save ho sakte hain.\n\nLink: https://faq.whatsapp.com/1791149784551042/?cms_platform=android\n\nSources:\n- https://faq.whatsapp.com/1791149784551042/?cms_platform=android\n- https://chatgpt.com/pricing (Free plan, replies draft karne ke liye)\n\nVoice: AI generated\n\n#shorts #SmallBusiness #WhatsAppBusiness #DukaanTips #AItools",
+  "tags": [
+   "shorts",
+   "SmallBusiness",
+   "WhatsAppBusiness",
+   "DukaanTips",
+   "AItools"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "12:15"
  }
 ]

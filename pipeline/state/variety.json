@@ -301,5 +301,44 @@
   "music_mood": "bright desi-pop percussion, light flute",
   "word_count": 116,
   "short_cta_scene": "rows"
+ },
+ {
+  "date": "2026-12-15",
+  "video_id": "s4-whatsapp-quick-replies",
+  "slot": 4,
+  "hook_style": "pov_relatable",
+  "scene_order": [
+   "phone_lock",
+   "inbox",
+   "rows",
+   "prompt",
+   "rows",
+   "chat",
+   "roles",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "surprised",
+   "idle",
+   "point",
+   "point",
+   "idle",
+   "surprised",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [],
+  "sticker": "SIRF /",
+  "music_mood": "cheerful bazaar dholak loop, light and quick",
+  "word_count": 102,
+  "voice": "kokoro:hm_psi",
+  "speed": 1.2,
+  "est_reel_s": 42.4,
+  "est_short_s": 42.8,
+  "short_cta_scene": "roles"
  }
 ]

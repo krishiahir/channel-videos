@@ -221,5 +221,18 @@
     "posted_at": "2026-12-14T22:06:21+05:30",
     "media_id": null,
     "post_note": "Posted in the 22:00 run. Windsor create_video_post timed out client-side; action history shows success at 16:36:21Z. Media read-back pending (Windsor cache ~4.4h old): fill media_id/permalink in a later run."
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 4,
+    "slot_time": "12:00",
+    "video_id": "s4-whatsapp-quick-replies",
+    "topic": "Dukaan pe baar baar 'price kya hai?': WhatsApp Business Quick Replies + AI se 5 ready replies",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s4-whatsapp-quick-replies_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s4-whatsapp-quick-replies_cover.jpg",
+    "caption": "Din bhar wahi sawaal: price, delivery, timing? WhatsApp Business ke Quick Replies se ek '/' mein jawab.\n\n- AI se 5 short replies likhwao: price, delivery, timing, stock, payment\n- Tools > Quick replies > + > message > shortcut > Save\n- Chat mein '/' likho, saare quick replies dikhte hain, reply chuno aur send dabao\n- 50 quick replies tak save ho sakte hain\n- Business profile mein timing/address bharo, app unke default quick replies khud bana deta hai\n\nTumhari dukaan pe customer sabse zyada kya poochte hain? Comment mein likho.\n\nLink chahiye? Comment karo JAWAB, main reply mein bhej dunga!\n\n#SmallBusiness #WhatsAppBusiness #DukaanTips #QuickReplies #AItools",
+    "keyword": "JAWAB",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]
