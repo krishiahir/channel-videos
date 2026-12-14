@@ -621,7 +621,7 @@ def P_code_cost(ctx, t, d, T, s):
 def P_reveal(ctx, t, d, T, s):
     """Mystery '? ? ?' until reveal_t (seconds into the scene), then the name pops with a burst."""
     tr = s.get("_reveal_t", d * .4)
-    card(ctx, PX, PY, PW, PH, title=s.get("path", "claude") + "  ›  " + ("???" if t < tr else s.get("slug", "")), tcol=INK)
+    card(ctx, PX, PY, PW, PH, title=s.get("path", "claude") + (("  ›  " + ("???" if t < tr else s.get("slug", ""))) if s.get("slug") else ""), tcol=INK)
     if t < tr:
         text(ctx, "? ? ?", W / 2, PY + 400, BODY, 190, (.8, .8, .82), True, alpha=.6 + .4 * (.5 + .5 * math.sin(t * 10))); return
     k_t = t - tr; cy = PY + 330
@@ -665,9 +665,10 @@ def P_cta(ctx, t, d, T, s):
 
 
 def P_cta_overlay(ctx, t, d, T, s):
-    q = eback(prog(t, d * .4, d * .4 + .45)) * (1 - eout(prog(t, d - .3, d)))  # leaves with the panel
-    if q <= 0: return
-    y0 = 300 - (1 - clamp(q)) * 250
+    q = eback(prog(t, d * .4, d * .4 + .45))
+    if q <= 0 or t > d - .3: return  # gone before the panel slides out
+    # sits over the comment box at the bottom of the comments card, so no comment is covered
+    y0 = 710 + (1 - clamp(q)) * 120
     shadow(ctx, 130, y0 + 120, 820, 150, 34); box(ctx, 130, y0 + 120, 820, 150, 34, WHITE)
     g = cairo.LinearGradient(170, 0, 270, 0); g.add_color_stop_rgb(0, .98, .55, .2); g.add_color_stop_rgb(1, .8, .2, .65)
     ctx.new_path(); rrect(ctx, 165, y0 + 150, 90, 90, 24); ctx.set_source(g); ctx.fill()

@@ -82,7 +82,7 @@ def sh_bytes(cmd):
 
 
 # ---------------- music bed + whooshes, ducked under the voice ----------------
-def mix(voice, cuts, total, out):
+def mix(voice, cuts, total, out, music_gain=1.0):
     SR = 44100
     v = np.frombuffer(sh_bytes(["ffmpeg", "-v", "error", "-i", voice, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"]), np.float32).astype(float)
     v = v / (np.abs(v).max() + 1e-9) * 0.9
@@ -97,7 +97,7 @@ def mix(voice, cuts, total, out):
         h = int((k + .5) * beat * SR); bed[h:h + len(hat)] += hat * .35; k += 1
     tt = np.arange(N + SR) / SR
     bed += sum(np.sin(2 * np.pi * f * tt) for f in (110, 164.8, 220, 261.6)) / 4 * .22
-    bed *= .085
+    bed *= .085 * music_gain  # spec "music_gain": 0.56 is about -5 dB
     for c in cuts[1:-1]:
         L = int(.4 * SR); nz = np.convolve(rng.standard_normal(L), np.ones(10) / 10, "same") * np.sin(np.linspace(0, np.pi, L)) ** 2 * .25
         s = int((c - .2) * SR); bed[s:s + L] += nz[:len(bed[s:s + L])]
@@ -213,7 +213,7 @@ def build(spec_path, mode="full"):
     open(os.path.join(tmp, "list.txt"), "w").write("\n".join(lst))
     video = os.path.join(tmp, "video.mp4"); audio = os.path.join(tmp, "mix.wav")
     sh(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "list.txt"), "-c", "copy", video])
-    mix(voice, cuts, total, audio)
+    mix(voice, cuts, total, audio, float(spec.get("music_gain", 1.0)))
     final = os.path.join(out_dir, f"{name}.mp4")
     sh(["ffmpeg", "-v", "error", "-y", "-i", video, "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "192k",
         "-shortest", "-movflags", "+faststart", final])
@@ -221,10 +221,10 @@ def build(spec_path, mode="full"):
     post = spec.get("post", {})
     kw = next((b["scene"].get("keyword") for b in beats if b["scene"]["type"] == "cta"), "")
     route = spec.get("link_route", "comment_reply")
-    ask = (f"\nComment \"{kw}\" and I'll DM you the link.\n" if route == "manychat" else f"\nComment \"{kw}\" and I'll reply with the link.\n") if kw else ""
+    ask = ""  # the caption itself ends with the keyword ask (plan_schema.md); nothing is added here
     txt = [f"TITLE:\n{post.get('yt_title', '')}\n", f"CAPTION (this version's post text):\n{post.get('caption', '')}",
            ask, " ".join(post.get("hashtags", [])),
-           f"\n\nCOVER: upload '{os.path.basename(cover)}' as the Instagram Reel cover and the YouTube Shorts thumbnail."]
+           f"\n\nCOVER: upload '{os.path.basename(cover)}' as this version's cover (Reel cover or Short thumbnail)."]
     open(os.path.join(out_dir, f"{name} post.txt"), "w").write("\n".join(txt))
     shutil.rmtree(tmp, ignore_errors=True)
     print("VIDEO", final, round(duration(final), 2), "s"); print("COVER", cover)
