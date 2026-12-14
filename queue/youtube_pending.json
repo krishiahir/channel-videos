@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-11/videos/short5-product-description.mp4",
-  "title": "दुकान का product online बेचना है? AI से 30 सेकंड में description #shorts",
-  "topic": "AI product description small business"
- },
- {
   "date": "2026-12-12",
   "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s2-canva-cora-poster.mp4",
@@ -228,6 +221,24 @@
    "CircleToSearch",
    "FakeJob",
    "CyberSafety"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "short",
+  "video_id": "s8-viva-voice",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s8-viva-voice_short.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s8-viva-voice_short_cover.jpg",
+  "title": "Practical viva ka darr? AI examiner se bolke practice #shorts",
+  "topic": "CBSE practical viva practice: ChatGPT Voice se examiner wale sawaal (Hindi ya English)",
+  "planned_slot": "19:15",
+  "description": "Practical viva mein dimaag blank ho jaata hai? ChatGPT Voice ko apna practical examiner banao aur bolke practice karo.\n\nBolo: \"You are my Class 12 Physics practical examiner. Ask me 5 viva questions on [experiment], one at a time, wait for my answer, then tell me what I missed.\"\n\n- CBSE practicals, project work aur internal assessment: 1 Jan 2027 se 13 Feb 2027 (winter-bound schools ke alawa)\n- Free plan pe Voice ka limited access (limits badal sakti hain)\n- Phone pe message bar mein Voice icon, web pe Start Voice\n- Call ke baad transcript chat mein aata hai (exact word-by-word nahi hota)\n- AI galat ho sakta hai: jawab NCERT / lab manual se milao\n\nOfficial link: https://help.openai.com/en/articles/20001274-chatgpt-voice\n\nSources:\nhttps://www.cbse.gov.in/cbsenew/documents/Guidelines_SOP_Conduct_Practical_Examinations_07122026.pdf\nhttps://help.openai.com/en/articles/20001274-chatgpt-voice\nhttps://chatgpt.com/pricing\n\nVoice: AI generated\n\n#shorts #CBSE #PracticalExam #Viva #ChatGPT #StudyTips",
+  "tags": [
+   "CBSE",
+   "PracticalExam",
+   "Viva",
+   "ChatGPT",
+   "StudyTips"
   ]
  }
 ]

@@ -188,5 +188,41 @@
   "sticker": "SAFETY CHECK",
   "music_mood": "tense synth pulse resolving to relief",
   "word_count": 120
+ },
+ {
+  "date": "2026-12-14",
+  "video_id": "s8-viva-voice",
+  "slot": 8,
+  "hook_style": "mini_story",
+  "scene_order": [
+   "rows",
+   "phone_lock",
+   "compare",
+   "prompt",
+   "rows",
+   "inbox",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "voice": "kokoro:hm_omega",
+  "speed": 1.12,
+  "poses": [
+   "surprised",
+   "idle",
+   "point",
+   "idle",
+   "surprised",
+   "point",
+   "point",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   2
+  ],
+  "sticker": "BOLKE SEEKHO",
+  "music_mood": "curious soft marimba, building to bright",
+  "word_count": 111
  }
 ]
