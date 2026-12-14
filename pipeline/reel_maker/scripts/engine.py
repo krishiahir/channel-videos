@@ -709,8 +709,10 @@ def P_roles(ctx, t, d, T, s):
 def P_grid(ctx, t, d, T, s):
     """2x2 grid of mini website/product cards: {title, sub, bg, fg, accent}.
     Optional: sub_size (default 22), center_last (3 items: the 3rd card centred on the bottom row),
-    highlight (index of the winning card: yellow ring + tick, drawn slightly larger)."""
-    gw, gh = 410, 330
+    highlight (index of the winning card: yellow ring + tick, drawn slightly larger),
+    card_h (default 330), title_size (default 46), title_font ("head" = display font), and per item "lines"
+    (preview lines on a white inner card, e.g. an answer preview; line_size default 36)."""
+    gw, gh = 410, s.get("card_h", 330)
     items = s.get("items", [])[:4]; ss = s.get("sub_size", 22); hi = s.get("highlight")
     for k, it in enumerate(items):
         bg, fg, ac = colr(it.get("bg", "#124F52")), colr(it.get("fg", "#FFFFFF")), colr(it.get("accent", "#FF8A5B"))
@@ -722,9 +724,22 @@ def P_grid(ctx, t, d, T, s):
                 sc = 1.08; ctx.translate(x + gw / 2, y + gh / 2); ctx.scale(sc, sc); ctx.translate(-(x + gw / 2), -(y + gh / 2))
             shadow(ctx, x, y, gw, gh, 24, 1, 20, 12); box(ctx, x, y, gw, gh, 24, bg)
             box(ctx, x + 20, y + 20, 60, 12, 6, fg, .6); box(ctx, x + gw - 90, y + 16, 70, 22, 11, ac)
-            ty = y + gh * (.52 if ss == 22 else .46); text(ctx, it.get("title", ""), x + gw / 2, ty, SERIF, 46, fg, True)
-            text(ctx, it.get("sub", ""), x + gw / 2, ty + (40 if ss == 22 else ss + 26), BODY, ss, ac, True)
-            box(ctx, x + gw / 2 - 60, y + gh - 62, 120, 36, 18, ac)
+            tf = HEAD if s.get("title_font") == "head" else SERIF; tsz = s.get("title_size", 46)
+            if s.get("title_size") or s.get("fit_title"):  # optional: shrink a long title to fit the card
+                tsz = min(tsz, tsz * (gw - 40) / max(1, tw(ctx, it.get("title", ""), tf, tsz, True)))
+            if it.get("lines"):  # optional preview mode: big title + sub at the top, preview lines on a white inner card
+                text(ctx, it.get("title", ""), x + gw / 2, y + 60 + tsz * .9, tf, tsz, fg, True)
+                text(ctx, it.get("sub", ""), x + gw / 2, y + 60 + tsz * .9 + ss + 22, BODY, ss, ac, True)
+                iy = y + 60 + tsz * .9 + ss + 60; ls_ = s.get("line_size", 36)
+                box(ctx, x + 20, iy, gw - 40, y + gh - 24 - iy, 20, WHITE, .96)
+                for j, ln in enumerate(it["lines"][:4]):
+                    lq = eout(prog(t, .15 + k * .7 + .35 + j * .25, .15 + k * .7 + .6 + j * .25))
+                    for m_, wl in enumerate(wrap(ctx, ln, gw - 90, BODY, ls_, True)[:2]):
+                        text(ctx, wl, x + gw / 2, iy + 30 + ls_ + j * ls_ * 2.6 + m_ * ls_ * 1.15, BODY, ls_, INK, True, alpha=lq)
+            else:
+                ty = y + gh * (.52 if ss == 22 else .46); text(ctx, it.get("title", ""), x + gw / 2, ty, tf, tsz, fg, True)
+                text(ctx, it.get("sub", ""), x + gw / 2, ty + (40 if ss == 22 else ss + 26), BODY, ss, ac, True)
+                box(ctx, x + gw / 2 - 60, y + gh - 62, 120, 36, 18, ac)
             if k == hi:
                 ctx.new_path(); rrect(ctx, x - 8, y - 8, gw + 16, gh + 16, 30); ctx.set_source_rgb(*YEL); ctx.set_line_width(10); ctx.stroke()
                 bq = eback(prog(t, .15 + k * .7 + .35, .15 + k * .7 + .7))
@@ -814,6 +829,7 @@ def P_chat(ctx, t, d, T, s):
     one is picked, its text fills the input box, then send. Fields: title, customer, list [[shortcut, preview]] x<=4,
     pick (index), reply (full text), steps x<=3, label, times {slash, list, pick, fill, send} in seconds."""
     if s.get("question"): return _chat_question(ctx, t, d, T, s)
+    if s.get("messages"): return _chat_thread(ctx, t, d, T, s)
     tm = {"slash": .1 * d, "list": .25 * d, "pick": .5 * d, "fill": .6 * d, "send": .78 * d}; tm.update(s.get("times", {}))
     card(ctx, PX, PY, PW, PH, title=s.get("title", "Customer chat"), tcol=GREEN)
     # step pills
@@ -871,6 +887,35 @@ def P_chat(ctx, t, d, T, s):
         box(ctx, PX + 60, PY + PH - 180, w_, 46, 23, ORANGE, .15 * clamp(fq))
         text(ctx, s["fill_note"], PX + 80, PY + PH - 148, BODY, 26, (.75, .35, .22), True, "l", clamp(fq))
 
+
+
+def _chat_thread(ctx, t, d, T, s):
+    """Chat variant (P_chat with a "messages" field): bubbles appear one by one, stacked top to bottom.
+    messages: [{"who", "text", "side": "left"|"right", "at": seconds, "tag": small label left of the text}].
+    Fields: title, title_color, label (pill top-right of the card, e.g. "Example"), msg_size (default 36)."""
+    card(ctx, PX, PY, PW, PH, title=s.get("title", "Chat"), tcol=colr(s.get("title_color", "green")))
+    if s.get("label"):
+        lw_ = tw(ctx, s["label"], BODY, 26, True) + 44
+        box(ctx, PX + PW - 40 - lw_, PY + 40, lw_, 46, 23, ORANGE, .15); text(ctx, s["label"], PX + PW - 40 - lw_ / 2, PY + 73, BODY, 26, (.75, .35, .22), True)
+    ms = s.get("msg_size", 36); y = PY + 125
+    for k, m in enumerate(s.get("messages", [])[:5]):
+        right = m.get("side", "left") == "right"; t0 = m.get("at", .2 + k * .6)
+        tag = m.get("tag", ""); tagw = tw(ctx, tag, BODY, ms, True) + 18 if tag else 0
+        ls_ = wrap(ctx, m.get("text", ""), PW - 300 - tagw, BODY, ms, True)[:3]
+        bw = max(tw(ctx, ln, BODY, ms, True) for ln in ls_) + tagw + 60; bh = 36 + ms * 1.25 * len(ls_)
+        who_h = 34 if m.get("who") else 0
+        q = eout(prog(t, t0, t0 + .3))
+        if q > 0:
+            ctx.save(); ctx.translate(0, (1 - q) * 40)
+            ax = PX + PW - 70 if right else PX + 70
+            if m.get("who"): text(ctx, m["who"], ax + (-30 if right else 30), y + 24, BODY, 26, GREY, True, "r" if right else "l", q)
+            if not right: avatar(ctx, ax, y + who_h + bh / 2, 32, m.get("who", "AI")[:1].upper() if m.get("who") else "A", GREEN, q)
+            bx = PX + PW - 40 - bw if right else PX + 120
+            box(ctx, bx, y + who_h, bw, bh, 26, (.86, .97, .88) if right else (.92, .94, .99), q)
+            if tag: text(ctx, tag, bx + 30, y + who_h + 18 + ms, BODY, ms, BLUE, True, "l", q)
+            for j, ln in enumerate(ls_): text(ctx, ln, bx + 30 + tagw, y + who_h + 18 + ms + ms * 1.25 * j, BODY, ms, INK, True, "l", q)
+            ctx.restore()
+        y += who_h + bh + 22
 
 
 def _chat_question(ctx, t, d, T, s):
