@@ -346,14 +346,24 @@ def P_phone_lock(ctx, t, d, T, s):
     if not notes:
         box(ctx, x + w / 2 - 110, y + 330, 220, 52, 26, WHITE, .15)
         text(ctx, s.get("status", "Sleep mode"), x + w / 2, y + 366, BODY, 28, WHITE, True, alpha=.9)
+    pre = int(s.get("stacked", 0))  # this many notifications are already on screen at t=0
     for k, (app, msg) in enumerate(notes[:4]):
-        q = eback(prog(t, 0.35 + k * 0.55, 0.7 + k * 0.55))
+        t0 = -1.0 if k < pre else 0.35 + (k - pre) * 0.55
+        q = eback(prog(t, t0, t0 + 0.35))
         if q <= 0: continue
         ny = y + 325 + k * 94
-        ctx.save(); popin(ctx, t, 0.35 + k * 0.55, x + w / 2, ny + 44, 0.35)
+        ctx.save(); popin(ctx, t, t0, x + w / 2, ny + 44, 0.35)
         box(ctx, x + 30, ny, w - 60, 88, 22, WHITE, .92); box(ctx, x + 52, ny + 18, 52, 52, 14, GREEN)
         text(ctx, app[:2].upper(), x + 78, ny + 53, BODY, 24, WHITE, True)
         text(ctx, app, x + 118, ny + 40, BODY, 22, GREY, True, "l"); text(ctx, msg, x + 118, ny + 74, BODY, 21, INK, True, "l")
+        ctx.restore()
+    if s.get("sticker"):  # yellow payoff sticker (cover style) over the phone's lower edge
+        ctx.save(); q = popin(ctx, t, s.get("sticker_at", 0.9), x + w - 30, y + h - 20, 0.4)
+        if q > 0:
+            ctx.translate(x + w - 30, y + h - 20); ctx.rotate(0.12)
+            sw_ = tw(ctx, s["sticker"], BODY, 56, True) + 80
+            shadow(ctx, -sw_ / 2, -54, sw_, 108, 54, q, 18, 10)
+            box(ctx, -sw_ / 2, -54, sw_, 108, 54, YEL, q); text(ctx, s["sticker"], 0, 19, BODY, 56, INK, True, alpha=q)
         ctx.restore()
 
 
@@ -416,7 +426,8 @@ def P_rows(ctx, t, d, T, s):
             box(ctx, PX + 60, PY + PH - 190, tw(ctx, s["note"], BODY, 32, True) + 80, 70, 35, ORANGE, clamp(q) * .15)
             text(ctx, s["note"], PX + 95, PY + PH - 143, BODY, 32, (.75, .35, .22), True, "l", clamp(q))
     if s.get("stamp"):
-        stamp(ctx, t, d * s.get("stamp_at", .45), PX + PW - 250, PY + PH - 110, s["stamp"], colr(s.get("stamp_color", "green")), 110, -.12)
+        sx_, sy_ = s.get("stamp_xy", [PX + PW - 250, PY + PH - 110])
+        stamp(ctx, t, d * s.get("stamp_at", .45), sx_, sy_, s["stamp"], colr(s.get("stamp_color", "green")), 110, -.12)
 
 
 def P_compare(ctx, t, d, T, s):
@@ -532,22 +543,58 @@ def P_email(ctx, t, d, T, s):
         ctx.restore()
 
 
+def wrap(ctx, s, maxw, fam=BODY, size=30, bold=False):
+    lines, cur = [], ""
+    for w_ in s.split():
+        nxt = (cur + " " + w_).strip()
+        if cur and tw(ctx, nxt, fam, size, bold) > maxw: lines.append(cur); cur = w_
+        else: cur = nxt
+    if cur: lines.append(cur)
+    return lines
+
+
+def _input_bar(ctx, t, x, y, w, txt, send_t=None):
+    """Chat input bar with a green send button; send_t pulses the button."""
+    box(ctx, x, y, w - 110, 84, 42, (.95, .95, .96))
+    if txt: text(ctx, txt, x + 36, y + 54, BODY, 32, INK, True, "l")
+    else: text(ctx, "Message", x + 36, y + 54, BODY, 32, (.7, .7, .74), False, "l")
+    cx, cy = x + w - 42, y + 42; pr = 0
+    if send_t is not None: pr = clamp(1 - abs(t - send_t) / .25)
+    if send_t is not None and 0 <= t - send_t < .5:
+        ring = prog(t, send_t, send_t + .5)
+        ctx.new_path(); ctx.arc(cx, cy, 42 + 40 * ring, 0, 2 * math.pi); ctx.set_source_rgba(*GREEN, .5 * (1 - ring)); ctx.set_line_width(8); ctx.stroke()
+    ctx.new_path(); ctx.arc(cx, cy, 42 * (1 - .12 * pr), 0, 2 * math.pi); fill(ctx, GREEN)
+    ctx.new_path(); ctx.move_to(cx - 16, cy - 18); ctx.line_to(cx + 20, cy); ctx.line_to(cx - 16, cy + 18); ctx.line_to(cx - 9, cy)
+    ctx.close_path(); fill(ctx, WHITE)
+
+
 def P_inbox(ctx, t, d, T, s):
     card(ctx, PX, PY, PW, PH, title=s.get("title", "Inbox · Replies"), tcol=BLUE)
     cols = [(.55, .55, .6), (.85, .35, .3), (.5, .35, .8), (.2, .55, .8)]
+    yy = PY + 130
+    hot_t = [r_[3] for r_ in s.get("replies", [])[:3] if len(r_) > 3 and len(r_) > 2 and r_[2]]
+    dim_at = max([1.9] + [h_ + .4 for h_ in hot_t])  # dim the other rows only once the late reply is in
     for k, rep in enumerate(s.get("replies", [])[:3]):
-        who, msg, hot = (rep + [False])[:3]; t0 = .2 + k * .4; q = eout(prog(t, t0, t0 + .35))
-        if q <= 0: continue
-        yy = PY + 130 + k * 150; dim = 1 if hot else 1 - .55 * eout(prog(t, 1.9, 2.3))
+        who, msg, hot = (rep + [False])[:3]; t0 = rep[3] if len(rep) > 3 else .2 + k * .4; q = eout(prog(t, t0, t0 + .35))
+        ml = wrap(ctx, msg, PW - 200, BODY, 30)[:3]; extra = 38 * (len(ml) - 1)
+        if q <= 0: yy += 150 + extra; continue
+        dim = 1 if hot else 1 - .55 * eout(prog(t, dim_at, dim_at + .4))
         ctx.save(); ctx.translate((1 - q) * 200, 0)
         avatar(ctx, PX + 80, yy + 55, 38, who[0].upper(), cols[(k + (0 if not hot else 1)) % 4], q * dim)
-        text(ctx, who, PX + 140, yy + 42, BODY, 30, INK, True, "l", q * dim); text(ctx, msg, PX + 140, yy + 86, BODY, 30, GREY, alpha=q * dim, align="l")
+        text(ctx, who, PX + 140, yy + 42, BODY, 30, INK, True, "l", q * dim)
+        for j, ln in enumerate(ml): text(ctx, ln, PX + 140, yy + 86 + 38 * j, BODY, 30, GREY, alpha=q * dim, align="l")
         if hot:
-            r = clamp(eback(prog(t, 1.9 + k * .15, 2.25 + k * .15)))
+            r = clamp(eback(prog(t, max(1.9, t0 + .4) + k * .15, max(1.9, t0 + .4) + .35 + k * .15)))
             if r > 0:
-                box(ctx, PX + PW - 230, yy + 10, 190, 46, 23, GREEN, r * .15)
-                text(ctx, s.get("hot_label", "Interested"), PX + PW - 135, yy + 43, BODY, 26, GREEN, True, alpha=r)
-        ctx.new_path(); ctx.rectangle(PX + 40, yy + 128, PW - 80, 2); fill(ctx, LINE, q); ctx.restore()
+                lab = s.get("hot_label", "Interested"); bw = max(190, tw(ctx, lab, BODY, 26, True) + 44)
+                box(ctx, PX + PW - 40 - bw, yy + 10, bw, 46, 23, GREEN, r * .15)
+                text(ctx, lab, PX + PW - 40 - bw / 2, yy + 43, BODY, 26, GREEN, True, alpha=r)
+        ctx.new_path(); ctx.rectangle(PX + 40, yy + 128 + extra, PW - 80, 2); fill(ctx, LINE, q); ctx.restore()
+        yy += 150 + extra
+    if s.get("input") is not None:  # typed text in the chat box, cleared when it is sent
+        ia, st_ = s.get("input_at", .5), s.get("send_at", 1.3)
+        txt = typed(s["input"], t, ia, 14)[0] if t < st_ else ""
+        _input_bar(ctx, t, PX + 40, PY + PH - 124, PW - 80, txt, st_)
     m = s.get("meeting")
     if m:
         cx, cy = W / 2, PY + 610; ctx.save(); q = popin(ctx, t, d * .6, cx, cy, .45)
@@ -678,10 +725,72 @@ def P_cta_overlay(ctx, t, d, T, s):
         text(ctx, "Reply", 210, y0 + 204, BODY, 25, WHITE, True); text(ctx, "Replied to your comment", 285, y0 + 180, BODY, 28, GREY, True, "l")
     text(ctx, s.get("dm", "Ye raha tumhara link"), 285, y0 + 228, BODY, 36, INK, True, "l")
 
+def P_chat(ctx, t, d, T, s):
+    """A chat showing how a quick reply is used: customer asks, '/' typed, the list of quick replies opens,
+    one is picked, its text fills the input box, then send. Fields: title, customer, list [[shortcut, preview]] x<=4,
+    pick (index), reply (full text), steps x<=3, label, times {slash, list, pick, fill, send} in seconds."""
+    tm = {"slash": .1 * d, "list": .25 * d, "pick": .5 * d, "fill": .6 * d, "send": .78 * d}; tm.update(s.get("times", {}))
+    card(ctx, PX, PY, PW, PH, title=s.get("title", "Customer chat"), tcol=GREEN)
+    # step pills
+    steps = s.get("steps", [])[:3]; act = 0 if t < tm["pick"] else 1 if t < tm["send"] else 2
+    pw_ = (PW - 80 - 20 * (len(steps) - 1)) / max(1, len(steps))
+    for k, st in enumerate(steps):
+        x0 = PX + 40 + k * (pw_ + 20); on = k == act
+        done = k < act
+        box(ctx, x0, PY + 112, pw_, 62, 31, GREEN if on else (.93, .96, .94) if done else (.95, .95, .96))
+        text(ctx, f"{k + 1}  {st}", x0 + pw_ / 2, PY + 154, BODY, 30, WHITE if on else GREEN if done else GREY, True)
+    # customer bubble
+    q = eout(prog(t, 0, .3)); cm = s.get("customer", "")
+    if cm and q > 0:
+        w_ = tw(ctx, cm, BODY, 32, True) + 60
+        box(ctx, PX + 40, PY + 200, w_, 78, 26, (.94, .94, .95), q); text(ctx, cm, PX + 70, PY + 250, BODY, 32, INK, True, "l", q)
+    # sent bubble (after send)
+    rp = eout(prog(t, tm["send"], tm["send"] + .3)); rl = wrap(ctx, s.get("reply", ""), PW - 240, BODY, 30, True)[:3]
+    if rp > 0:
+        bh = 40 + 40 * len(rl) + 30; bw = max(tw(ctx, ln, BODY, 30, True) for ln in rl) + 70
+        bx = PX + PW - 40 - bw; by = PY + 300 + (1 - rp) * 360
+        box(ctx, bx, by, bw, bh, 26, (.86, .97, .88), rp)
+        for j, ln in enumerate(rl): text(ctx, ln, bx + 34, by + 58 + 40 * j, BODY, 30, INK, True, "l", rp)
+        check(ctx, bx + bw - 58, by + bh - 24, 18, BLUE, 4, rp); check(ctx, bx + bw - 42, by + bh - 24, 18, BLUE, 4, rp)
+        if s.get("label"):
+            text(ctx, s["label"], bx + 34, by + bh - 16, BODY, 22, GREY, True, "l", rp)
+    # quick reply list above the input
+    items = s.get("list", [])[:4]; pick = s.get("pick", 0)
+    lo = eout(prog(t, tm["list"], tm["list"] + .25)) * (1 - prog(t, tm["fill"], tm["fill"] + .15))
+    if lo > 0 and items:
+        lh = 82; lx, ly = PX + 40, PY + PH - 140 - lh * len(items) - 20
+        ctx.save(); ctx.translate(0, (1 - lo) * 40)
+        shadow(ctx, lx, ly, PW - 80, lh * len(items) + 16, 22, lo, 18, 8); box(ctx, lx, ly, PW - 80, lh * len(items) + 16, 22, WHITE, lo)
+        for k, (sc, pv) in enumerate(items):
+            yy = ly + 8 + k * lh; hi = prog(t, tm["pick"], tm["pick"] + .15) if k == pick else 0
+            if hi > 0: box(ctx, lx + 8, yy, PW - 96, lh - 6, 16, GREEN, .18 * hi * lo)
+            text(ctx, sc, lx + 32, yy + 52, BODY, 34, GREEN, True, "l", lo)
+            text(ctx, pv, lx + 260, yy + 52, BODY, 28, GREY, False, "l", lo)
+            if k == pick and 0 <= t - tm["pick"] < .45:  # tap ring
+                rg = prog(t, tm["pick"], tm["pick"] + .45)
+                ctx.new_path(); ctx.arc(lx + PW - 160, yy + 38, 20 + 40 * rg, 0, 2 * math.pi)
+                ctx.set_source_rgba(*GREEN, .6 * (1 - rg) * lo); ctx.set_line_width(7); ctx.stroke()
+        ctx.restore()
+    # input box: '/' typed, then the picked reply fills it, then it is sent
+    if t < tm["slash"]: txt = ""
+    elif t < tm["fill"]: txt = "/"
+    elif t < tm["send"]:
+        full = s.get("reply", ""); txt = full
+        while tw(ctx, txt + "...", BODY, 32, True) > PW - 260 and len(txt) > 4: txt = txt[:-1]
+        if txt != full: txt = txt.rstrip() + "..."
+    else: txt = ""
+    _input_bar(ctx, t, PX + 40, PY + PH - 124, PW - 80, txt, tm["send"])
+    if tm["fill"] <= t < tm["send"] + .2 and s.get("fill_note"):
+        fq = eback(prog(t, tm["fill"], tm["fill"] + .3)) * (1 - prog(t, tm["send"], tm["send"] + .2))
+        w_ = tw(ctx, s["fill_note"], BODY, 26, True) + 40
+        box(ctx, PX + 60, PY + PH - 180, w_, 46, 23, ORANGE, .15 * clamp(fq))
+        text(ctx, s["fill_note"], PX + 80, PY + PH - 148, BODY, 26, (.75, .35, .22), True, "l", clamp(fq))
+
+
 
 PANELS = {"phone_lock": P_phone_lock, "phone_footage": P_phone_footage, "browser_footage": P_browser_footage,
           "rows": P_rows, "compare": P_compare, "prompt": P_prompt, "map": P_map, "email": P_email, "inbox": P_inbox,
-          "roles": P_roles, "grid": P_grid, "code_cost": P_code_cost, "reveal": P_reveal, "cta": P_cta}
+          "roles": P_roles, "grid": P_grid, "code_cost": P_code_cost, "reveal": P_reveal, "cta": P_cta, "chat": P_chat}
 UNSCALED = {"phone_lock", "phone_footage", "browser_footage"}
 
 
