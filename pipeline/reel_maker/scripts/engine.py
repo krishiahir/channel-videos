@@ -665,13 +665,16 @@ def P_cta(ctx, t, d, T, s):
 
 
 def P_cta_overlay(ctx, t, d, T, s):
-    q = eback(prog(t, d * .55, d * .55 + .45))
+    q = eback(prog(t, d * .4, d * .4 + .45)) * (1 - eout(prog(t, d - .3, d)))  # leaves with the panel
     if q <= 0: return
     y0 = 300 - (1 - clamp(q)) * 250
     shadow(ctx, 130, y0 + 120, 820, 150, 34); box(ctx, 130, y0 + 120, 820, 150, 34, WHITE)
     g = cairo.LinearGradient(170, 0, 270, 0); g.add_color_stop_rgb(0, .98, .55, .2); g.add_color_stop_rgb(1, .8, .2, .65)
     ctx.new_path(); rrect(ctx, 165, y0 + 150, 90, 90, 24); ctx.set_source(g); ctx.fill()
-    text(ctx, "DM", 210, y0 + 208, BODY, 34, WHITE, True); text(ctx, "New message", 285, y0 + 180, BODY, 28, GREY, True, "l")
+    if s.get("route") == "manychat":  # link sent by DM only when ManyChat is set up
+        text(ctx, "DM", 210, y0 + 208, BODY, 34, WHITE, True); text(ctx, "New message", 285, y0 + 180, BODY, 28, GREY, True, "l")
+    else:  # comment_reply route: a public reply under the viewer's comment
+        text(ctx, "Reply", 210, y0 + 204, BODY, 25, WHITE, True); text(ctx, "Replied to your comment", 285, y0 + 180, BODY, 28, GREY, True, "l")
     text(ctx, s.get("dm", "Ye raha tumhara link"), 285, y0 + 228, BODY, 36, INK, True, "l")
 
 

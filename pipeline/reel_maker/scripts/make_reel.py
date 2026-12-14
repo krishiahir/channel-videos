@@ -220,8 +220,10 @@ def build(spec_path, mode="full"):
     cover = make_cover(spec, os.path.join(out_dir, f"{name} cover.jpg"))
     post = spec.get("post", {})
     kw = next((b["scene"].get("keyword") for b in beats if b["scene"]["type"] == "cta"), "")
-    txt = [f"YOUTUBE SHORTS TITLE:\n{post.get('yt_title', '')}\n", f"CAPTION (Instagram + YouTube description):\n{post.get('caption', '')}",
-           f"\nComment \"{kw}\" and I'll DM you the link.\n" if kw else "", " ".join(post.get("hashtags", [])),
+    route = spec.get("link_route", "comment_reply")
+    ask = (f"\nComment \"{kw}\" and I'll DM you the link.\n" if route == "manychat" else f"\nComment \"{kw}\" and I'll reply with the link.\n") if kw else ""
+    txt = [f"TITLE:\n{post.get('yt_title', '')}\n", f"CAPTION (this version's post text):\n{post.get('caption', '')}",
+           ask, " ".join(post.get("hashtags", [])),
            f"\n\nCOVER: upload '{os.path.basename(cover)}' as the Instagram Reel cover and the YouTube Shorts thumbnail."]
     open(os.path.join(out_dir, f"{name} post.txt"), "w").write("\n".join(txt))
     shutil.rmtree(tmp, ignore_errors=True)
