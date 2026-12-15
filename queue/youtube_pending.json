@@ -196,26 +196,6 @@
  {
   "date": "2026-12-15",
   "kind": "short",
-  "video_id": "s6-deep-research-project",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s6-deep-research-project_short.mp4",
-  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s6-deep-research-project_short_cover.jpg",
-  "title": "College project ki research AI se, 3 steps #shorts",
-  "topic": "College project/assignment research: Gemini Deep Research (free plan, 18+) - topic likho, plan check karo, Docs mein export",
-  "description": "Gemini Deep Research se college project ki research: topic likho, research plan check/edit karo, Start research. Report aam taur pe 5-10 minute mein ready hoti hai, phir Export to Docs ya Audio Overview. Free plan mein bhi (daily limit), umar 18+ aur sign in zaroori. Report sirf starting point hai: facts check karo aur apne shabdon mein likho.\n\nOfficial link: https://support.google.com/gemini/answer/15719111?hl=en-IN\n\nSources:\n- https://support.google.com/gemini/answer/15719111?hl=en-IN\n- https://gemini.google/in/subscriptions/?hl=en\n\nVoice: AI generated\n\n#shorts #CollegeProject #GeminiDeepResearch #AIforStudents #StudentsOfIndia",
-  "tags": [
-   "shorts",
-   "CollegeProject",
-   "GeminiDeepResearch",
-   "AIforStudents",
-   "StudentsOfIndia"
-  ],
-  "made_for_kids": false,
-  "category_id": 28,
-  "planned_slot": "15:45"
- },
- {
-  "date": "2026-12-15",
-  "kind": "short",
   "video_id": "s5-company-research",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s5-company-research_short.mp4",
   "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s5-company-research_short_cover.jpg",
@@ -232,6 +212,26 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "13:45"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "short",
+  "video_id": "s6-deep-research-project",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s6-deep-research-project_short.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s6-deep-research-project_short_cover.jpg",
+  "title": "College project ki research AI se, 3 steps #shorts",
+  "topic": "College project/assignment research: Gemini Deep Research (free plan, 18+) - topic likho, plan check karo, Docs mein export",
+  "description": "Gemini Deep Research se college project ki research: topic likho, research plan check/edit karo, Start research. Report aam taur pe 5-10 minute mein ready hoti hai, phir Export to Docs ya Audio Overview. Free plan mein bhi (daily limit), umar 18+ aur sign in zaroori. Report sirf starting point hai: facts check karo aur apne shabdon mein likho.\n\nOfficial link: https://support.google.com/gemini/answer/15719111?hl=en-IN\n\nSources:\n- https://support.google.com/gemini/answer/15719111?hl=en-IN\n- https://gemini.google/in/subscriptions/?hl=en\n\nVoice: AI generated\n\n#shorts #CollegeProject #GeminiDeepResearch #AIforStudents #StudentsOfIndia",
+  "tags": [
+   "shorts",
+   "CollegeProject",
+   "GeminiDeepResearch",
+   "AIforStudents",
+   "StudentsOfIndia"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "15:45"
  },
  {
   "date": "2026-12-15",
