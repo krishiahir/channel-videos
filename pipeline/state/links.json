@@ -89,5 +89,12 @@
   "video_id": "s9-claude-quiz",
   "date": "2026-12-15",
   "message": "Ye raha link 👉 https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them ... try karke batao!"
+ },
+ "IMPACT": {
+  "url": "https://copilot.com/",
+  "topic": "Resume ki boring lines ko 'impact' wali banao: Microsoft Copilot prompt (action verb + number + result, koi number khud se mat banao)",
+  "video_id": "s8-resume-impact",
+  "date": "2026-12-15",
+  "message": "Ye raha link 👉 https://copilot.com/ ... try karke batao!"
  }
 }

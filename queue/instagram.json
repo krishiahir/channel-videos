@@ -287,6 +287,19 @@
   },
   {
     "date": "2026-12-15",
+    "slot": 8,
+    "slot_time": "19:00",
+    "video_id": "s8-resume-impact",
+    "topic": "Resume ki boring lines ko 'impact' wali banao: Microsoft Copilot prompt (action verb + number + result, koi number khud se mat banao)",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s8-resume-impact_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s8-resume-impact_cover.jpg",
+    "caption": "Resume mein 'Responsible for...' likha hai? Ye line batati hi nahi ki tumne kiya kya.\n\n- Strong line = action verb + number + result\n- Microsoft Copilot free hai (signed-in Microsoft account), free tier mein usage limits hain\n- Ye prompt copy karo:\n\"Meri ye resume lines rewrite karo. Har line: strong action verb se shuru, jahan main number doon wahi number use karo, result batao, max 20 words. Koi number ya claim khud se mat banao; agar number missing hai to mujhse poochho. [apni lines paste karo]\"\n- Sabse zaroori: 'number khud se mat banao, mujhse poochho', taaki resume mein koi fake claim na aaye\n- Video wali 'Led 12-member fest team for 800+ students' line ek made-up sample hai, apne sach wale numbers daalo\n\nTumhare resume ki sabse boring line kaunsi hai? Comment mein likho.\n\nLink chahiye? Comment karo IMPACT, main reply mein bhej dunga!\n\n#Resume #ResumeTips #Freshers #Copilot #JobSearch #AIinHindi",
+    "keyword": "IMPACT",
+    "is_ai_generated": true,
+    "posted": false
+  },
+  {
+    "date": "2026-12-15",
     "slot": 9,
     "slot_time": "20:30",
     "video_id": "s9-claude-quiz",

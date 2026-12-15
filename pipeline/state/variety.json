@@ -542,5 +542,55 @@
    "1 PROMPT,",
    "10 SAWAAL"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "video_id": "s8-resume-impact",
+  "slot": 8,
+  "hook_style": "myth_vs_fact",
+  "voice": "kokoro:hm_psi",
+  "speed": 1.16,
+  "scene_order": [
+   "compare",
+   "rows",
+   "roles",
+   "prompt",
+   "inbox",
+   "prompt",
+   "grid",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "point",
+   "surprised",
+   "idle",
+   "point",
+   "surprised",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [
+   3,
+   4
+  ],
+  "sticker": "NO FAKE NUMBERS",
+  "music_mood": "upbeat lo-fi hip hop with crisp claps",
+  "scene_colours": [
+   "#7A2130",
+   "#F2B03D"
+  ],
+  "word_count": 111,
+  "short_word_count": 114,
+  "short_cta_scene": "rows",
+  "headline_first": [
+   "RESPONSIBLE",
+   "FOR...?"
+  ],
+  "voice_note": "re-voiced in revision 1: male voice to match male presenter and \"bhej dunga\""
  }
 ]

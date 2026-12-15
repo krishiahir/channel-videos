@@ -2,24 +2,6 @@
  {
   "date": "2026-12-13",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s3-chatgpt-live-dictation.mp4",
-  "title": "ChatGPT में बोलो, Text Live लिखा जाएगा: Live Dictation कैसे use करें #shorts",
-  "topic": "ChatGPT Live Dictation (all plans, Nov 2026)",
-  "planned_slot": "17:00",
-  "description": "OpenAI ने 18 November 2026 को ChatGPT में Live Dictation शुरू किया: आप बोलते हैं और आपकी बात साथ-साथ text बनती है। Release notes के मुताबिक ये सभी ChatGPT plans में, iOS, Android, web और desktop पर धीरे-धीरे rollout हो रहा है। 10 मिनट वाली recording limit भी हटा दी गई है।\n\nकैसे use करें:\n1. Text chat में mic icon दबाएँ (Voice button नहीं)\n2. बोलना शुरू करें\n3. Text दिखाने/छुपाने के लिए waveform पर tap करें\n4. Send से पहले text पढ़कर ठीक करें\n\nअभी न दिखे तो app update करें, rollout धीरे-धीरे है। OpenAI ने supported languages की list नहीं दी है, पहले एक छोटा sentence try करें।\n\nRelease notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes\nVoice: AI generated\n\n#shorts #ChatGPT #LiveDictation #AINews #AIinHindi #TechTips",
-  "tags": [
-   "ChatGPT live dictation",
-   "ChatGPT new feature",
-   "ChatGPT Hindi",
-   "voice typing",
-   "AI news Hindi",
-   "AI tools Hindi",
-   "ChatGPT tips"
-  ]
- },
- {
-  "date": "2026-12-13",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s4-review-reply-dukaan.mp4",
   "title": "1 Star Review आया? AI से Polite Reply लिखो | Dukaan Tip #shorts",
   "topic": "AI se Google review ka reply (small business)",
@@ -252,5 +234,22 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "17:45"
+ },
+ {
+  "date": "2026-12-15",
+  "video_id": "s8-resume-impact",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s8-resume-impact_short.mp4",
+  "title": "Resume ki boring line ko impact line banao (AI prompt) #shorts",
+  "description": "'Responsible for...' wali resume lines ko action verb + number + result mein badlo, ek free AI prompt se.\n\nPrompt:\n\"Meri ye resume lines rewrite karo. Har line: strong action verb se shuru, jahan main number doon wahi number use karo, result batao, max 20 words. Koi number ya claim khud se mat banao; agar number missing hai to mujhse poochho. [apni lines paste karo]\"\n\nVideo wali 'Led 12-member fest team for 800+ students' line ek made-up sample hai. Apne sach wale numbers hi likho.\n\nLink (Microsoft Copilot): https://copilot.com/\n\nSources:\n- https://copilot.com/ (free with a signed-in Microsoft account; free tier has usage limits; more on paid plans)\n\nVoice: AI generated\n\n#shorts #Resume #Freshers #Copilot #JobSearch",
+  "tags": [
+   "shorts",
+   "Resume",
+   "Freshers",
+   "Copilot",
+   "JobSearch"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "19:15"
  }
 ]
