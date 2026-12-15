@@ -644,5 +644,46 @@
   ],
   "voice_note": "re-voiced in revision 1: male voice to match male presenter and \"bhej dunga\"",
   "hold_reveal": 0.25
+ },
+ {
+  "date": "2026-12-16",
+  "video_id": "s3-canvas-clean-notes",
+  "slot": 3,
+  "hook_style": "before_after",
+  "scene_order": [
+   "compare",
+   "prompt",
+   "rows",
+   "inbox",
+   "rows",
+   "grid",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [
+   6
+  ],
+  "scene_colours": [
+   "purple",
+   "#E86A5B"
+  ],
+  "sticker": "TONE + LENGTH",
+  "voice": "kokoro:hm_omega",
+  "speed": 1.1,
+  "music_mood": "clean upbeat ukulele with soft shaker",
+  "keyword": "SAAF",
+  "word_count": 97,
+  "speed_note": "raised from 1.05 to 1.1 in revision r1 for pacing (video_quality note)",
+  "word_count_note": "Reel beats only; short_cta excluded"
  }
 ]

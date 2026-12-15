@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s5-answer-sheet-check.mp4",
-  "title": "अपना Answer AI से Check कराओ: Photo खींचो, Feedback पाओ | Board Exam #shorts",
-  "topic": "ChatGPT se handwritten answer check karao (photo upload)",
-  "planned_slot": "21:00",
-  "description": "Practice answer लिखो और ChatGPT से feedback लो कि कौन से points missing हैं।\n\nकैसे करें:\n1. Answer कागज़ पर लिखें, जैसे exam में\n2. साफ, सीधी photo खींचें\n3. ChatGPT में photo और सवाल डालें (Free plan में भी image upload होता है, limit के साथ)\n4. Prompt: \"तुम Class 10 के examiner हो। ये 5 marks का answer है। Marks दो, कौन से points missing हैं बताओ, और presentation कैसे सुधारूँ?\"\n\nध्यान दें: AI के marks सिर्फ अंदाज़ा हैं, असली marking scheme नहीं। Teacher से भी check कराएँ। Video में दिखाया feedback एक example है।\n\nVoice: AI generated\n\n#shorts #BoardExam #StudyTips #ChatGPT #AIforStudents #ExamTips #AIinHindi",
-  "tags": [
-   "board exam tips",
-   "answer writing",
-   "ChatGPT for students",
-   "study tips Hindi",
-   "class 10 board exam",
-   "AI tools Hindi",
-   "exam preparation"
-  ]
- },
- {
   "date": "2026-12-14",
   "kind": "short",
   "video_id": "s2-translate-practice",
@@ -250,5 +232,23 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "22:15"
+ },
+ {
+  "date": "2026-12-16",
+  "video_id": "s3-canvas-clean-notes",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s3-canvas-clean-notes_short.mp4",
+  "title": "Bikhre notes se saaf document, Gemini Canvas se #shorts",
+  "description": "Rough notes ko saaf, formal document banao: gemini.google.com par Add Files > Canvas, notes paste karo, Canvas panel mein Change tone / Change length chuno, phir Share & export > Export to Docs.\n\nOfficial link: https://gemini.google.com/\nSource: https://support.google.com/gemini/answer/16047321?hl=en\n\nVoice: AI generated\n\n#shorts #Gemini #GeminiCanvas #GoogleDocs #AItools #Productivity",
+  "tags": [
+   "shorts",
+   "Gemini",
+   "GeminiCanvas",
+   "GoogleDocs",
+   "AItools",
+   "Productivity"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "10:15"
  }
 ]
