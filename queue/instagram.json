@@ -188,7 +188,8 @@
     "is_ai_generated": true,
     "posted": true,
     "media_id": "18060245006807739",
-    "posted_at": "2026-12-14T18:49:24+05:30"
+    "posted_at": "2026-12-14T18:49:24+05:30",
+    "permalink": "https://www.instagram.com/reel/Dg7iyvyMos7/"
   },
   {
     "date": "2026-12-14",
@@ -203,8 +204,9 @@
     "is_ai_generated": true,
     "posted": true,
     "posted_at": "2026-12-14T20:43:48+05:30",
-    "media_id": null,
-    "post_note": "Posted in the 20:30 run. Windsor create_video_post timed out client-side; action history shows success at 15:13:48Z. Media read-back pending (Windsor cache ~3h old): fill media_id/permalink in a later run."
+    "media_id": "18663805435046080",
+    "post_note": "Posted in the 20:30 run. Windsor create_video_post timed out client-side; action history shows success at 15:13:48Z. Media read back in the 2026-12-15 10:00 run.",
+    "permalink": "https://www.instagram.com/reel/Dg7v3yBBHD1/"
   },
   {
     "date": "2026-12-14",
@@ -219,8 +221,9 @@
     "is_ai_generated": true,
     "posted": true,
     "posted_at": "2026-12-14T22:06:21+05:30",
-    "media_id": null,
-    "post_note": "Posted in the 22:00 run. Windsor create_video_post timed out client-side; action history shows success at 16:36:21Z. Media read-back pending (Windsor cache ~4.4h old): fill media_id/permalink in a later run."
+    "media_id": "18114755069189126",
+    "post_note": "Posted in the 22:00 run. Windsor create_video_post timed out client-side; action history shows success at 16:36:21Z. Media read back in the 2026-12-15 10:00 run.",
+    "permalink": "https://www.instagram.com/reel/Dg75U32qztb/"
   },
   {
     "date": "2026-12-15",
