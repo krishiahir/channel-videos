@@ -495,5 +495,52 @@
   "date": "2026-12-15",
   "video_id": "s7-gemini-live-pitch",
   "slot": 7
+ },
+ {
+  "date": "2026-12-15",
+  "video_id": "s9-claude-quiz",
+  "slot": 9,
+  "hook_style": "bold_claim_number",
+  "voice": "kokoro:hm_omega",
+  "speed": 1.15,
+  "scene_order": [
+   "prompt",
+   "grid",
+   "compare",
+   "rows",
+   "inbox",
+   "roles",
+   "code_cost",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "surprised",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [
+   6,
+   7
+  ],
+  "sticker": "1 PROMPT",
+  "music_mood": "energetic quiz-show synth plucks with a ticking clock",
+  "scene_colours": [
+   "#125A5C",
+   "#FF8C5C"
+  ],
+  "word_count": 109,
+  "short_word_count": 116,
+  "short_cta_scene": "roles",
+  "headline_first": [
+   "1 PROMPT,",
+   "10 SAWAAL"
+  ]
  }
 ]

@@ -82,5 +82,12 @@
   "video_id": "s7-gemini-live-pitch",
   "date": "2026-12-15",
   "message": "Ye raha link 👉 https://support.google.com/gemini/answer/15274899?hl=en-IN ... try karke batao!"
+ },
+ "QUIZ": {
+  "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+  "topic": "Chapter ke notes se apna MCQ quiz app banao: Claude Artifacts (1 copy-paste prompt, free plan)",
+  "video_id": "s9-claude-quiz",
+  "date": "2026-12-15",
+  "message": "Ye raha link 👉 https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them ... try karke batao!"
  }
 }

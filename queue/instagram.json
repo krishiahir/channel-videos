@@ -282,5 +282,18 @@
     "keyword": "PITCH",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 9,
+    "slot_time": "20:30",
+    "video_id": "s9-claude-quiz",
+    "topic": "Chapter ke notes se apna MCQ quiz app banao: Claude Artifacts (1 copy-paste prompt, free plan)",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s9-claude-quiz_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s9-claude-quiz_cover.jpg",
+    "caption": "Sirf padhte ho, test nahi karte? Apne hi notes se 10-sawaal ka quiz app banao.\n\n- Claude Artifacts Free plan pe bhi hain (Free, Pro, Max, Ultra, Team, Enterprise)\n- Artifact ek 'small interactive tool' bhi ho sakta hai, chat ke bagal mein khulta hai\n- Ye prompt copy karo:\n\"Neeche diye notes se 10 MCQ ka interactive quiz banao. Har sawaal ke 4 options, answer click karne par turant batao sahi ya galat; galat ho to sahi option dikhao aur 1 line mein kyun. End mein score dikhao. Sawaal sirf in notes se. [notes paste karo]\"\n- Artifacts shuru mein private hote hain, sirf tumhe dikhte hain\n- Settings > Capabilities mein 'Create and edit files' on hona chahiye; Free plan mein usage limits hain\n\nKal kis subject ka quiz banaoge? Comment mein likho.\n\nLink chahiye? Comment karo QUIZ, main reply mein bhej dunga!\n\n#StudyTips #BoardExam2027 #Claude #ExamPrep #Students #AIinHindi",
+    "keyword": "QUIZ",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]
