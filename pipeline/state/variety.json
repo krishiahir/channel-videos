@@ -443,5 +443,57 @@
   "date": "2026-12-15",
   "video_id": "s5-company-research",
   "slot": 5
+ },
+ {
+  "hook_style": "youre_doing_it_wrong",
+  "voice": "kokoro:hm_psi",
+  "speed": 1.12,
+  "sticker": "AI SE PRACTICE",
+  "music_mood": "confident funk guitar with finger snaps",
+  "scene_order": [
+   "grid",
+   "rows",
+   "roles",
+   "prompt",
+   "inbox",
+   "rows",
+   "phone_lock",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "point",
+   "surprised",
+   "point",
+   "idle",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [
+   4
+  ],
+  "word_count": 98,
+  "short_word_count": 99,
+  "short_cta_scene": "grid",
+  "scene_colours": [
+   "blue",
+   "green",
+   "purple"
+  ],
+  "headline_first": [
+   "LIFE STORY",
+   "MAT SUNAO"
+  ],
+  "est_reel_s": 39.5,
+  "est_short_s": 39.6,
+  "kokoro_test_all_lines_s": 41.6,
+  "date": "2026-12-15",
+  "video_id": "s7-gemini-live-pitch",
+  "slot": 7
  }
 ]

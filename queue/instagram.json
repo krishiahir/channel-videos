@@ -260,5 +260,18 @@
     "keyword": "COMPANY",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 7,
+    "slot_time": "17:30",
+    "video_id": "s7-gemini-live-pitch",
+    "topic": "'Tell me about yourself' ka 30-60 sec pitch: Gemini Live se bol kar practice (Google ki interview tip)",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s7-gemini-live-pitch_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s7-gemini-live-pitch_cover.jpg",
+    "caption": "'Tell me about yourself' pe poori life story? Google ki apni interview tip: 30-60 second ka chhota, practised pitch.\n\n- Interviewer chahta hai: tum kaun ho, kya karte ho, aur is role ke liye fit kyun\n- Google ke hisaab se common galti: poori professional ya personal history sunana\n- Gemini app mein Live kholo aur bolo: 'Act as an HR interviewer. Ask me: Tell me about yourself.' Ye real-time interview jaisa practice karata hai\n- Beech mein bol ke tok sakte ho; End karne ke baad transcript padh ke jawab chhota karo\n- Gemini Live free plan (Rs 0) mein bhi hai; practice English mein karo\n\nTumhare pitch ki pehli line kya hai? Comment mein likho.\n\nLink chahiye? Comment karo PITCH, main reply mein bhej dunga!\n\n#InterviewTips #TellMeAboutYourself #GeminiLive #Freshers #CampusPlacement #AIinHindi",
+    "keyword": "PITCH",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]

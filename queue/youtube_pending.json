@@ -2,24 +2,6 @@
  {
   "date": "2026-12-13",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s2-resume-jd-match.mp4",
-  "title": "हर Job पर एक ही Resume? AI से Job Description Match करो #shorts",
-  "topic": "Resume vs job description keyword gap prompt",
-  "planned_slot": "14:30",
-  "description": "Apply करने से पहले अपने resume को job description से match करो।\n\nकैसे करें:\n1. Job post से पूरा job description copy करें\n2. ChatGPT (या Gemini/Claude) में अपना resume paste करें, phone number और address हटाकर\n3. Prompt: \"इस job description और मेरे resume को compare करो। कौन से ज़रूरी skills और keywords मेरे resume में missing हैं? List बनाओ।\"\n\nRule: सिर्फ वही skills लिखें जो सच में आती हैं। Missing skill के लिए छोटा project बनाएँ। Video में दिखाया result सिर्फ example है।\n\nVoice: AI generated\n\n#shorts #JobSearch #Resume #Freshers #ChatGPTPrompts #AIinHindi #CareerTips",
-  "tags": [
-   "resume tips",
-   "job description",
-   "resume keywords",
-   "ChatGPT resume",
-   "freshers jobs",
-   "job search India",
-   "AI tools Hindi"
-  ]
- },
- {
-  "date": "2026-12-13",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s3-chatgpt-live-dictation.mp4",
   "title": "ChatGPT में बोलो, Text Live लिखा जाएगा: Live Dictation कैसे use करें #shorts",
   "topic": "ChatGPT Live Dictation (all plans, Nov 2026)",
@@ -250,5 +232,25 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "13:45"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "short",
+  "video_id": "s7-gemini-live-pitch",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s7-gemini-live-pitch_short.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s7-gemini-live-pitch_short_cover.jpg",
+  "title": "'Tell me about yourself': AI se bol ke practice #shorts",
+  "topic": "'Tell me about yourself' ka 30-60 sec pitch: Gemini Live se bol kar practice (Google ki interview tip)",
+  "description": "Google ki Grow with Google interview tip: 'Tell me about yourself' ka jawab 30-60 second ka professional pitch ho: kaun ho, kya karte ho, aur role ke liye fit kyun. Poori history mat sunao. Gemini app mein Gemini Live se real-time interview practice karo (English mein), beech mein tok sakte ho, aur End ke baad transcript padh ke jawab chhota karo. Gemini Live free plan mein bhi hai.\n\nOfficial link: https://support.google.com/gemini/answer/15274899?hl=en-IN\n\nSources:\n- https://grow.google/grow-your-career/articles/interview-tips/\n- https://support.google.com/gemini/answer/15274899?hl=en-IN&co=GENIE.Platform%3DAndroid\n- https://gemini.google/in/subscriptions/?hl=en\n\nVoice: AI generated\n\n#shorts #InterviewTips #TellMeAboutYourself #GeminiLive #Freshers",
+  "tags": [
+   "shorts",
+   "InterviewTips",
+   "TellMeAboutYourself",
+   "GeminiLive",
+   "Freshers"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "17:45"
  }
 ]
