@@ -685,5 +685,47 @@
   "word_count": 97,
   "speed_note": "raised from 1.05 to 1.1 in revision r1 for pacing (video_quality note)",
   "word_count_note": "Reel beats only; short_cta excluded"
+ },
+ {
+  "date": "2026-12-16",
+  "video_id": "s2-placement-quiz",
+  "slot": 2,
+  "hook_style": "question",
+  "scene_order": [
+   "email",
+   "prompt",
+   "grid",
+   "inbox",
+   "rows",
+   "compare",
+   "roles",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "surprised",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "point",
+   "idle",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [],
+  "scene_colours": [
+   "#1F7A4D",
+   "yellow"
+  ],
+  "sticker": "HINT + SCORE",
+  "keyword": "APTI",
+  "music_mood": "focused minimal electronic pulse with light hand claps",
+  "voice": "kokoro:hm_psi",
+  "speed": 1.12,
+  "word_count": {
+   "reel": 109,
+   "short": 113
+  }
  }
 ]

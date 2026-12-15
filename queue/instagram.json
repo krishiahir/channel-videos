@@ -350,5 +350,18 @@
     "keyword": "SAAF",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 2,
+    "slot_time": "08:30",
+    "video_id": "s2-placement-quiz",
+    "topic": "Placement aptitude practice: Gemini quiz with Hint, More questions, strengths and focus areas",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s2-placement-quiz_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s2-placement-quiz_cover.jpg",
+    "caption": "Placement ka aptitude round aa raha hai? Pehle apna weak topic pakdo.\n\n- gemini.google.com par (computer, signed in) likho: Create a quiz about percentages, time and work, ratio\n- Quiz right side ke Canvas panel mein khulta hai\n- Atak gaye? Hint button dabao\n- Quiz ke baad Gemini strengths aur focus areas batata hai, More questions se aur sawaal\n- Share karte waqt leaderboard toggle on karo: scores anonymous, sirf pehla score count (work/school account se share nahi hota)\n\nAI ke tricky answers book se ek baar verify kar lena.\n\nTumhara sabse weak aptitude topic kaunsa hai? Comment mein batao!\n\nLink chahiye? Comment karo APTI, main reply mein link bhej dunga!\n\n#Placement #Aptitude #Gemini #CampusPlacement #AItools #JobPrep",
+    "keyword": "APTI",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]

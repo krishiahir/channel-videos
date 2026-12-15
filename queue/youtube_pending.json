@@ -2,24 +2,6 @@
  {
   "date": "2026-12-14",
   "kind": "short",
-  "video_id": "s2-translate-practice",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s2-translate-practice_short.mp4",
-  "title": "English bolne mein atakte ho? AI se practice #shorts",
-  "topic": "Google Translate Practice: interview English speaking practice (Hindi speakers, beta)",
-  "planned_slot": "08:45",
-  "description": "Google Translate app ka Practice feature: Hindi bolne walon ke liye English speaking practice (limited beta). Apna 'job interview' scenario banao aur AI ke saath bol ke practice karo.\n\nOfficial link: https://support.google.com/translate/answer/16475590?hl=en\n\nSources:\n- https://support.google.com/translate/answer/16475590?hl=en\n\nAndroid aur iOS. India supported countries mein listed hai.\n\nVoice: AI generated\n\n#shorts #InterviewTips #EnglishSpeaking",
-  "tags": [
-   "English speaking practice",
-   "interview English",
-   "Google Translate Practice",
-   "fresher interview tips",
-   "Hindi to English",
-   "spoken English app"
-  ]
- },
- {
-  "date": "2026-12-14",
-  "kind": "short",
   "video_id": "s1-guided-learning",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s1-guided-learning_short.mp4",
   "title": "YouTube lecture se AI tutor padhayega #shorts",
@@ -250,5 +232,23 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "10:15"
+ },
+ {
+  "date": "2026-12-16",
+  "video_id": "s2-placement-quiz",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s2-placement-quiz_short.mp4",
+  "title": "Placement aptitude ka weak topic AI se pakdo #shorts",
+  "description": "Computer par gemini.google.com kholo (signed in) aur likho: Create a quiz about percentages, time and work, ratio. Quiz right side ke Canvas panel mein khulta hai. Atke toh Hint, khatam hone par strengths aur focus areas, phir More questions. Share karte waqt leaderboard toggle on karo: scores anonymous, sirf pehla score count. Work/school Google account se quiz share nahi hota. AI ke tricky answers book se verify karo.\n\nOfficial link: https://gemini.google.com/\n\nSources:\nhttps://support.google.com/gemini/answer/16275879?hl=en\n\nVoice: AI generated\n\n#shorts #Placement #Aptitude #Gemini #AItools #JobPrep",
+  "tags": [
+   "shorts",
+   "Placement",
+   "Aptitude",
+   "Gemini",
+   "AItools",
+   "JobPrep"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "08:45"
  }
 ]
