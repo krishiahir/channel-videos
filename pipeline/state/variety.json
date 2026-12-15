@@ -392,5 +392,56 @@
   "date": "2026-12-15",
   "video_id": "s6-deep-research-project",
   "slot": 6
+ },
+ {
+  "hook_style": "question",
+  "voice": "kokoro:hm_omega",
+  "speed": 1.1,
+  "sticker": "LINKS DAALO",
+  "music_mood": "curious pizzicato strings, light and bouncy",
+  "scene_order": [
+   "inbox",
+   "grid",
+   "rows",
+   "prompt",
+   "roles",
+   "grid",
+   "rows",
+   "phone_lock",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "surprised",
+   "point",
+   "point",
+   "point",
+   "idle",
+   "surprised",
+   "point",
+   "idle",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [
+   5,
+   6
+  ],
+  "word_count": 93,
+  "short_word_count": 94,
+  "short_cta_scene": "roles",
+  "scene_colours": [
+   "blue",
+   "purple"
+  ],
+  "headline_first": [
+   "KYA PATA",
+   "HAI?"
+  ],
+  "kokoro_test_all_lines_s": 43.6,
+  "voice_s": 44.08,
+  "date": "2026-12-15",
+  "video_id": "s5-company-research",
+  "slot": 5
  }
 ]

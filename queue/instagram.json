@@ -247,5 +247,18 @@
     "keyword": "REPORT",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 5,
+    "slot_time": "13:30",
+    "video_id": "s5-company-research",
+    "topic": "Interview se pehle company research: About/Careers page links + JD Gemini Notebook mein daalo, likely sawaal nikalo",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s5-company-research_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s5-company-research_cover.jpg",
+    "caption": "Interview mein 'Company ke baare mein kya pata hai?'... ab generic jawab nahi.\n\nGemini Notebook (pehle NotebookLM) se company research:\n1. New notebook > Add sources: company ke About aur Careers page ke links daalo (space ya new line se alag)\n2. Job description copy karke text source ki tarah paste karo\n3. Poochho: 'Sirf in sources ke basis pe, is role ke liye fresher se kaunse sawaal pooche ja sakte hain?'\n\n- Jawab mein in-line citations aate hain: kaunsi baat kis source se aayi\n- Webpage ka sirf text import hota hai; paywalled pages nahi chalte\n- Free plan (Rs 0) mein bhi hai\n- Sawaal AI ka andaaza hain, aur AI galti kar sakta hai: facts company ki site pe check karo\n\nTumhara next interview kis company mein hai? Comment mein batao.\n\nLink chahiye? Comment karo COMPANY, main reply mein bhej dunga!\n\n#InterviewTips #Freshers #GeminiNotebook #NotebookLM #JobSearch #AIinHindi",
+    "keyword": "COMPANY",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]

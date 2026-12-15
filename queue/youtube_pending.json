@@ -1,22 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s5-linkedin-headline.mp4",
-  "title": "LinkedIn headline में सिर्फ \"Fresher\" मत लिखो | AI prompt #shorts",
-  "topic": "LinkedIn headline prompt for freshers",
-  "description": "Freshers के लिए LinkedIn headline formula: Target role + Top 3 skills + एक proof (project या certificate)। Headline की limit 220 characters है।\n\nPrompt (ChatGPT, Gemini या Claude में):\n\"मेरी skills: [ ]. Projects: [ ]. Target role: [ ]. मेरे लिए 3 LinkedIn headlines लिखो, 220 characters के अंदर, recruiter keywords के साथ।\"\n\nExample: Data Analyst | Excel, SQL, Power BI | 2 projects\n\nसिर्फ वही skills लिखें जो सच में आती हैं। Phone number या address headline में न डालें।\nVoice: AI generated\n\n#shorts #LinkedIn #JobSearch #Freshers #ChatGPTPrompts #AIinHindi",
-  "tags": [
-   "LinkedIn headline",
-   "LinkedIn tips Hindi",
-   "fresher jobs",
-   "job search India",
-   "ChatGPT prompt",
-   "AI tools Hindi",
-   "career tips"
-  ]
- },
- {
   "date": "2026-12-13",
   "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s2-resume-jd-match.mp4",
@@ -247,5 +230,25 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "15:45"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "short",
+  "video_id": "s5-company-research",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s5-company-research_short.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s5-company-research_short_cover.jpg",
+  "title": "'Company ke baare mein kya pata hai?' AI se prep #shorts",
+  "topic": "Interview se pehle company research: About/Careers page links + JD Gemini Notebook mein daalo, likely sawaal nikalo",
+  "description": "Interview se pehle company research: company ke About aur Careers page ke links + job description Gemini Notebook (pehle NotebookLM) mein sources ki tarah daalo, phir poochho ki is role mein kaunse sawaal aa sakte hain. Jawab in-line citations ke saath aate hain. Free plan mein bhi hai. Sawaal AI ka andaaza hain; facts company ki site pe check karo. Paywalled pages source nahi ban sakte.\n\nOfficial link: https://notebook.google/\n\nSources:\n- https://support.google.com/gemininotebook/answer/16215270?hl=en&co=GENIE.Platform%3DAndroid\n- https://support.google.com/gemininotebook/answer/16164461\n- https://support.google.com/gemininotebook/answer/16213268?hl=en\n- https://gemini.google/in/subscriptions/?hl=en\n- https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/\n\nVoice: AI generated\n\n#shorts #InterviewTips #Freshers #GeminiNotebook #JobSearch",
+  "tags": [
+   "shorts",
+   "InterviewTips",
+   "Freshers",
+   "GeminiNotebook",
+   "JobSearch"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "13:45"
  }
 ]
