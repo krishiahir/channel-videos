@@ -310,5 +310,18 @@
     "keyword": "QUIZ",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 10,
+    "slot_time": "22:00",
+    "video_id": "s10-translate-camera",
+    "topic": "English textbook ka paragraph samajh nahi aaya? Google Translate camera se Hindi mein (Android, offline bhi)",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s10-translate-camera_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s10-translate-camera_cover.jpg",
+    "caption": "English ka paragraph samajh nahi aa raha? Phone ka camera page pe rakho aur Hindi mein padho.\n\n- Android pe Google Translate app kholo, languages chuno (English se Hindi), Camera pe tap karo\n- Shutter dabao to translation screen pe ruk jaati hai\n- Pehle li hui photo? 'All Images' se translate karo\n- Camera ke language picker se Hindi download karo, phir camera translation bina internet ke bhi chalti hai\n- Google khud kehta hai: chhota, dhundhla ya stylish text galat translate ho sakta hai. Ye samajhne ke liye hai, answer copy karne ke liye nahi\n\nTumhe sabse zyada English kahan atakti hai: textbook, notice ya form? Comment mein batao.\n\nLink chahiye? Comment karo SAMJHO, main reply mein bhej dunga!\n\n#GoogleTranslate #HindiMedium #StudyTips #PhoneTricks #Students #AIinHindi",
+    "keyword": "SAMJHO",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]

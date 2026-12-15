@@ -2,24 +2,6 @@
  {
   "date": "2026-12-13",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s4-review-reply-dukaan.mp4",
-  "title": "1 Star Review आया? AI से Polite Reply लिखो | Dukaan Tip #shorts",
-  "topic": "AI se Google review ka reply (small business)",
-  "planned_slot": "19:00",
-  "description": "Bad review पर गुस्से में reply करने की बजाय AI से शांत, polite reply लिखवाएँ। नए customers भी आपके replies पढ़ते हैं।\n\nकैसे करें:\n1. Review copy करें\n2. ChatGPT या Gemini में prompt डालें: \"मैं एक दुकान का owner हूँ। इस review का polite reply 3 lines में लिखो: माफ़ी माँगो और बताओ हम क्या सुधारेंगे। Review: [paste]\"\n3. Reply पढ़कर, अपनी दुकान के हिसाब से बदलकर post करें\n\nध्यान दें: झूठा offer या promise न लिखें, customer की personal details न डालें। Video में दिखाया review और reply एक example है।\n\nVoice: AI generated\n\n#shorts #SmallBusiness #GoogleReviews #Dukaan #ChatGPTPrompts #AIinHindi #BusinessTips",
-  "tags": [
-   "google review reply",
-   "small business tips",
-   "customer review reply",
-   "ChatGPT for business",
-   "dukaan tips",
-   "AI tools Hindi",
-   "business tips Hindi"
-  ]
- },
- {
-  "date": "2026-12-13",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-13/videos/s5-answer-sheet-check.mp4",
   "title": "अपना Answer AI से Check कराओ: Photo खींचो, Feedback पाओ | Board Exam #shorts",
   "topic": "ChatGPT se handwritten answer check karao (photo upload)",
@@ -251,5 +233,22 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "19:15"
+ },
+ {
+  "date": "2026-12-15",
+  "video_id": "s10-translate-camera",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s10-translate-camera_short.mp4",
+  "title": "English para samajh nahi aaya? Camera se Hindi mein #shorts",
+  "description": "Android pe Google Translate app: English se Hindi chuno, Camera pe tap karo, page pe point karo. Shutter dabao to translation ruk jaati hai. Hindi download karo to camera translation offline bhi chalti hai. Chhota ya dhundhla text galat ho sakta hai.\n\nLink (Google Translate help, Android): https://support.google.com/translate/answer/6142483?hl=en\n\nSources:\n- https://support.google.com/translate/answer/6142483?hl=en\n- https://blog.google/products/translate/google-translates-instant-camera-translation-gets-upgrade/ (Hindi in instant camera translation)\n\nStory mein Riya ek example character hai.\n\nVoice: AI generated\n\n#shorts #GoogleTranslate #HindiMedium #StudyTips #PhoneTricks",
+  "tags": [
+   "shorts",
+   "GoogleTranslate",
+   "HindiMedium",
+   "StudyTips",
+   "PhoneTricks"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "22:15"
  }
 ]

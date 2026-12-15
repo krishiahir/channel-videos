@@ -592,5 +592,57 @@
    "FOR...?"
   ],
   "voice_note": "re-voiced in revision 1: male voice to match male presenter and \"bhej dunga\""
+ },
+ {
+  "date": "2026-12-15",
+  "video_id": "s10-translate-camera",
+  "slot": 10,
+  "hook_style": "mini_story",
+  "voice": "kokoro:hm_psi",
+  "speed": 1.2,
+  "scene_order": [
+   "phone_lock",
+   "prompt",
+   "rows",
+   "rows",
+   "phone_lock",
+   "grid",
+   "rows",
+   "code_cost",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "idle",
+   "surprised",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "idle",
+   "surprised",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   1,
+   2,
+   3
+  ],
+  "sticker": "OFFLINE BHI",
+  "music_mood": "soft late-night piano with gentle rain",
+  "scene_colours": [
+   "#2C3B61",
+   "#F2B03D"
+  ],
+  "word_count": 110,
+  "short_word_count": 112,
+  "short_cta_scene": "rows",
+  "headline_first": [
+   "ENGLISH PARA,",
+   "ATKI HAI"
+  ],
+  "voice_note": "re-voiced in revision 1: male voice to match male presenter and \"bhej dunga\"",
+  "hold_reveal": 0.25
  }
 ]
