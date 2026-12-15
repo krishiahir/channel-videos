@@ -340,5 +340,57 @@
   "est_reel_s": 42.4,
   "est_short_s": 42.8,
   "short_cta_scene": "roles"
+ },
+ {
+  "hook_style": "before_after",
+  "voice": "kokoro:hf_beta",
+  "speed": 1.1,
+  "sticker": "TABS BAND",
+  "music_mood": "late-night ambient synth pad, soft steady beat",
+  "scene_order": [
+   "rows",
+   "phone_lock",
+   "prompt",
+   "inbox",
+   "grid",
+   "roles",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "poses": [
+   "sleep",
+   "surprised",
+   "point",
+   "idle",
+   "point",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [
+   1,
+   2
+  ],
+  "word_count": 96,
+  "short_word_count": 98,
+  "short_cta_scene": "rows",
+  "scene_colours": [
+   "green",
+   "orange",
+   "red"
+  ],
+  "headline_first": [
+   "20 TABS,",
+   "DIMAAG BAND"
+  ],
+  "est_reel_s": 37.0,
+  "est_short_s": 37.3,
+  "kokoro_test_all_lines_s": 39.1,
+  "reveal_hold": 0.2,
+  "date": "2026-12-15",
+  "video_id": "s6-deep-research-project",
+  "slot": 6
  }
 ]

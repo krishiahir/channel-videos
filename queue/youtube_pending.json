@@ -2,23 +2,6 @@
  {
   "date": "2026-12-12",
   "kind": "short",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s4-chatgpt-study-mode.mp4",
-  "title": "ChatGPT से answer copy करना बंद करो, Study mode use करो #shorts",
-  "topic": "ChatGPT Study mode (@study) for exam prep",
-  "description": "ChatGPT का Study mode सीधा answer देने के बजाय सवाल पूछकर, step-by-step समझाता है, quiz लेता है और feedback देता है। OpenAI के help page के मुताबिक ये सभी ChatGPT plans में web, Android और iPhone पर है।\n\nकैसे चालू करें:\n1. Message की शुरुआत में @study लिखें और Study चुनें (या + दबाकर Study search करें)\n2. अपना topic और class level लिखें\n3. बोलें: \"मुझसे सवाल पूछो\"\n4. Notes या PDF upload करके उन्हीं से पढ़ें\n\nAI गलती कर सकता है, textbook से मिलाकर पढ़ें।\n\nHelp page: https://help.openai.com/en/articles/11780217\nVoice: AI generated\n\n#shorts #ChatGPT #StudyMode #StudyTips #AIforStudents #AIinHindi",
-  "tags": [
-   "ChatGPT study mode",
-   "ChatGPT Hindi",
-   "study tips",
-   "AI for students",
-   "exam preparation",
-   "AI tools Hindi",
-   "ChatGPT tricks"
-  ]
- },
- {
-  "date": "2026-12-12",
-  "kind": "short",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-12/videos/s5-linkedin-headline.mp4",
   "title": "LinkedIn headline में सिर्फ \"Fresher\" मत लिखो | AI prompt #shorts",
   "topic": "LinkedIn headline prompt for freshers",
@@ -244,5 +227,25 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "12:15"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "short",
+  "video_id": "s6-deep-research-project",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s6-deep-research-project_short.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-15/videos/s6-deep-research-project_short_cover.jpg",
+  "title": "College project ki research AI se, 3 steps #shorts",
+  "topic": "College project/assignment research: Gemini Deep Research (free plan, 18+) - topic likho, plan check karo, Docs mein export",
+  "description": "Gemini Deep Research se college project ki research: topic likho, research plan check/edit karo, Start research. Report aam taur pe 5-10 minute mein ready hoti hai, phir Export to Docs ya Audio Overview. Free plan mein bhi (daily limit), umar 18+ aur sign in zaroori. Report sirf starting point hai: facts check karo aur apne shabdon mein likho.\n\nOfficial link: https://support.google.com/gemini/answer/15719111?hl=en-IN\n\nSources:\n- https://support.google.com/gemini/answer/15719111?hl=en-IN\n- https://gemini.google/in/subscriptions/?hl=en\n\nVoice: AI generated\n\n#shorts #CollegeProject #GeminiDeepResearch #AIforStudents #StudentsOfIndia",
+  "tags": [
+   "shorts",
+   "CollegeProject",
+   "GeminiDeepResearch",
+   "AIforStudents",
+   "StudentsOfIndia"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "15:45"
  }
 ]
