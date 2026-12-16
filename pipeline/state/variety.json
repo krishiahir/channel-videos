@@ -831,5 +831,52 @@
   "video_id": "s6-mindmap-chapter",
   "slot": 6,
   "keyword": "MAP"
+ },
+ {
+  "hook_style": "mini_story",
+  "voice": "kokoro:hm_psi",
+  "speed": 1.09,
+  "scene_order": [
+   "phone_lock",
+   "rows",
+   "grid",
+   "prompt",
+   "email",
+   "rows",
+   "roles",
+   "reveal",
+   "cta"
+  ],
+  "short_cta_scene": "roles",
+  "poses": [
+   "surprised",
+   "idle",
+   "point",
+   "point",
+   "surprised",
+   "idle",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [],
+  "scene_colours": [
+   "#B5651D",
+   "#1565C0"
+  ],
+  "sticker": "24 GHANTE",
+  "music_mood": "warm acoustic pop with light whistles and claps",
+  "word_count": {
+   "reel": 91,
+   "short": 94
+  },
+  "headline_first": [
+   "POINT",
+   "BHOOL GAYE"
+  ],
+  "date": "2026-12-16",
+  "video_id": "s7-thankyou-email",
+  "slot": 7,
+  "keyword": "THANKS"
  }
 ]
