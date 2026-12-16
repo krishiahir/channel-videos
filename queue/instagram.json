@@ -427,5 +427,18 @@
     "keyword": "TRACKER",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 10,
+    "slot_time": "22:00",
+    "video_id": "s10-edits-bilingual",
+    "topic": "Ek Reel, do bhasha: Edits app mein Bilingual captions (Hindi + English subtitles, auto translate, 15 bhashayein)",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s10-edits-bilingual_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s10-edits-bilingual_cover.jpg",
+    "caption": "Ek Reel, do bhasha. Edits app ke Bilingual captions tumhare captions ko dusri bhasha mein khud translate karte hain.\n\n1. Edits mein video kholo, neeche toolbar mein Captions dabao\n2. Bilingual captions dabao\n3. Dusri bhasha chuno\n4. Generate captions dabao\n\n- 15 bhashayein, jaise Hindi, English, Gujarati, Bengali, Kannada\n- Edits Android, iOS aur macOS pe hai\n- Generate ke baad galat shabd khud theek karo\n\nTum apni Reel kis dusri bhasha mein dikhaoge? Comment mein batao!\n\nLink chahiye? Comment karo CAPTION, main reply mein bhej dunga!\n\n#ReelsTips #EditsApp #Captions #ContentCreator #AItools #Instagram",
+    "keyword": "CAPTION",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]
