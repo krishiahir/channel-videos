@@ -352,8 +352,9 @@
     "is_ai_generated": true,
     "posted": true,
     "posted_at": "2026-12-16T10:06:46+05:30",
-    "media_id": null,
-    "post_note": "Posted in the 10:00 run. Windsor create_video_post timed out client-side; Windsor action history shows it succeeded at 04:36:46Z. Media id/permalink not yet readable (Windsor instagram data cache ~3h old, no refresh on plan); fill in on a later run."
+    "media_id": "18123575930100763",
+    "post_note": "Posted in the 10:00 run. Windsor create_video_post timed out client-side; Windsor action history shows it succeeded at 04:36:46Z. Media id/permalink not yet readable (Windsor instagram data cache ~3h old, no refresh on plan); fill in on a later run. Read back in the 15:30 run: media created 04:36:33Z.",
+    "permalink": "https://www.instagram.com/reel/Dg_wmm6Txeq/"
   },
   {
     "date": "2026-12-16",
@@ -385,7 +386,8 @@
     "posted": true,
     "media_id": "18120862036830634",
     "posted_at": "2026-12-16T12:49:39+05:30",
-    "post_note": "First create_video_post attempt returned container status ERROR; retry succeeded."
+    "post_note": "First create_video_post attempt returned container status ERROR; retry succeeded.",
+    "permalink": "https://www.instagram.com/reel/DhADP6eM12g/"
   },
   {
     "date": "2026-12-16",
@@ -400,7 +402,8 @@
     "is_ai_generated": true,
     "posted": true,
     "media_id": "18053184806830486",
-    "posted_at": "2026-12-16T14:52:52+05:30"
+    "posted_at": "2026-12-16T14:52:52+05:30",
+    "permalink": "https://www.instagram.com/reel/DhARWUUC8jn/"
   },
   {
     "date": "2026-12-16",
