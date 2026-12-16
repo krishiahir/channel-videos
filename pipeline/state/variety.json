@@ -878,5 +878,55 @@
   "video_id": "s7-thankyou-email",
   "slot": 7,
   "keyword": "THANKS"
+ },
+ {
+  "hook_style": "pov_scenario",
+  "voice": "kokoro:hm_omega",
+  "speed": 1.04,
+  "music_mood": "steady indie-pop guitar strum with a light kick drum",
+  "sticker": ".XLSX READY",
+  "scene_colours": [
+   "#37474F",
+   "#43A047"
+  ],
+  "scene_order": [
+   "inbox",
+   "phone_lock",
+   "code_cost",
+   "prompt",
+   "rows",
+   "grid",
+   "roles",
+   "reveal",
+   "cta"
+  ],
+  "short_cta_scene": "rows",
+  "poses": [
+   "surprised",
+   "idle",
+   "point",
+   "point",
+   "idle",
+   "surprised",
+   "point",
+   "surprised",
+   "point"
+  ],
+  "night_beats": [
+   2
+  ],
+  "headline_first": [
+   "30 APPLY,",
+   "YAAD NAHI?"
+  ],
+  "word_count": 97,
+  "short_word_count": 96,
+  "est_reel_s": 42.1,
+  "est_short_s": 41.3,
+  "est_note": "Kokoro per-line test at plan voice/speed, 0.45 s gaps, 1.6 s tail",
+  "date": "2026-12-16",
+  "video_id": "s8-job-tracker",
+  "slot": 8,
+  "keyword": "TRACKER"
  }
 ]

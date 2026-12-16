@@ -2,22 +2,6 @@
  {
   "date": "2026-12-14",
   "kind": "short",
-  "video_id": "spare-scam-sms-check",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/spare-scam-sms-check_short.mp4",
-  "title": "Fake job SMS? Tap se pehle circle karo #shorts",
-  "topic": "Fake job / KYC SMS scam check with Circle to Search (Lens screenshot on iPhone)",
-  "planned_slot": "17:45",
-  "description": "Circle to Search can review a suspicious text and show an AI Overview with red flags and next steps. No Circle to Search (or iPhone)? Screenshot, open Lens in the Google app, pick the screenshot. Results may vary; it is guidance, not a guarantee. Circle to Search is on select premium Android phones.\n\nOfficial link: https://search.google/ways-to-search/circle-to-search/\n\nSources:\nhttps://blog.google/innovation-and-ai/technology/safety-security/circle-to-search-android-text-message-scams/\nhttps://blog.google/products-and-platforms/products/search/scam-detection-circle-to-search-lens/\nhttps://search.google/ways-to-search/circle-to-search/\n\nVoice: AI generated\n\n#shorts #ScamAlert #CircleToSearch #FakeJob #CyberSafety",
-  "tags": [
-   "ScamAlert",
-   "CircleToSearch",
-   "FakeJob",
-   "CyberSafety"
-  ]
- },
- {
-  "date": "2026-12-14",
-  "kind": "short",
   "video_id": "s8-viva-voice",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s8-viva-voice_short.mp4",
   "thumbnail_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s8-viva-voice_short_cover.jpg",
@@ -251,5 +235,23 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "17:45"
+ },
+ {
+  "date": "2026-12-16",
+  "video_id": "s8-job-tracker",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s8-job-tracker_short.mp4",
+  "title": "1 prompt mein Job Application Tracker Excel | Claude #shorts",
+  "description": "30 jagah apply kiya, yaad nahi kahan? Claude (Free plan) se ek prompt mein Excel job tracker banao.\n\nPrompt: \"Ek Excel (.xlsx) job application tracker banao. Columns: Company, Role, Job link, Applied date, Kahan apply kiya (Naukri/LinkedIn/Referral/Email), HR ka naam, Status dropdown (Applied/Shortlisted/Interview/Rejected/Offer), Follow-up date = Applied date + 7 din, Notes. Header row freeze karo.\"\n\n- File creation Free plan pe bhi chalta hai; ek baar check karo ki Settings > Capabilities mein \"Code execution and file creation\" (naye settings mein \"Create and edit files\") on hai\n- Web, Desktop aur mobile app (iOS/Android) pe; download ya Google Drive mein save\n- File banana normal chat se zyada usage leta hai; Free plan pe limited usage (har 5 ghante / har hafte)\n- File ek baar check kar lena\n\nOfficial link: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude\n\nSources:\nhttps://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude\nhttps://claude.com/pricing\n\nVoice: AI generated\n\n#shorts #JobSearch #Freshers #Claude #Excel #AItools",
+  "tags": [
+   "shorts",
+   "JobSearch",
+   "Freshers",
+   "Claude",
+   "Excel",
+   "AItools"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "19:15"
  }
 ]

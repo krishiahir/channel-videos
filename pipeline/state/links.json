@@ -138,5 +138,12 @@
   "video_id": "s7-thankyou-email",
   "date": "2026-12-16",
   "message": "Ye raha link 👉 https://chatgpt.com/ ... interview ke 24 ghante ke andar email bhej dena!"
+ },
+ "TRACKER": {
+  "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+  "topic": "Kahan apply kiya, kab follow-up karna hai? Claude (Free plan) se 1 prompt mein Job Application Tracker Excel (.xlsx)",
+  "video_id": "s8-job-tracker",
+  "date": "2026-12-16",
+  "message": "Ye raha link 👉 https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude ... prompt copy karo aur apna tracker banao!"
  }
 }
