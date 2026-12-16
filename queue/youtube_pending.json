@@ -2,24 +2,6 @@
  {
   "date": "2026-12-14",
   "kind": "short",
-  "video_id": "s1-guided-learning",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s1-guided-learning_short.mp4",
-  "title": "YouTube lecture se AI tutor padhayega #shorts",
-  "topic": "Gemini Guided Learning: YouTube lecture se step-by-step padhai",
-  "planned_slot": "07:15",
-  "description": "Gemini Guided Learning: lecture ka YouTube link do aur bolo 'is video se mujhe step by step padhao'. Ye beech mein sawaal aur quiz ke saath samjhata hai.\n\nOfficial link: https://support.google.com/gemini/answer/16448384?hl=en\n\nSources:\n- https://support.google.com/gemini/answer/16448384?hl=en\n- https://blog.google/products-and-platforms/products/education/guided-learning/\n\nComputer pe gemini.google.com par chalta hai; mobile app mein dheere dheere aa raha hai. Sign in zaroori hai.\n\nVoice: AI generated\n\n#shorts #StudyTips #Gemini",
-  "tags": [
-   "Gemini Guided Learning",
-   "study tips hindi",
-   "AI tutor",
-   "board exam preparation",
-   "YouTube lecture se padhai",
-   "Gemini Hindi"
-  ]
- },
- {
-  "date": "2026-12-14",
-  "kind": "short",
   "video_id": "s5-gemini-jee-mock",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s5-gemini-jee-mock_short.mp4",
   "title": "JEE Main ka full mock, sirf ek line se #shorts",
@@ -250,5 +232,22 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "08:45"
+ },
+ {
+  "date": "2026-12-16",
+  "video_id": "s5-star-answer",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s5-star-answer_short.mp4",
+  "title": "Interview ka 'Tell me about a time' answer: STAR formula #shorts",
+  "description": "Behavioral interview sawaal ka 60-second answer, STAR method se (Situation, Task, Action, Result).\n\nPrompt: Main fresher hoon. Ye meri real story hai: [college project / internship / fest ki story]. Isse STAR format (Situation, Task, Action, Result) mein 60-second ka interview answer banao. Koi number ya fact khud se mat banao; jo missing hai uska sawaal mujhse poochho.\n\nTry: https://gemini.google.com/\n\nSources:\nhttps://grow.google/grow-your-career/articles/interview-tips/ (Grow with Google, How to prepare for an interview)\nhttps://gemini.google/subscriptions/\n\nVoice: AI generated\n\n#shorts #InterviewTips #STARMethod #Freshers #Gemini",
+  "tags": [
+   "shorts",
+   "InterviewTips",
+   "STARMethod",
+   "Freshers",
+   "Gemini"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "13:45"
  }
 ]

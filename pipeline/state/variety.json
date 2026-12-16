@@ -727,5 +727,58 @@
    "reel": 109,
    "short": 113
   }
+ },
+ {
+  "hook_style": "youre_doing_it_wrong",
+  "voice": "kokoro:hm_omega",
+  "speed": 1.11,
+  "scene_order": [
+   "rows",
+   "grid",
+   "rows",
+   "prompt",
+   "inbox",
+   "roles",
+   "compare",
+   "reveal",
+   "cta"
+  ],
+  "short_cta_scene": "rows",
+  "poses": [
+   "surprised",
+   "idle",
+   "point",
+   "idle",
+   "point",
+   "idle",
+   "surprised",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   4,
+   5
+  ],
+  "scene_colours": [
+   "#0E6E8C",
+   "#F28C28"
+  ],
+  "sticker": "60 SEC",
+  "music_mood": "confident hip-hop beat with warm bass plucks",
+  "word_count": {
+   "reel": 88,
+   "short": 90
+  },
+  "headline_first": [
+   "KAHANI",
+   "MAT GHUMAO"
+  ],
+  "est_reel_s": 41.3,
+  "est_short_s": 41.7,
+  "est_note": "Kokoro test of voice_lines at the plan speed (0.45 s gaps, tail incl.)",
+  "date": "2026-12-16",
+  "video_id": "s5-star-answer",
+  "slot": 5,
+  "keyword": "STAR"
  }
 ]
