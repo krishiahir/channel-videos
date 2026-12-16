@@ -2,22 +2,6 @@
  {
   "date": "2026-12-14",
   "kind": "short",
-  "video_id": "s5-gemini-jee-mock",
-  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s5-gemini-jee-mock_short.mp4",
-  "title": "JEE Main ka full mock, sirf ek line se #shorts",
-  "topic": "Gemini JEE Main full-length mock test (no-cost, 1 prompt) + NEET prompt",
-  "planned_slot": "13:45",
-  "description": "Gemini mein likho \"I want to take a JEE Main mock test\" aur full-length practice test do. Score, skill-area breakdown, explanations aur study plan. NEET: \"I want to take a NEET mock exam\". English only.\n\nOfficial link: https://gemini.google.com/\n\nSources:\nhttps://blog.google/intl/en-in/new-ai-tools-to-support-indias-next-generation/\nhttps://blog.google/products-and-platforms/products/education/gemini-features-for-students/\nhttps://workspaceupdates.googleblog.com/2026/02/prepare-for-jee-main-with-gemini.html\nhttps://blog.google/intl/en-in/products/prepare-for-the-neet-ug-with-practice-tests-in-gemini/\n\nVoice: AI generated\n\n#shorts #JEEMain #Gemini #MockTest #StudyTips",
-  "tags": [
-   "JEEMain",
-   "Gemini",
-   "MockTest",
-   "StudyTips"
-  ]
- },
- {
-  "date": "2026-12-14",
-  "kind": "short",
   "video_id": "s6-chatgpt-referral",
   "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-14/videos/s6-chatgpt-referral_short.mp4",
   "title": "Referral maangne ka sahi message (ChatGPT prompt) #shorts",
@@ -249,5 +233,22 @@
   "made_for_kids": false,
   "category_id": 28,
   "planned_slot": "13:45"
+ },
+ {
+  "date": "2026-12-16",
+  "video_id": "s6-mindmap-chapter",
+  "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s6-mindmap-chapter_short.mp4",
+  "title": "Poora chapter ek Mind Map pe, 1 click mein #shorts",
+  "description": "Gemini Notebook (pehle NotebookLM) ka Mind Map: chapter PDF/notes upload karo, chat mein Mind Map chip dabao, node pe click karke doubt poochho. Browser pe; mobile app mein abhi nahi. Usage limits apply.\n\nCollege / job-exam students ke liye; Gemini Notebook 18+ (age of consent) users ke liye hai.\nAI galti kar sakta hai, map ko chapter se cross-check karo.\n\nLink: https://support.google.com/gemininotebook/answer/16212283?hl=en\n\nSources:\nhttps://support.google.com/gemininotebook/answer/16212283?hl=en\nhttps://support.google.com/gemininotebook/answer/16213268?hl=en\nhttps://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/\n\nVoice: AI generated\n\n#shorts #StudyTips #MindMap #GeminiNotebook #ExamPrep",
+  "tags": [
+   "shorts",
+   "StudyTips",
+   "MindMap",
+   "GeminiNotebook",
+   "ExamPrep"
+  ],
+  "made_for_kids": false,
+  "category_id": 28,
+  "planned_slot": "15:45"
  }
 ]

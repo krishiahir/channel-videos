@@ -780,5 +780,56 @@
   "video_id": "s5-star-answer",
   "slot": 5,
   "keyword": "STAR"
+ },
+ {
+  "hook_style": "bold_claim_number",
+  "voice": "kokoro:hm_omega",
+  "speed": 1.08,
+  "scene_order": [
+   "grid",
+   "compare",
+   "prompt",
+   "inbox",
+   "prompt",
+   "roles",
+   "rows",
+   "reveal",
+   "cta"
+  ],
+  "short_cta_scene": "roles",
+  "poses": [
+   "surprised",
+   "point",
+   "point",
+   "idle",
+   "point",
+   "idle",
+   "surprised",
+   "point",
+   "point"
+  ],
+  "night_beats": [
+   1,
+   2
+  ],
+  "scene_colours": [
+   "#C2185B",
+   "#3A7BD5"
+  ],
+  "sticker": "1 CLICK MAP",
+  "music_mood": "calm study lo-fi with soft vinyl crackle and light keys",
+  "word_count": {
+   "reel": 104,
+   "short": 108
+  },
+  "headline_first": [
+   "1 CLICK,",
+   "1 MAP"
+  ],
+  "voice_note": "re-voiced in revision 1: male hm_omega to match male presenter (video_quality + content_lead notes)",
+  "date": "2026-12-16",
+  "video_id": "s6-mindmap-chapter",
+  "slot": 6,
+  "keyword": "MAP"
  }
 ]
