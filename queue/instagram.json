@@ -440,5 +440,18 @@
     "keyword": "CAPTION",
     "is_ai_generated": true,
     "posted": false
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 9,
+    "slot_time": "20:30",
+    "video_id": "s9-chatgpt-projects",
+    "topic": "Board exam ke har subject ka alag 'study room': ChatGPT Projects (Free plan) mein syllabus + notes aur instructions ek baar daalo, har nayi chat usi project mein",
+    "video_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s9-chatgpt-projects_reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/krishiahir/channel-videos/day-2026-12-16/videos/s9-chatgpt-projects_cover.jpg",
+    "caption": "Har nayi chat mein notes phir se upload karna band karo. Har subject ka ek ChatGPT Project banao.\n\n1. Sidebar mein Projects > + > naam likho (jaise 'Physics Boards') > Create project\n2. ••• > Project settings > Instructions: \"Main Class 12 board student hoon. Simple Hinglish mein samjhao, sirf meri files ke syllabus se, har jawab ke end mein 2 practice sawaal do.\"\n3. Syllabus aur chapter notes ki files project mein daalo\n\n- Project instructions sirf usi project mein chalti hain, baaki chats pe nahi\n- Free plan: 5 files per project, aur din mein 3 file uploads, to 5 files 2 din mein poori hongi\n- Web aur phone app (Explore > Projects) dono pe\n\nTum pehla project kis subject ka banaoge? Comment mein batao!\n\nLink chahiye? Comment karo PROJECT, main reply mein bhej dunga!\n\n#BoardExam2027 #StudyTips #ChatGPT #Class12 #AItools #ExamPrep",
+    "keyword": "PROJECT",
+    "is_ai_generated": true,
+    "posted": false
   }
 ]
